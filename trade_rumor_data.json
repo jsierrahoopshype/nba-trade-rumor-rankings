@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-30T09:28:29.287763",
+  "generated_at": "2026-12-01T03:17:06.944236",
   "scrape_window_days": 28,
-  "window_start": "2026-11-02",
-  "window_end": "2026-11-30",
-  "total_rumors": 258,
+  "window_start": "2026-11-03",
+  "window_end": "2026-12-01",
+  "total_rumors": 260,
   "total_players": 117,
   "rankings": [
     {
       "player": "Dejounte Murray",
-      "score": 11.75,
+      "score": 11.0,
       "mentions_week1": 0,
-      "mentions_week2": 17,
-      "mentions_weeks3_4": 13,
+      "mentions_week2": 14,
+      "mentions_weeks3_4": 16,
       "total_mentions": 30,
       "first_mention": "2026-11-13",
       "last_mention": "2026-11-22",
@@ -31,18 +31,6 @@
       "rank": 2
     },
     {
-      "player": "Jalen Green",
-      "score": 4.25,
-      "mentions_week1": 0,
-      "mentions_week2": 6,
-      "mentions_weeks3_4": 5,
-      "total_mentions": 11,
-      "first_mention": "2026-11-08",
-      "last_mention": "2026-11-20",
-      "team": "Phoenix Suns",
-      "rank": 3
-    },
-    {
       "player": "Kristaps Porzingis",
       "score": 4.0,
       "mentions_week1": 1,
@@ -52,18 +40,30 @@
       "first_mention": "2026-11-04",
       "last_mention": "2026-11-28",
       "team": "Golden State Warriors",
+      "rank": 3
+    },
+    {
+      "player": "Jalen Green",
+      "score": 4.0,
+      "mentions_week1": 0,
+      "mentions_week2": 5,
+      "mentions_weeks3_4": 6,
+      "total_mentions": 11,
+      "first_mention": "2026-11-08",
+      "last_mention": "2026-11-20",
+      "team": "Phoenix Suns",
       "rank": 4
     },
     {
-      "player": "Kyrie Irving",
-      "score": 2.75,
-      "mentions_week1": 0,
-      "mentions_week2": 3,
-      "mentions_weeks3_4": 5,
-      "total_mentions": 8,
-      "first_mention": "2026-11-02",
-      "last_mention": "2026-11-20",
-      "team": "Dallas Mavericks",
+      "player": "Zach LaVine",
+      "score": 3.0,
+      "mentions_week1": 2,
+      "mentions_week2": 1,
+      "mentions_weeks3_4": 2,
+      "total_mentions": 5,
+      "first_mention": "2026-11-03",
+      "last_mention": "2026-11-30",
+      "team": "Sacramento Kings",
       "rank": 5
     },
     {
@@ -91,15 +91,15 @@
       "rank": 7
     },
     {
-      "player": "Nique Clifford",
+      "player": "Kyrie Irving",
       "score": 2.25,
       "mentions_week1": 0,
-      "mentions_week2": 2,
-      "mentions_weeks3_4": 5,
-      "total_mentions": 7,
-      "first_mention": "2026-11-08",
-      "last_mention": "2026-11-18",
-      "team": "Oklahoma City Thunder",
+      "mentions_week2": 3,
+      "mentions_weeks3_4": 3,
+      "total_mentions": 6,
+      "first_mention": "2026-11-09",
+      "last_mention": "2026-11-20",
+      "team": "Dallas Mavericks",
       "rank": 8
     },
     {
@@ -115,15 +115,15 @@
       "rank": 9
     },
     {
-      "player": "Max Strus",
+      "player": "Nique Clifford",
       "score": 2.0,
-      "mentions_week1": 1,
+      "mentions_week1": 0,
       "mentions_week2": 1,
-      "mentions_weeks3_4": 2,
-      "total_mentions": 4,
-      "first_mention": "2026-11-06",
-      "last_mention": "2026-11-23",
-      "team": "Los Angeles Clippers",
+      "mentions_weeks3_4": 6,
+      "total_mentions": 7,
+      "first_mention": "2026-11-08",
+      "last_mention": "2026-11-18",
+      "team": "Oklahoma City Thunder",
       "rank": 10
     },
     {
@@ -139,30 +139,6 @@
       "rank": 11
     },
     {
-      "player": "Tyler Herro",
-      "score": 2.0,
-      "mentions_week1": 2,
-      "mentions_week2": 0,
-      "mentions_weeks3_4": 0,
-      "total_mentions": 2,
-      "first_mention": "2026-11-23",
-      "last_mention": "2026-11-26",
-      "team": "Miami Heat",
-      "rank": 12
-    },
-    {
-      "player": "Zion Williamson",
-      "score": 1.75,
-      "mentions_week1": 0,
-      "mentions_week2": 2,
-      "mentions_weeks3_4": 3,
-      "total_mentions": 5,
-      "first_mention": "2026-11-13",
-      "last_mention": "2026-11-16",
-      "team": "New Orleans Pelicans",
-      "rank": 13
-    },
-    {
       "player": "Giannis Antetokounmpo",
       "score": 1.75,
       "mentions_week1": 0,
@@ -172,7 +148,7 @@
       "first_mention": "2026-11-04",
       "last_mention": "2026-11-19",
       "team": "Milwaukee Bucks",
-      "rank": 14
+      "rank": 12
     },
     {
       "player": "Jalen Smith",
@@ -184,19 +160,31 @@
       "first_mention": "2026-11-04",
       "last_mention": "2026-11-24",
       "team": "Chicago Bulls",
-      "rank": 15
+      "rank": 13
     },
     {
-      "player": "Brook Lopez",
-      "score": 1.5,
+      "player": "Jayson Tatum",
+      "score": 1.75,
       "mentions_week1": 1,
-      "mentions_week2": 0,
-      "mentions_weeks3_4": 2,
+      "mentions_week2": 1,
+      "mentions_weeks3_4": 1,
       "total_mentions": 3,
+      "first_mention": "2026-11-10",
+      "last_mention": "2026-11-30",
+      "team": "Boston Celtics",
+      "rank": 14
+    },
+    {
+      "player": "Max Strus",
+      "score": 1.5,
+      "mentions_week1": 0,
+      "mentions_week2": 2,
+      "mentions_weeks3_4": 2,
+      "total_mentions": 4,
       "first_mention": "2026-11-06",
       "last_mention": "2026-11-23",
       "team": "Los Angeles Clippers",
-      "rank": 16
+      "rank": 15
     },
     {
       "player": "Jeremiah Fears",
@@ -208,7 +196,7 @@
       "first_mention": "2026-11-17",
       "last_mention": "2026-11-18",
       "team": "Golden State Warriors",
-      "rank": 17
+      "rank": 16
     },
     {
       "player": "Luka Doncic",
@@ -220,7 +208,7 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-11-27",
       "team": "Los Angeles Lakers",
-      "rank": 18
+      "rank": 17
     },
     {
       "player": "Michael Porter",
@@ -232,19 +220,7 @@
       "first_mention": "2026-11-07",
       "last_mention": "2026-11-24",
       "team": "Brooklyn Nets",
-      "rank": 19
-    },
-    {
-      "player": "Rui Hachimura",
-      "score": 1.5,
-      "mentions_week1": 1,
-      "mentions_week2": 0,
-      "mentions_weeks3_4": 2,
-      "total_mentions": 3,
-      "first_mention": "2026-11-06",
-      "last_mention": "2026-11-23",
-      "team": "Los Angeles Lakers",
-      "rank": 20
+      "rank": 18
     },
     {
       "player": "Tyrese Haliburton",
@@ -256,7 +232,7 @@
       "first_mention": "2026-11-17",
       "last_mention": "2026-11-20",
       "team": "Indiana Pacers",
-      "rank": 21
+      "rank": 19
     },
     {
       "player": "Duncan Robinson",
@@ -268,7 +244,7 @@
       "first_mention": "2026-11-18",
       "last_mention": "2026-11-27",
       "team": "Detroit Pistons",
-      "rank": 22
+      "rank": 20
     },
     {
       "player": "Jimmy Butler",
@@ -280,7 +256,7 @@
       "first_mention": "2026-11-20",
       "last_mention": "2026-11-25",
       "team": "Golden State Warriors",
-      "rank": 23
+      "rank": 21
     },
     {
       "player": "Jrue Holiday",
@@ -292,6 +268,30 @@
       "first_mention": "2026-11-19",
       "last_mention": "2026-11-24",
       "team": "Portland Trail Blazers",
+      "rank": 22
+    },
+    {
+      "player": "Tyler Herro",
+      "score": 1.5,
+      "mentions_week1": 1,
+      "mentions_week2": 1,
+      "mentions_weeks3_4": 0,
+      "total_mentions": 2,
+      "first_mention": "2026-11-23",
+      "last_mention": "2026-11-26",
+      "team": "Miami Heat",
+      "rank": 23
+    },
+    {
+      "player": "Zion Williamson",
+      "score": 1.25,
+      "mentions_week1": 0,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 5,
+      "total_mentions": 5,
+      "first_mention": "2026-11-13",
+      "last_mention": "2026-11-16",
+      "team": "New Orleans Pelicans",
       "rank": 24
     },
     {
@@ -343,6 +343,18 @@
       "rank": 28
     },
     {
+      "player": "Jalen Suggs",
+      "score": 1.25,
+      "mentions_week1": 1,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 1,
+      "total_mentions": 2,
+      "first_mention": "2026-11-13",
+      "last_mention": "2026-11-30",
+      "team": "Orlando Magic",
+      "rank": 29
+    },
+    {
       "player": "Myles Turner",
       "score": 1.25,
       "mentions_week1": 1,
@@ -352,7 +364,7 @@
       "first_mention": "2026-11-04",
       "last_mention": "2026-11-25",
       "team": "Milwaukee Bucks",
-      "rank": 29
+      "rank": 30
     },
     {
       "player": "Domantas Sabonis",
@@ -364,7 +376,19 @@
       "first_mention": "2026-11-03",
       "last_mention": "2026-11-06",
       "team": "Sacramento Kings",
-      "rank": 30
+      "rank": 31
+    },
+    {
+      "player": "Brook Lopez",
+      "score": 1.0,
+      "mentions_week1": 0,
+      "mentions_week2": 1,
+      "mentions_weeks3_4": 2,
+      "total_mentions": 3,
+      "first_mention": "2026-11-06",
+      "last_mention": "2026-11-23",
+      "team": "Los Angeles Clippers",
+      "rank": 32
     },
     {
       "player": "Isaiah Stewart",
@@ -376,19 +400,19 @@
       "first_mention": "2026-11-06",
       "last_mention": "2026-11-18",
       "team": "Charlotte Hornets",
-      "rank": 31
+      "rank": 33
     },
     {
-      "player": "Zach LaVine",
+      "player": "Rui Hachimura",
       "score": 1.0,
       "mentions_week1": 0,
       "mentions_week2": 1,
       "mentions_weeks3_4": 2,
       "total_mentions": 3,
-      "first_mention": "2026-11-03",
-      "last_mention": "2026-11-17",
-      "team": "Sacramento Kings",
-      "rank": 32
+      "first_mention": "2026-11-06",
+      "last_mention": "2026-11-23",
+      "team": "Los Angeles Lakers",
+      "rank": 34
     },
     {
       "player": "Khaman Maluach",
@@ -400,7 +424,7 @@
       "first_mention": "2026-11-19",
       "last_mention": "2026-11-21",
       "team": "Boston Celtics",
-      "rank": 33
+      "rank": 35
     },
     {
       "player": "Miles Bridges",
@@ -412,7 +436,7 @@
       "first_mention": "2026-11-19",
       "last_mention": "2026-11-21",
       "team": "Charlotte Hornets",
-      "rank": 34
+      "rank": 36
     },
     {
       "player": "Cason Wallace",
@@ -424,7 +448,7 @@
       "first_mention": "2026-11-29",
       "last_mention": "2026-11-29",
       "team": "Dallas Mavericks",
-      "rank": 35
+      "rank": 37
     },
     {
       "player": "Jaylin Williams",
@@ -436,19 +460,7 @@
       "first_mention": "2026-11-29",
       "last_mention": "2026-11-29",
       "team": "Dallas Mavericks",
-      "rank": 36
-    },
-    {
-      "player": "Moussa Cisse",
-      "score": 1.0,
-      "mentions_week1": 1,
-      "mentions_week2": 0,
-      "mentions_weeks3_4": 0,
-      "total_mentions": 1,
-      "first_mention": "2026-11-23",
-      "last_mention": "2026-11-23",
-      "team": "Dallas Mavericks",
-      "rank": 37
+      "rank": 38
     },
     {
       "player": "PJ Washington",
@@ -460,7 +472,7 @@
       "first_mention": "2026-11-26",
       "last_mention": "2026-11-26",
       "team": "Dallas Mavericks",
-      "rank": 38
+      "rank": 39
     },
     {
       "player": "Paul Reed",
@@ -472,7 +484,7 @@
       "first_mention": "2026-11-27",
       "last_mention": "2026-11-27",
       "team": "Detroit Pistons",
-      "rank": 39
+      "rank": 40
     },
     {
       "player": "Ron Holland",
@@ -484,7 +496,7 @@
       "first_mention": "2026-11-27",
       "last_mention": "2026-11-27",
       "team": "Detroit Pistons",
-      "rank": 40
+      "rank": 41
     },
     {
       "player": "Santiago Aldama",
@@ -496,7 +508,7 @@
       "first_mention": "2026-11-26",
       "last_mention": "2026-11-26",
       "team": "Dallas Mavericks",
-      "rank": 41
+      "rank": 42
     },
     {
       "player": "Thomas Sorber",
@@ -508,7 +520,7 @@
       "first_mention": "2026-11-29",
       "last_mention": "2026-11-29",
       "team": "Dallas Mavericks",
-      "rank": 42
+      "rank": 43
     },
     {
       "player": "Walker Kessler",
@@ -520,7 +532,7 @@
       "first_mention": "2026-11-27",
       "last_mention": "2026-11-27",
       "team": "Utah Jazz",
-      "rank": 43
+      "rank": 44
     },
     {
       "player": "Yang Hansen",
@@ -532,7 +544,7 @@
       "first_mention": "2026-11-24",
       "last_mention": "2026-11-24",
       "team": "Charlotte Hornets",
-      "rank": 44
+      "rank": 45
     },
     {
       "player": "Zaccharie Risacher",
@@ -544,7 +556,7 @@
       "first_mention": "2026-11-26",
       "last_mention": "2026-11-26",
       "team": "Atlanta Hawks",
-      "rank": 45
+      "rank": 46
     },
     {
       "player": "Zeke Nnaji",
@@ -556,7 +568,7 @@
       "first_mention": "2026-11-25",
       "last_mention": "2026-11-25",
       "team": "Denver Nuggets",
-      "rank": 46
+      "rank": 47
     },
     {
       "player": "Anthony Black",
@@ -568,7 +580,7 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-11-14",
       "team": "Orlando Magic",
-      "rank": 47
+      "rank": 48
     },
     {
       "player": "Bam Adebayo",
@@ -580,7 +592,7 @@
       "first_mention": "2026-11-03",
       "last_mention": "2026-11-05",
       "team": "Miami Heat",
-      "rank": 48
+      "rank": 49
     },
     {
       "player": "Herb Jones",
@@ -592,18 +604,6 @@
       "first_mention": "2026-11-14",
       "last_mention": "2026-11-20",
       "team": "New Orleans Pelicans",
-      "rank": 49
-    },
-    {
-      "player": "Jayson Tatum",
-      "score": 0.75,
-      "mentions_week1": 0,
-      "mentions_week2": 1,
-      "mentions_weeks3_4": 1,
-      "total_mentions": 2,
-      "first_mention": "2026-11-10",
-      "last_mention": "2026-11-17",
-      "team": "Boston Celtics",
       "rank": 50
     },
     {
@@ -847,6 +847,18 @@
       "rank": 70
     },
     {
+      "player": "Moussa Cisse",
+      "score": 0.5,
+      "mentions_week1": 0,
+      "mentions_week2": 1,
+      "mentions_weeks3_4": 0,
+      "total_mentions": 1,
+      "first_mention": "2026-11-23",
+      "last_mention": "2026-11-23",
+      "team": "Dallas Mavericks",
+      "rank": 71
+    },
+    {
       "player": "Nikola Vucevic",
       "score": 0.5,
       "mentions_week1": 0,
@@ -856,7 +868,7 @@
       "first_mention": "2026-11-17",
       "last_mention": "2026-11-17",
       "team": "Chicago Bulls",
-      "rank": 71
+      "rank": 72
     },
     {
       "player": "Onyeka Okongwu",
@@ -868,7 +880,7 @@
       "first_mention": "2026-11-17",
       "last_mention": "2026-11-17",
       "team": "Atlanta Hawks",
-      "rank": 72
+      "rank": 73
     },
     {
       "player": "Pascal Siakam",
@@ -880,7 +892,7 @@
       "first_mention": "2026-11-20",
       "last_mention": "2026-11-20",
       "team": "Indiana Pacers",
-      "rank": 73
+      "rank": 74
     },
     {
       "player": "Rasheer Fleming",
@@ -892,7 +904,7 @@
       "first_mention": "2026-11-21",
       "last_mention": "2026-11-21",
       "team": "Boston Celtics",
-      "rank": 74
+      "rank": 75
     },
     {
       "player": "Ryan Rollins",
@@ -904,7 +916,7 @@
       "first_mention": "2026-11-17",
       "last_mention": "2026-11-17",
       "team": "Atlanta Hawks",
-      "rank": 75
+      "rank": 76
     },
     {
       "player": "Trae Young",
@@ -916,7 +928,7 @@
       "first_mention": "2026-11-18",
       "last_mention": "2026-11-18",
       "team": "Atlanta Hawks",
-      "rank": 76
+      "rank": 77
     },
     {
       "player": "Tre Jones",
@@ -928,7 +940,7 @@
       "first_mention": "2026-11-20",
       "last_mention": "2026-11-20",
       "team": "Chicago Bulls",
-      "rank": 77
+      "rank": 78
     },
     {
       "player": "Aaron Wiggins",
@@ -940,7 +952,7 @@
       "first_mention": "2026-11-08",
       "last_mention": "2026-11-08",
       "team": "Atlanta Hawks",
-      "rank": 78
+      "rank": 79
     },
     {
       "player": "Ariel Hukporti",
@@ -952,7 +964,7 @@
       "first_mention": "2026-11-06",
       "last_mention": "2026-11-06",
       "team": "Philadelphia 76ers",
-      "rank": 79
+      "rank": 80
     },
     {
       "player": "Ausar Thompson",
@@ -964,7 +976,7 @@
       "first_mention": "2026-11-06",
       "last_mention": "2026-11-06",
       "team": "Detroit Pistons",
-      "rank": 80
+      "rank": 81
     },
     {
       "player": "Austin Reaves",
@@ -976,7 +988,7 @@
       "first_mention": "2026-11-06",
       "last_mention": "2026-11-06",
       "team": "Los Angeles Lakers",
-      "rank": 81
+      "rank": 82
     },
     {
       "player": "Ayo Dosunmu",
@@ -988,7 +1000,7 @@
       "first_mention": "2026-11-05",
       "last_mention": "2026-11-05",
       "team": "Chicago Bulls",
-      "rank": 82
+      "rank": 83
     },
     {
       "player": "Brandon Miller",
@@ -1000,7 +1012,7 @@
       "first_mention": "2026-11-04",
       "last_mention": "2026-11-04",
       "team": "Charlotte Hornets",
-      "rank": 83
+      "rank": 84
     },
     {
       "player": "Chet Holmgren",
@@ -1012,7 +1024,7 @@
       "first_mention": "2026-11-05",
       "last_mention": "2026-11-05",
       "team": "Oklahoma City Thunder",
-      "rank": 84
+      "rank": 85
     },
     {
       "player": "Dalen Terry",
@@ -1024,7 +1036,7 @@
       "first_mention": "2026-11-08",
       "last_mention": "2026-11-08",
       "team": "Golden State Warriors",
-      "rank": 85
+      "rank": 86
     },
     {
       "player": "Davion Mitchell",
@@ -1036,7 +1048,7 @@
       "first_mention": "2026-11-15",
       "last_mention": "2026-11-15",
       "team": "Charlotte Hornets",
-      "rank": 86
+      "rank": 87
     },
     {
       "player": "De'Aaron Fox",
@@ -1048,7 +1060,7 @@
       "first_mention": "2026-11-09",
       "last_mention": "2026-11-09",
       "team": "San Antonio Spurs",
-      "rank": 87
+      "rank": 88
     },
     {
       "player": "Deni Avdija",
@@ -1060,7 +1072,7 @@
       "first_mention": "2026-11-03",
       "last_mention": "2026-11-03",
       "team": "Portland Trail Blazers",
-      "rank": 88
+      "rank": 89
     },
     {
       "player": "Derrick White",
@@ -1072,7 +1084,7 @@
       "first_mention": "2026-11-07",
       "last_mention": "2026-11-07",
       "team": "Boston Celtics",
-      "rank": 89
+      "rank": 90
     },
     {
       "player": "Devin Booker",
@@ -1084,7 +1096,7 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-11-13",
       "team": "Phoenix Suns",
-      "rank": 90
+      "rank": 91
     },
     {
       "player": "Evan Mobley",
@@ -1096,7 +1108,7 @@
       "first_mention": "2026-11-03",
       "last_mention": "2026-11-03",
       "team": "Cleveland Cavaliers",
-      "rank": 91
+      "rank": 92
     },
     {
       "player": "Franz Wagner",
@@ -1108,7 +1120,7 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-11-13",
       "team": "Orlando Magic",
-      "rank": 92
+      "rank": 93
     },
     {
       "player": "Grant Williams",
@@ -1120,7 +1132,7 @@
       "first_mention": "2026-11-09",
       "last_mention": "2026-11-09",
       "team": "Charlotte Hornets",
-      "rank": 93
+      "rank": 94
     },
     {
       "player": "Grayson Allen",
@@ -1132,7 +1144,7 @@
       "first_mention": "2026-11-09",
       "last_mention": "2026-11-09",
       "team": "Phoenix Suns",
-      "rank": 94
+      "rank": 95
     },
     {
       "player": "Ja Morant",
@@ -1144,7 +1156,7 @@
       "first_mention": "2026-11-03",
       "last_mention": "2026-11-03",
       "team": "Memphis Grizzlies",
-      "rank": 95
+      "rank": 96
     },
     {
       "player": "Jalen Duren",
@@ -1156,18 +1168,6 @@
       "first_mention": "2026-11-06",
       "last_mention": "2026-11-06",
       "team": "Detroit Pistons",
-      "rank": 96
-    },
-    {
-      "player": "Jalen Suggs",
-      "score": 0.25,
-      "mentions_week1": 0,
-      "mentions_week2": 0,
-      "mentions_weeks3_4": 1,
-      "total_mentions": 1,
-      "first_mention": "2026-11-13",
-      "last_mention": "2026-11-13",
-      "team": "Orlando Magic",
       "rank": 97
     },
     {
@@ -1412,6 +1412,82 @@
     }
   ],
   "player_rumors": {
+    "Zach LaVine": [
+      {
+        "date": "2026-11-30",
+        "text": "The Chicago Sun-Times reported this week that Sacramento's Zach LaVine is \"as unhappy as he ever has been\" and \"is hoping to land on a playoff roster.\" LaVine took to Twitter to brand the report \"false,\" butrival teams continue to operate under the belief that 2-16 Sacramento is quite willing to trade the 31-year-old in the final year of a five-year, $215 million contract.marcstein.substack.com",
+        "text_html": "The Chicago Sun-Times reported this week that Sacramento's Zach LaVine is \"as unhappy as he ever has been\" and \"is hoping to land on a playoff roster.\" LaVine took to Twitter to brand the report \"false,\" but <a href=\"https://marcstein.substack.com/p/more-of-the-latest-late-night-nba-53c?utm_source=post-email-title&publication_id=392205&post_id=227108638&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email\" target=\"_blank\" style=\"color: #1a73e8;\">rival teams continue to operate under the belief that 2-16 Sacramento is quite willing to trade the 31-year-old in the final year of a five-year, $215 million contract</a>.",
+        "outlet": "marcstein.substack.com",
+        "source_url": "https://marcstein.substack.com/p/more-of-the-latest-late-night-nba-53c?utm_source=post-email-title&publication_id=392205&post_id=227108638&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email"
+      },
+      {
+        "date": "2026-11-30",
+        "text": "NBA Trade Machine:6.9% of trades built on HoopsMatic over the past 24 hours involved Zach LaVine.Of his trades, the most common landing spots were Boston (13.5%), Orlando (9.6%), and Indiana (9.6%), while the most common return players were Wendell Carter Jr (9.6%), Jalen Suggs (9.6%), and Jayson Tatum (9.6%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">6.9% of trades built on HoopsMatic over the past 24 hours involved Zach LaVine.</a> Of his trades, the most common landing spots were Boston (13.5%), Orlando (9.6%), and Indiana (9.6%), while the most common return players were Wendell Carter Jr (9.6%), Jalen Suggs (9.6%), and Jayson Tatum (9.6%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-11-17",
+        "text": "Sirius XM NBA Radio:\u201cI would keep an eye on that name\u201dAmid their five-game winning streak, @IraHeatBeat suggests how Zach LaVine could be a nice addition to Miami\u2019s roster with @TheFrankIsola & @Scalabrinex.com",
+        "text_html": "Sirius XM NBA Radio: <a href=\"https://x.com/SiriusXMNBA/status/2122755397715218723?a=CVQmeW729Exv9kF8GYc&s=20\" target=\"_blank\" style=\"color: #1a73e8;\">\u201cI would keep an eye on that name\u201d</a> Amid their five-game winning streak, @IraHeatBeat suggests how Zach LaVine could be a nice addition to Miami\u2019s roster with @TheFrankIsola &amp; @Scalabrine",
+        "outlet": "x.com",
+        "source_url": "https://x.com/SiriusXMNBA/status/2122755397715218723?a=CVQmeW729Exv9kF8GYc&s=20"
+      },
+      {
+        "date": "2026-11-06",
+        "text": "Brian Windhorst: Domantas\u00a0Sabonis has praised Acuff several times and has gone to lengths to support him. Sources in Sacramento insist that Sabonis has taken a liking to the 19-year-old, appreciates his immense scoring talent and enjoys the process of playing with Acuff as he learns the league.Does Sabonis like every shot Acuff takes? Unlikely. Would it benefit both the 30-year-old Sabonis and the Kings to find a trade partner? Likely. The same goes for Malik Monk and Zach LaVine.ESPN",
+        "text_html": "Brian Windhorst: Domantas Sabonis has praised Acuff several times and has gone to lengths to support him. Sources in Sacramento insist that Sabonis has taken a liking to the 19-year-old, appreciates his immense scoring talent and enjoys the process of playing with Acuff as he learns the league. <a href=\"https://www.espn.com/nba/story/_/id/50371973/lebron-76ers-embiid-maxey-ty-jerome-grizzlies\" target=\"_blank\" style=\"color: #1a73e8;\">Does Sabonis like every shot Acuff takes? Unlikely. Would it benefit both the 30-year-old Sabonis and the Kings to find a trade partner? Likely. The same goes for Malik Monk and Zach LaVine.</a>",
+        "outlet": "ESPN",
+        "source_url": "https://www.espn.com/nba/story/_/id/50371973/lebron-76ers-embiid-maxey-ty-jerome-grizzlies"
+      },
+      {
+        "date": "2026-11-03",
+        "text": "On HoopsMatic over the past 24 hours, Bam Adebayo showed up in 6.2% of all trades built.Among those, he was most often sent to Sacramento (14.5%), Cleveland (9.2%), and Denver (9.2%), and the return pieces that came up most often were Evan Mobley (9.2%), Zach LaVine (9.2%), and Jaren Jackson Jr (7.9%).HoopsMatic",
+        "text_html": "<a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">On HoopsMatic over the past 24 hours, Bam Adebayo showed up in 6.2% of all trades built.</a> Among those, he was most often sent to Sacramento (14.5%), Cleveland (9.2%), and Denver (9.2%), and the return pieces that came up most often were Evan Mobley (9.2%), Zach LaVine (9.2%), and Jaren Jackson Jr (7.9%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      }
+    ],
+    "Jayson Tatum": [
+      {
+        "date": "2026-11-30",
+        "text": "NBA Trade Machine:6.9% of trades built on HoopsMatic over the past 24 hours involved Zach LaVine.Of his trades, the most common landing spots were Boston (13.5%), Orlando (9.6%), and Indiana (9.6%), while the most common return players were Wendell Carter Jr (9.6%), Jalen Suggs (9.6%), and Jayson Tatum (9.6%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">6.9% of trades built on HoopsMatic over the past 24 hours involved Zach LaVine.</a> Of his trades, the most common landing spots were Boston (13.5%), Orlando (9.6%), and Indiana (9.6%), while the most common return players were Wendell Carter Jr (9.6%), Jalen Suggs (9.6%), and Jayson Tatum (9.6%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-11-17",
+        "text": "What did you see from Jayson Tatum and Jaylen Brown in their short time together here? Did you see any tension issues, anything like that? Nikola Vucevic: \u2018No, honestly no.Both seemed to get along well and work well on the court and off the court. During the time I was around, I didn't see anything that made me think that.I think there is a lot of speculation out of the media because of the trade and everything. I think the trade was more so made because of the financial restrictions and it is just sometimes how it goes in sports. Both are great guys, both high-level professionals trying to do things the right way and trying to win.\u2019YouTube",
+        "text_html": "What did you see from Jayson Tatum and Jaylen Brown in their short time together here? Did you see any tension issues, anything like that? Nikola Vucevic: \u2018No, honestly no. <a href=\"https://www.youtube.com/watch?v=mu0k9V7jXhM&t=176s\" target=\"_blank\" style=\"color: #1a73e8;\">Both seemed to get along well and work well on the court and off the court. During the time I was around, I didn't see anything that made me think that.</a> I think there is a lot of speculation out of the media because of the trade and everything. I think the trade was more so made because of the financial restrictions and it is just sometimes how it goes in sports. Both are great guys, both high-level professionals trying to do things the right way and trying to win.\u2019",
+        "outlet": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=mu0k9V7jXhM&t=176s"
+      },
+      {
+        "date": "2026-11-10",
+        "text": "Kris Rhim:Shams reports here that Jaylen Brown and Jayson Tatum spoke last June in France, after Boston's failed trade for Giannis. Shams said that brown confronted Tatum at a dinner to discuss their future as a duox.com",
+        "text_html": "Kris Rhim: <a href=\"https://x.com/krisrhim1/status/2120265813878022355\" target=\"_blank\" style=\"color: #1a73e8;\">Shams reports here that Jaylen Brown and Jayson Tatum spoke last June in France, after Boston's failed trade for Giannis</a>. Shams said that brown confronted Tatum at a dinner to discuss their future as a duo",
+        "outlet": "x.com",
+        "source_url": "https://x.com/krisrhim1/status/2120265813878022355"
+      }
+    ],
+    "Jalen Suggs": [
+      {
+        "date": "2026-11-30",
+        "text": "NBA Trade Machine:6.9% of trades built on HoopsMatic over the past 24 hours involved Zach LaVine.Of his trades, the most common landing spots were Boston (13.5%), Orlando (9.6%), and Indiana (9.6%), while the most common return players were Wendell Carter Jr (9.6%), Jalen Suggs (9.6%), and Jayson Tatum (9.6%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">6.9% of trades built on HoopsMatic over the past 24 hours involved Zach LaVine.</a> Of his trades, the most common landing spots were Boston (13.5%), Orlando (9.6%), and Indiana (9.6%), while the most common return players were Wendell Carter Jr (9.6%), Jalen Suggs (9.6%), and Jayson Tatum (9.6%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-11-13",
+        "text": "All of which has rival executives wondering if Anthony Black might eventually be available.The 22-year-old guard didn\u2019t come to terms with the Magic on an extension during the summer, and is now on track to be a restricted free agent next offseason. And considering the massive deals already on Orlando\u2019s books, with Franz Wagner, Paolo Banchero, Desmond Bane and Jalen Suggs all making north of $30 million annually on long-term deals, the confusion about how Black\u2019s payday might fit in has heightened the curiosity among his admirers. Yet team and league sources with knowledge of the Magic\u2019s thinking pushed back on the idea that Black might ultimately be the odd man out.New York Times",
+        "text_html": "<a href=\"https://www.nytimes.com/athletic/7778064/2026/11/13/nba-trade-buzz-kyrie-irving-anthony-davis/\" target=\"_blank\" style=\"color: #1a73e8;\">All of which has rival executives wondering if Anthony Black might eventually be available.</a> The 22-year-old guard didn\u2019t come to terms with the Magic on an extension during the summer, and is now on track to be a restricted free agent next offseason. And considering the massive deals already on Orlando\u2019s books, with Franz Wagner, Paolo Banchero, Desmond Bane and Jalen Suggs all making north of $30 million annually on long-term deals, the confusion about how Black\u2019s payday might fit in has heightened the curiosity among his admirers. Yet team and league sources with knowledge of the Magic\u2019s thinking pushed back on the idea that Black might ultimately be the odd man out.",
+        "outlet": "New York Times",
+        "source_url": "https://www.nytimes.com/athletic/7778064/2026/11/13/nba-trade-buzz-kyrie-irving-anthony-davis/"
+      }
+    ],
     "Caleb Martin": [
       {
         "date": "2026-11-29",
@@ -2412,20 +2488,6 @@
         "text_html": "<a href=\"https://www.bostonglobe.com/2026/11/09/sports/jayson-tatum-jaylen-brown-relationship/\" target=\"_blank\" style=\"color: #1a73e8;\">Jaylen Brown never asked for a trade, but once informed the Celtics were shopping him, he submitted a list of his preferred destinations and teams he preferred not to play for. Philadelphia was on neither list. According to NBA sources, Brown was interested in the Nets,</a> but Brooklyn management was wary because of his past support of Kyrie Irving during Irving\u2019s controversial tenure with the team, which included a suspension over sharing posts on social media containing antisemitic tropes.",
         "outlet": "Boston Globe",
         "source_url": "https://www.bostonglobe.com/2026/11/09/sports/jayson-tatum-jaylen-brown-relationship/"
-      },
-      {
-        "date": "2026-11-02",
-        "text": "SiriusXM NBA Radio:\"The Mavs have consistently told teams they don't even want to field your call\"@TheSteinLine tells @BGeltzNBA why Kyrie Irving isn't availablex.com",
-        "text_html": "SiriusXM NBA Radio: <a href=\"https://x.com/SiriusXMNBA/status/2117358801456091453?a=BUdG_bYWXHMfeKkgarA&s=20\" target=\"_blank\" style=\"color: #1a73e8;\">\"The Mavs have consistently told teams they don't even want to field your call\"</a> @TheSteinLine tells @BGeltzNBA why Kyrie Irving isn't available",
-        "outlet": "x.com",
-        "source_url": "https://x.com/SiriusXMNBA/status/2117358801456091453?a=BUdG_bYWXHMfeKkgarA&s=20"
-      },
-      {
-        "date": "2026-11-02",
-        "text": "Tim MacMahon on Kyrie Irving:\"Going into the season, I would have said more likely than not, he gets moved by the deadline, but I didn't feel super strong about it. The more I see the team, the more I think it's going to be awfully hard to trade him.Not that there won't be a big market, there will be, but if they've got a chance to compete for a play-in, playoff spot, I just think it's going to be really tough to move Kyrie. Also, as much as he means to that locker room as well as he's working with Luka, it was beautiful basketball.\"YouTube",
-        "text_html": "Tim MacMahon on Kyrie Irving: <a href=\"https://www.youtube.com/watch?v=v2NpIFU-Pxg&t=613s\" target=\"_blank\" style=\"color: #1a73e8;\">\"Going into the season, I would have said more likely than not, he gets moved by the deadline, but I didn't feel super strong about it. The more I see the team, the more I think it's going to be awfully hard to trade him.</a> Not that there won't be a big market, there will be, but if they've got a chance to compete for a play-in, playoff spot, I just think it's going to be really tough to move Kyrie. Also, as much as he means to that locker room as well as he's working with Luka, it was beautiful basketball.\"",
-        "outlet": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=v2NpIFU-Pxg&t=613s"
       }
     ],
     "Pascal Siakam": [
@@ -2799,29 +2861,6 @@
         "source_url": "https://www.youtube.com/watch?v=Pg5_0Be3xfQ&t=753s"
       }
     ],
-    "Zach LaVine": [
-      {
-        "date": "2026-11-17",
-        "text": "Sirius XM NBA Radio:\u201cI would keep an eye on that name\u201dAmid their five-game winning streak, @IraHeatBeat suggests how Zach LaVine could be a nice addition to Miami\u2019s roster with @TheFrankIsola & @Scalabrinex.com",
-        "text_html": "Sirius XM NBA Radio: <a href=\"https://x.com/SiriusXMNBA/status/2122755397715218723?a=CVQmeW729Exv9kF8GYc&s=20\" target=\"_blank\" style=\"color: #1a73e8;\">\u201cI would keep an eye on that name\u201d</a> Amid their five-game winning streak, @IraHeatBeat suggests how Zach LaVine could be a nice addition to Miami\u2019s roster with @TheFrankIsola &amp; @Scalabrine",
-        "outlet": "x.com",
-        "source_url": "https://x.com/SiriusXMNBA/status/2122755397715218723?a=CVQmeW729Exv9kF8GYc&s=20"
-      },
-      {
-        "date": "2026-11-06",
-        "text": "Brian Windhorst: Domantas\u00a0Sabonis has praised Acuff several times and has gone to lengths to support him. Sources in Sacramento insist that Sabonis has taken a liking to the 19-year-old, appreciates his immense scoring talent and enjoys the process of playing with Acuff as he learns the league.Does Sabonis like every shot Acuff takes? Unlikely. Would it benefit both the 30-year-old Sabonis and the Kings to find a trade partner? Likely. The same goes for Malik Monk and Zach LaVine.ESPN",
-        "text_html": "Brian Windhorst: Domantas Sabonis has praised Acuff several times and has gone to lengths to support him. Sources in Sacramento insist that Sabonis has taken a liking to the 19-year-old, appreciates his immense scoring talent and enjoys the process of playing with Acuff as he learns the league. <a href=\"https://www.espn.com/nba/story/_/id/50371973/lebron-76ers-embiid-maxey-ty-jerome-grizzlies\" target=\"_blank\" style=\"color: #1a73e8;\">Does Sabonis like every shot Acuff takes? Unlikely. Would it benefit both the 30-year-old Sabonis and the Kings to find a trade partner? Likely. The same goes for Malik Monk and Zach LaVine.</a>",
-        "outlet": "ESPN",
-        "source_url": "https://www.espn.com/nba/story/_/id/50371973/lebron-76ers-embiid-maxey-ty-jerome-grizzlies"
-      },
-      {
-        "date": "2026-11-03",
-        "text": "On HoopsMatic over the past 24 hours, Bam Adebayo showed up in 6.2% of all trades built.Among those, he was most often sent to Sacramento (14.5%), Cleveland (9.2%), and Denver (9.2%), and the return pieces that came up most often were Evan Mobley (9.2%), Zach LaVine (9.2%), and Jaren Jackson Jr (7.9%).HoopsMatic",
-        "text_html": "<a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">On HoopsMatic over the past 24 hours, Bam Adebayo showed up in 6.2% of all trades built.</a> Among those, he was most often sent to Sacramento (14.5%), Cleveland (9.2%), and Denver (9.2%), and the return pieces that came up most often were Evan Mobley (9.2%), Zach LaVine (9.2%), and Jaren Jackson Jr (7.9%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
-      }
-    ],
     "Dyson Daniels": [
       {
         "date": "2026-11-17",
@@ -2865,22 +2904,6 @@
         "text_html": "What did you see from Jayson Tatum and Jaylen Brown in their short time together here? Did you see any tension issues, anything like that? Nikola Vucevic: \u2018No, honestly no. <a href=\"https://www.youtube.com/watch?v=mu0k9V7jXhM&t=176s\" target=\"_blank\" style=\"color: #1a73e8;\">Both seemed to get along well and work well on the court and off the court. During the time I was around, I didn't see anything that made me think that.</a> I think there is a lot of speculation out of the media because of the trade and everything. I think the trade was more so made because of the financial restrictions and it is just sometimes how it goes in sports. Both are great guys, both high-level professionals trying to do things the right way and trying to win.\u2019",
         "outlet": "YouTube",
         "source_url": "https://www.youtube.com/watch?v=mu0k9V7jXhM&t=176s"
-      }
-    ],
-    "Jayson Tatum": [
-      {
-        "date": "2026-11-17",
-        "text": "What did you see from Jayson Tatum and Jaylen Brown in their short time together here? Did you see any tension issues, anything like that? Nikola Vucevic: \u2018No, honestly no.Both seemed to get along well and work well on the court and off the court. During the time I was around, I didn't see anything that made me think that.I think there is a lot of speculation out of the media because of the trade and everything. I think the trade was more so made because of the financial restrictions and it is just sometimes how it goes in sports. Both are great guys, both high-level professionals trying to do things the right way and trying to win.\u2019YouTube",
-        "text_html": "What did you see from Jayson Tatum and Jaylen Brown in their short time together here? Did you see any tension issues, anything like that? Nikola Vucevic: \u2018No, honestly no. <a href=\"https://www.youtube.com/watch?v=mu0k9V7jXhM&t=176s\" target=\"_blank\" style=\"color: #1a73e8;\">Both seemed to get along well and work well on the court and off the court. During the time I was around, I didn't see anything that made me think that.</a> I think there is a lot of speculation out of the media because of the trade and everything. I think the trade was more so made because of the financial restrictions and it is just sometimes how it goes in sports. Both are great guys, both high-level professionals trying to do things the right way and trying to win.\u2019",
-        "outlet": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=mu0k9V7jXhM&t=176s"
-      },
-      {
-        "date": "2026-11-10",
-        "text": "Kris Rhim:Shams reports here that Jaylen Brown and Jayson Tatum spoke last June in France, after Boston's failed trade for Giannis. Shams said that brown confronted Tatum at a dinner to discuss their future as a duox.com",
-        "text_html": "Kris Rhim: <a href=\"https://x.com/krisrhim1/status/2120265813878022355\" target=\"_blank\" style=\"color: #1a73e8;\">Shams reports here that Jaylen Brown and Jayson Tatum spoke last June in France, after Boston's failed trade for Giannis</a>. Shams said that brown confronted Tatum at a dinner to discuss their future as a duo",
-        "outlet": "x.com",
-        "source_url": "https://x.com/krisrhim1/status/2120265813878022355"
       }
     ],
     "Zion Williamson": [
@@ -3011,15 +3034,6 @@
         "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">On HoopsMatic over the past 24 hours, De'Aaron Fox showed up in 7.6% of all trades built.</a> Among those, he was most often sent to Charlotte (10.2%), Orlando (8.0%), and Chicago (6.8%), and the return pieces that came up most often were Grayson Allen (9.1%), Desmond Bane (8.0%), and Grant Williams (6.8%).",
         "outlet": "HoopsMatic",
         "source_url": "https://hoopsmatic.com/"
-      }
-    ],
-    "Jalen Suggs": [
-      {
-        "date": "2026-11-13",
-        "text": "All of which has rival executives wondering if Anthony Black might eventually be available.The 22-year-old guard didn\u2019t come to terms with the Magic on an extension during the summer, and is now on track to be a restricted free agent next offseason. And considering the massive deals already on Orlando\u2019s books, with Franz Wagner, Paolo Banchero, Desmond Bane and Jalen Suggs all making north of $30 million annually on long-term deals, the confusion about how Black\u2019s payday might fit in has heightened the curiosity among his admirers. Yet team and league sources with knowledge of the Magic\u2019s thinking pushed back on the idea that Black might ultimately be the odd man out.New York Times",
-        "text_html": "<a href=\"https://www.nytimes.com/athletic/7778064/2026/11/13/nba-trade-buzz-kyrie-irving-anthony-davis/\" target=\"_blank\" style=\"color: #1a73e8;\">All of which has rival executives wondering if Anthony Black might eventually be available.</a> The 22-year-old guard didn\u2019t come to terms with the Magic on an extension during the summer, and is now on track to be a restricted free agent next offseason. And considering the massive deals already on Orlando\u2019s books, with Franz Wagner, Paolo Banchero, Desmond Bane and Jalen Suggs all making north of $30 million annually on long-term deals, the confusion about how Black\u2019s payday might fit in has heightened the curiosity among his admirers. Yet team and league sources with knowledge of the Magic\u2019s thinking pushed back on the idea that Black might ultimately be the odd man out.",
-        "outlet": "New York Times",
-        "source_url": "https://www.nytimes.com/athletic/7778064/2026/11/13/nba-trade-buzz-kyrie-irving-anthony-davis/"
       }
     ],
     "Franz Wagner": [
@@ -3454,6 +3468,21 @@
     ]
   },
   "daily_counts": {
+    "Zach LaVine": {
+      "2026-11-30": 2,
+      "2026-11-17": 1,
+      "2026-11-06": 1,
+      "2026-11-03": 1
+    },
+    "Jayson Tatum": {
+      "2026-11-30": 1,
+      "2026-11-17": 1,
+      "2026-11-10": 1
+    },
+    "Jalen Suggs": {
+      "2026-11-30": 1,
+      "2026-11-13": 1
+    },
     "Caleb Martin": {
       "2026-11-29": 1,
       "2026-11-08": 1
@@ -3622,8 +3651,7 @@
       "2026-11-19": 2,
       "2026-11-14": 1,
       "2026-11-10": 1,
-      "2026-11-09": 1,
-      "2026-11-02": 2
+      "2026-11-09": 1
     },
     "Pascal Siakam": {
       "2026-11-20": 1
@@ -3705,11 +3733,6 @@
       "2026-11-07": 1,
       "2026-11-06": 1
     },
-    "Zach LaVine": {
-      "2026-11-17": 1,
-      "2026-11-06": 1,
-      "2026-11-03": 1
-    },
     "Dyson Daniels": {
       "2026-11-17": 1
     },
@@ -3724,10 +3747,6 @@
     },
     "Nikola Vucevic": {
       "2026-11-17": 1
-    },
-    "Jayson Tatum": {
-      "2026-11-17": 1,
-      "2026-11-10": 1
     },
     "Zion Williamson": {
       "2026-11-16": 2,
@@ -3759,9 +3778,6 @@
     "Desmond Bane": {
       "2026-11-13": 1,
       "2026-11-09": 1
-    },
-    "Jalen Suggs": {
-      "2026-11-13": 1
     },
     "Franz Wagner": {
       "2026-11-13": 1
