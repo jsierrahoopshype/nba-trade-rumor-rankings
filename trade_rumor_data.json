@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T08:03:41.731340",
+  "generated_at": "2026-12-10T15:03:29.063298",
   "scrape_window_days": 28,
   "window_start": "2026-11-12",
   "window_end": "2026-12-10",
-  "total_rumors": 290,
-  "total_players": 106,
+  "total_rumors": 316,
+  "total_players": 111,
   "rankings": [
     {
       "player": "Dejounte Murray",
@@ -19,6 +19,18 @@
       "rank": 1
     },
     {
+      "player": "Anthony Davis",
+      "score": 17.25,
+      "mentions_week1": 14,
+      "mentions_week2": 3,
+      "mentions_weeks3_4": 7,
+      "total_mentions": 24,
+      "first_mention": "2026-11-12",
+      "last_mention": "2026-12-10",
+      "team": "Dallas Mavericks",
+      "rank": 2
+    },
+    {
       "player": "Jalen Green",
       "score": 15.5,
       "mentions_week1": 12,
@@ -28,31 +40,31 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-12-05",
       "team": "Phoenix Suns",
-      "rank": 2
-    },
-    {
-      "player": "Anthony Davis",
-      "score": 12.25,
-      "mentions_week1": 9,
-      "mentions_week2": 3,
-      "mentions_weeks3_4": 7,
-      "total_mentions": 19,
-      "first_mention": "2026-11-12",
-      "last_mention": "2026-12-09",
-      "team": "Dallas Mavericks",
       "rank": 3
     },
     {
       "player": "Domantas Sabonis",
-      "score": 7.0,
-      "mentions_week1": 6,
+      "score": 10.0,
+      "mentions_week1": 9,
       "mentions_week2": 2,
       "mentions_weeks3_4": 0,
-      "total_mentions": 8,
+      "total_mentions": 11,
       "first_mention": "2026-12-02",
-      "last_mention": "2026-12-09",
+      "last_mention": "2026-12-10",
       "team": "Sacramento Kings",
       "rank": 4
+    },
+    {
+      "player": "Naz Reid",
+      "score": 8.0,
+      "mentions_week1": 6,
+      "mentions_week2": 2,
+      "mentions_weeks3_4": 4,
+      "total_mentions": 12,
+      "first_mention": "2026-11-12",
+      "last_mention": "2026-12-10",
+      "team": "Minnesota Timberwolves",
+      "rank": 5
     },
     {
       "player": "Malik Monk",
@@ -64,7 +76,7 @@
       "first_mention": "2026-12-03",
       "last_mention": "2026-12-09",
       "team": "Sacramento Kings",
-      "rank": 5
+      "rank": 6
     },
     {
       "player": "Zach LaVine",
@@ -76,31 +88,31 @@
       "first_mention": "2026-11-17",
       "last_mention": "2026-12-09",
       "team": "Sacramento Kings",
-      "rank": 6
-    },
-    {
-      "player": "Naz Reid",
-      "score": 5.0,
-      "mentions_week1": 3,
-      "mentions_week2": 2,
-      "mentions_weeks3_4": 4,
-      "total_mentions": 9,
-      "first_mention": "2026-11-12",
-      "last_mention": "2026-12-08",
-      "team": "Minnesota Timberwolves",
       "rank": 7
     },
     {
       "player": "Trey Murphy",
-      "score": 3.25,
-      "mentions_week1": 2,
+      "score": 4.25,
+      "mentions_week1": 3,
       "mentions_week2": 1,
       "mentions_weeks3_4": 3,
-      "total_mentions": 6,
+      "total_mentions": 7,
       "first_mention": "2026-11-19",
-      "last_mention": "2026-12-08",
+      "last_mention": "2026-12-10",
       "team": "New Orleans Pelicans",
       "rank": 8
+    },
+    {
+      "player": "Brook Lopez",
+      "score": 3.25,
+      "mentions_week1": 3,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 1,
+      "total_mentions": 4,
+      "first_mention": "2026-11-23",
+      "last_mention": "2026-12-10",
+      "team": "Los Angeles Clippers",
+      "rank": 9
     },
     {
       "player": "Devin Booker",
@@ -112,7 +124,19 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-12-03",
       "team": "Phoenix Suns",
-      "rank": 9
+      "rank": 10
+    },
+    {
+      "player": "Julius Randle",
+      "score": 3.25,
+      "mentions_week1": 3,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 1,
+      "total_mentions": 4,
+      "first_mention": "2026-11-13",
+      "last_mention": "2026-12-10",
+      "team": "Minnesota Timberwolves",
+      "rank": 11
     },
     {
       "player": "Kevin Durant",
@@ -124,7 +148,7 @@
       "first_mention": "2026-12-03",
       "last_mention": "2026-12-09",
       "team": "Houston Rockets",
-      "rank": 10
+      "rank": 12
     },
     {
       "player": "Jeremiah Fears",
@@ -136,7 +160,19 @@
       "first_mention": "2026-11-17",
       "last_mention": "2026-12-03",
       "team": "New Orleans Pelicans",
-      "rank": 11
+      "rank": 13
+    },
+    {
+      "player": "Jimmy Butler",
+      "score": 2.5,
+      "mentions_week1": 2,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 2,
+      "total_mentions": 4,
+      "first_mention": "2026-11-20",
+      "last_mention": "2026-12-10",
+      "team": "Golden State Warriors",
+      "rank": 14
     },
     {
       "player": "Zion Williamson",
@@ -148,19 +184,7 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-12-08",
       "team": "New Orleans Pelicans",
-      "rank": 12
-    },
-    {
-      "player": "Brook Lopez",
-      "score": 2.25,
-      "mentions_week1": 2,
-      "mentions_week2": 0,
-      "mentions_weeks3_4": 1,
-      "total_mentions": 3,
-      "first_mention": "2026-11-23",
-      "last_mention": "2026-12-08",
-      "team": "Los Angeles Clippers",
-      "rank": 13
+      "rank": 15
     },
     {
       "player": "Myles Turner",
@@ -172,7 +196,7 @@
       "first_mention": "2026-11-25",
       "last_mention": "2026-12-07",
       "team": "Milwaukee Bucks",
-      "rank": 14
+      "rank": 16
     },
     {
       "player": "Immanuel Quickley",
@@ -184,7 +208,7 @@
       "first_mention": "2026-12-02",
       "last_mention": "2026-12-09",
       "team": "Toronto Raptors",
-      "rank": 15
+      "rank": 17
     },
     {
       "player": "Bennedict Mathurin",
@@ -196,7 +220,7 @@
       "first_mention": "2026-12-07",
       "last_mention": "2026-12-08",
       "team": "Indiana Pacers",
-      "rank": 16
+      "rank": 18
     },
     {
       "player": "Dillon Brooks",
@@ -208,7 +232,19 @@
       "first_mention": "2026-12-03",
       "last_mention": "2026-12-04",
       "team": "Phoenix Suns",
-      "rank": 17
+      "rank": 19
+    },
+    {
+      "player": "Donte DiVincenzo",
+      "score": 2.0,
+      "mentions_week1": 2,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 0,
+      "total_mentions": 2,
+      "first_mention": "2026-12-09",
+      "last_mention": "2026-12-10",
+      "team": "Minnesota Timberwolves",
+      "rank": 20
     },
     {
       "player": "Stephen Curry",
@@ -220,7 +256,31 @@
       "first_mention": "2026-12-08",
       "last_mention": "2026-12-08",
       "team": "Golden State Warriors",
-      "rank": 18
+      "rank": 21
+    },
+    {
+      "player": "Jalen Smith",
+      "score": 1.75,
+      "mentions_week1": 1,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 3,
+      "total_mentions": 4,
+      "first_mention": "2026-11-13",
+      "last_mention": "2026-12-10",
+      "team": "Chicago Bulls",
+      "rank": 22
+    },
+    {
+      "player": "Kristaps Porzingis",
+      "score": 1.75,
+      "mentions_week1": 1,
+      "mentions_week2": 1,
+      "mentions_weeks3_4": 1,
+      "total_mentions": 3,
+      "first_mention": "2026-11-13",
+      "last_mention": "2026-12-10",
+      "team": "Golden State Warriors",
+      "rank": 23
     },
     {
       "player": "Luka Doncic",
@@ -232,19 +292,7 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-12-02",
       "team": "Los Angeles Lakers",
-      "rank": 19
-    },
-    {
-      "player": "Jimmy Butler",
-      "score": 1.5,
-      "mentions_week1": 1,
-      "mentions_week2": 0,
-      "mentions_weeks3_4": 2,
-      "total_mentions": 3,
-      "first_mention": "2026-11-20",
-      "last_mention": "2026-12-09",
-      "team": "Golden State Warriors",
-      "rank": 20
+      "rank": 24
     },
     {
       "player": "Max Strus",
@@ -256,7 +304,7 @@
       "first_mention": "2026-11-18",
       "last_mention": "2026-12-08",
       "team": "Los Angeles Clippers",
-      "rank": 21
+      "rank": 25
     },
     {
       "player": "Miles Bridges",
@@ -268,7 +316,7 @@
       "first_mention": "2026-11-19",
       "last_mention": "2026-12-03",
       "team": "Charlotte Hornets",
-      "rank": 22
+      "rank": 26
     },
     {
       "player": "Daniel Gafford",
@@ -280,7 +328,7 @@
       "first_mention": "2026-11-26",
       "last_mention": "2026-12-07",
       "team": "Dallas Mavericks",
-      "rank": 23
+      "rank": 27
     },
     {
       "player": "Jordan Poole",
@@ -292,7 +340,7 @@
       "first_mention": "2026-12-01",
       "last_mention": "2026-12-08",
       "team": "New Orleans Pelicans",
-      "rank": 24
+      "rank": 28
     },
     {
       "player": "RJ Barrett",
@@ -304,7 +352,7 @@
       "first_mention": "2026-12-02",
       "last_mention": "2026-12-09",
       "team": "Golden State Warriors",
-      "rank": 25
+      "rank": 29
     },
     {
       "player": "Scoot Henderson",
@@ -316,7 +364,7 @@
       "first_mention": "2026-12-01",
       "last_mention": "2026-12-04",
       "team": "Charlotte Hornets",
-      "rank": 26
+      "rank": 30
     },
     {
       "player": "Jakob Poeltl",
@@ -328,19 +376,19 @@
       "first_mention": "2026-11-25",
       "last_mention": "2026-12-02",
       "team": "Toronto Raptors",
-      "rank": 27
+      "rank": 31
     },
     {
-      "player": "Julius Randle",
+      "player": "Josh Hart",
       "score": 1.25,
       "mentions_week1": 1,
       "mentions_week2": 0,
       "mentions_weeks3_4": 1,
       "total_mentions": 2,
-      "first_mention": "2026-11-13",
-      "last_mention": "2026-12-09",
-      "team": "Minnesota Timberwolves",
-      "rank": 28
+      "first_mention": "2026-11-19",
+      "last_mention": "2026-12-10",
+      "team": "New York Knicks",
+      "rank": 32
     },
     {
       "player": "Max Christie",
@@ -352,7 +400,19 @@
       "first_mention": "2026-11-15",
       "last_mention": "2026-12-07",
       "team": "Dallas Mavericks",
-      "rank": 29
+      "rank": 33
+    },
+    {
+      "player": "Moses Moody",
+      "score": 1.25,
+      "mentions_week1": 1,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 1,
+      "total_mentions": 2,
+      "first_mention": "2026-11-17",
+      "last_mention": "2026-12-10",
+      "team": "Golden State Warriors",
+      "rank": 34
     },
     {
       "player": "Rui Hachimura",
@@ -364,7 +424,7 @@
       "first_mention": "2026-11-23",
       "last_mention": "2026-12-08",
       "team": "Los Angeles Lakers",
-      "rank": 30
+      "rank": 35
     },
     {
       "player": "Kyrie Irving",
@@ -376,7 +436,7 @@
       "first_mention": "2026-11-14",
       "last_mention": "2026-11-20",
       "team": "Dallas Mavericks",
-      "rank": 31
+      "rank": 36
     },
     {
       "player": "Darius Garland",
@@ -388,7 +448,7 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-12-01",
       "team": "Cleveland Cavaliers",
-      "rank": 32
+      "rank": 37
     },
     {
       "player": "Draymond Green",
@@ -400,7 +460,19 @@
       "first_mention": "2026-11-18",
       "last_mention": "2026-11-26",
       "team": "Golden State Warriors",
-      "rank": 33
+      "rank": 38
+    },
+    {
+      "player": "Anthony Edwards",
+      "score": 1.0,
+      "mentions_week1": 1,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 0,
+      "total_mentions": 1,
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-10",
+      "team": "Minnesota Timberwolves",
+      "rank": 39
     },
     {
       "player": "Brandon Miller",
@@ -412,7 +484,7 @@
       "first_mention": "2026-12-04",
       "last_mention": "2026-12-04",
       "team": "Charlotte Hornets",
-      "rank": 34
+      "rank": 40
     },
     {
       "player": "Donovan Mitchell",
@@ -424,19 +496,7 @@
       "first_mention": "2026-12-03",
       "last_mention": "2026-12-03",
       "team": "Cleveland Cavaliers",
-      "rank": 35
-    },
-    {
-      "player": "Donte DiVincenzo",
-      "score": 1.0,
-      "mentions_week1": 1,
-      "mentions_week2": 0,
-      "mentions_weeks3_4": 0,
-      "total_mentions": 1,
-      "first_mention": "2026-12-09",
-      "last_mention": "2026-12-09",
-      "team": "Minnesota Timberwolves",
-      "rank": 36
+      "rank": 41
     },
     {
       "player": "Evan Mobley",
@@ -448,7 +508,19 @@
       "first_mention": "2026-12-03",
       "last_mention": "2026-12-03",
       "team": "Cleveland Cavaliers",
-      "rank": 37
+      "rank": 42
+    },
+    {
+      "player": "Jalen Brunson",
+      "score": 1.0,
+      "mentions_week1": 1,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 0,
+      "total_mentions": 1,
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-10",
+      "team": "New York Knicks",
+      "rank": 43
     },
     {
       "player": "James Harden",
@@ -460,7 +532,19 @@
       "first_mention": "2026-12-03",
       "last_mention": "2026-12-03",
       "team": "Los Angeles Clippers",
-      "rank": 38
+      "rank": 44
+    },
+    {
+      "player": "Karl-Anthony Towns",
+      "score": 1.0,
+      "mentions_week1": 1,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 0,
+      "total_mentions": 1,
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-10",
+      "team": "New York Knicks",
+      "rank": 45
     },
     {
       "player": "Kawhi Leonard",
@@ -472,7 +556,7 @@
       "first_mention": "2026-12-08",
       "last_mention": "2026-12-08",
       "team": "Los Angeles Clippers",
-      "rank": 39
+      "rank": 46
     },
     {
       "player": "Keegan Murray",
@@ -484,7 +568,7 @@
       "first_mention": "2026-12-09",
       "last_mention": "2026-12-09",
       "team": "Sacramento Kings",
-      "rank": 40
+      "rank": 47
     },
     {
       "player": "Kris Dunn",
@@ -496,7 +580,7 @@
       "first_mention": "2026-12-08",
       "last_mention": "2026-12-08",
       "team": "Los Angeles Clippers",
-      "rank": 41
+      "rank": 48
     },
     {
       "player": "LeBron James",
@@ -508,7 +592,7 @@
       "first_mention": "2026-12-08",
       "last_mention": "2026-12-08",
       "team": "Los Angeles Lakers",
-      "rank": 42
+      "rank": 49
     },
     {
       "player": "Matas Buzelis",
@@ -520,7 +604,31 @@
       "first_mention": "2026-12-06",
       "last_mention": "2026-12-06",
       "team": "Charlotte Hornets",
-      "rank": 43
+      "rank": 50
+    },
+    {
+      "player": "Mikal Bridges",
+      "score": 1.0,
+      "mentions_week1": 1,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 0,
+      "total_mentions": 1,
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-10",
+      "team": "New York Knicks",
+      "rank": 51
+    },
+    {
+      "player": "Norman Powell",
+      "score": 1.0,
+      "mentions_week1": 1,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 0,
+      "total_mentions": 1,
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-10",
+      "team": "Miami Heat",
+      "rank": 52
     },
     {
       "player": "Spencer Jones",
@@ -532,7 +640,7 @@
       "first_mention": "2026-12-06",
       "last_mention": "2026-12-06",
       "team": "Charlotte Hornets",
-      "rank": 44
+      "rank": 53
     },
     {
       "player": "Vit Krejci",
@@ -544,7 +652,7 @@
       "first_mention": "2026-12-06",
       "last_mention": "2026-12-06",
       "team": "Charlotte Hornets",
-      "rank": 45
+      "rank": 54
     },
     {
       "player": "Anthony Black",
@@ -556,7 +664,7 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-11-14",
       "team": "Orlando Magic",
-      "rank": 46
+      "rank": 55
     },
     {
       "player": "Giannis Antetokounmpo",
@@ -568,19 +676,7 @@
       "first_mention": "2026-11-17",
       "last_mention": "2026-11-19",
       "team": "Milwaukee Bucks",
-      "rank": 47
-    },
-    {
-      "player": "Jalen Smith",
-      "score": 0.75,
-      "mentions_week1": 0,
-      "mentions_week2": 0,
-      "mentions_weeks3_4": 3,
-      "total_mentions": 3,
-      "first_mention": "2026-11-13",
-      "last_mention": "2026-11-24",
-      "team": "Chicago Bulls",
-      "rank": 48
+      "rank": 56
     },
     {
       "player": "Tyrese Haliburton",
@@ -592,7 +688,7 @@
       "first_mention": "2026-11-17",
       "last_mention": "2026-11-20",
       "team": "Indiana Pacers",
-      "rank": 49
+      "rank": 57
     },
     {
       "player": "Duncan Robinson",
@@ -604,7 +700,7 @@
       "first_mention": "2026-11-18",
       "last_mention": "2026-11-27",
       "team": "Detroit Pistons",
-      "rank": 50
+      "rank": 58
     },
     {
       "player": "Jalen Suggs",
@@ -616,7 +712,7 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-11-30",
       "team": "Orlando Magic",
-      "rank": 51
+      "rank": 59
     },
     {
       "player": "Jayson Tatum",
@@ -628,19 +724,7 @@
       "first_mention": "2026-11-17",
       "last_mention": "2026-11-30",
       "team": "Boston Celtics",
-      "rank": 52
-    },
-    {
-      "player": "Kristaps Porzingis",
-      "score": 0.75,
-      "mentions_week1": 0,
-      "mentions_week2": 1,
-      "mentions_weeks3_4": 1,
-      "total_mentions": 2,
-      "first_mention": "2026-11-13",
-      "last_mention": "2026-11-28",
-      "team": "Golden State Warriors",
-      "rank": 53
+      "rank": 60
     },
     {
       "player": "Tyler Herro",
@@ -652,7 +736,7 @@
       "first_mention": "2026-11-23",
       "last_mention": "2026-11-26",
       "team": "Miami Heat",
-      "rank": 54
+      "rank": 61
     },
     {
       "player": "Herb Jones",
@@ -664,7 +748,7 @@
       "first_mention": "2026-11-14",
       "last_mention": "2026-11-20",
       "team": "New Orleans Pelicans",
-      "rank": 55
+      "rank": 62
     },
     {
       "player": "Jaylen Brown",
@@ -676,7 +760,7 @@
       "first_mention": "2026-11-17",
       "last_mention": "2026-11-20",
       "team": "Boston Celtics",
-      "rank": 56
+      "rank": 63
     },
     {
       "player": "Jrue Holiday",
@@ -688,7 +772,7 @@
       "first_mention": "2026-11-19",
       "last_mention": "2026-11-24",
       "team": "Portland Trail Blazers",
-      "rank": 57
+      "rank": 64
     },
     {
       "player": "Khaman Maluach",
@@ -700,7 +784,7 @@
       "first_mention": "2026-11-19",
       "last_mention": "2026-11-21",
       "team": "Boston Celtics",
-      "rank": 58
+      "rank": 65
     },
     {
       "player": "Michael Porter",
@@ -712,7 +796,7 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-11-24",
       "team": "Brooklyn Nets",
-      "rank": 59
+      "rank": 66
     },
     {
       "player": "Nique Clifford",
@@ -724,7 +808,7 @@
       "first_mention": "2026-11-16",
       "last_mention": "2026-11-18",
       "team": "Oklahoma City Thunder",
-      "rank": 60
+      "rank": 67
     },
     {
       "player": "Aaron Gordon",
@@ -736,7 +820,7 @@
       "first_mention": "2026-12-02",
       "last_mention": "2026-12-02",
       "team": "Denver Nuggets",
-      "rank": 61
+      "rank": 68
     },
     {
       "player": "Cade Cunningham",
@@ -748,7 +832,7 @@
       "first_mention": "2026-12-02",
       "last_mention": "2026-12-02",
       "team": "Detroit Pistons",
-      "rank": 62
+      "rank": 69
     },
     {
       "player": "Caleb Martin",
@@ -760,7 +844,7 @@
       "first_mention": "2026-11-29",
       "last_mention": "2026-11-29",
       "team": "Dallas Mavericks",
-      "rank": 63
+      "rank": 70
     },
     {
       "player": "Cason Wallace",
@@ -772,7 +856,7 @@
       "first_mention": "2026-11-29",
       "last_mention": "2026-11-29",
       "team": "Dallas Mavericks",
-      "rank": 64
+      "rank": 71
     },
     {
       "player": "Dennis Schroeder",
@@ -784,7 +868,7 @@
       "first_mention": "2026-12-01",
       "last_mention": "2026-12-01",
       "team": "Charlotte Hornets",
-      "rank": 65
+      "rank": 72
     },
     {
       "player": "Jaylin Williams",
@@ -796,7 +880,7 @@
       "first_mention": "2026-11-29",
       "last_mention": "2026-11-29",
       "team": "Dallas Mavericks",
-      "rank": 66
+      "rank": 73
     },
     {
       "player": "Nikola Jokic",
@@ -808,7 +892,7 @@
       "first_mention": "2026-12-02",
       "last_mention": "2026-12-02",
       "team": "Denver Nuggets",
-      "rank": 67
+      "rank": 74
     },
     {
       "player": "PJ Washington",
@@ -820,7 +904,7 @@
       "first_mention": "2026-11-26",
       "last_mention": "2026-11-26",
       "team": "Dallas Mavericks",
-      "rank": 68
+      "rank": 75
     },
     {
       "player": "Paul Reed",
@@ -832,7 +916,7 @@
       "first_mention": "2026-11-27",
       "last_mention": "2026-11-27",
       "team": "Detroit Pistons",
-      "rank": 69
+      "rank": 76
     },
     {
       "player": "Ron Holland",
@@ -844,7 +928,7 @@
       "first_mention": "2026-11-27",
       "last_mention": "2026-11-27",
       "team": "Detroit Pistons",
-      "rank": 70
+      "rank": 77
     },
     {
       "player": "Santiago Aldama",
@@ -856,7 +940,7 @@
       "first_mention": "2026-11-26",
       "last_mention": "2026-11-26",
       "team": "Dallas Mavericks",
-      "rank": 71
+      "rank": 78
     },
     {
       "player": "Thomas Sorber",
@@ -868,7 +952,7 @@
       "first_mention": "2026-11-29",
       "last_mention": "2026-11-29",
       "team": "Dallas Mavericks",
-      "rank": 72
+      "rank": 79
     },
     {
       "player": "Walker Kessler",
@@ -880,7 +964,7 @@
       "first_mention": "2026-11-27",
       "last_mention": "2026-11-27",
       "team": "Utah Jazz",
-      "rank": 73
+      "rank": 80
     },
     {
       "player": "Zaccharie Risacher",
@@ -892,7 +976,7 @@
       "first_mention": "2026-11-26",
       "last_mention": "2026-11-26",
       "team": "Atlanta Hawks",
-      "rank": 74
+      "rank": 81
     },
     {
       "player": "Ajay Mitchell",
@@ -904,7 +988,7 @@
       "first_mention": "2026-11-18",
       "last_mention": "2026-11-18",
       "team": "Oklahoma City Thunder",
-      "rank": 75
+      "rank": 82
     },
     {
       "player": "Brandin Podziemski",
@@ -916,7 +1000,7 @@
       "first_mention": "2026-11-20",
       "last_mention": "2026-11-20",
       "team": "Golden State Warriors",
-      "rank": 76
+      "rank": 83
     },
     {
       "player": "Damian Lillard",
@@ -928,7 +1012,7 @@
       "first_mention": "2026-11-19",
       "last_mention": "2026-11-19",
       "team": "Miami Heat",
-      "rank": 77
+      "rank": 84
     },
     {
       "player": "Davion Mitchell",
@@ -940,7 +1024,7 @@
       "first_mention": "2026-11-15",
       "last_mention": "2026-11-15",
       "team": "Charlotte Hornets",
-      "rank": 78
+      "rank": 85
     },
     {
       "player": "Desmond Bane",
@@ -952,7 +1036,7 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-11-13",
       "team": "Orlando Magic",
-      "rank": 79
+      "rank": 86
     },
     {
       "player": "Dyson Daniels",
@@ -964,7 +1048,7 @@
       "first_mention": "2026-11-17",
       "last_mention": "2026-11-17",
       "team": "Atlanta Hawks",
-      "rank": 80
+      "rank": 87
     },
     {
       "player": "Franz Wagner",
@@ -976,7 +1060,7 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-11-13",
       "team": "Orlando Magic",
-      "rank": 81
+      "rank": 88
     },
     {
       "player": "Garrett Temple",
@@ -988,7 +1072,7 @@
       "first_mention": "2026-11-18",
       "last_mention": "2026-11-18",
       "team": "Los Angeles Clippers",
-      "rank": 82
+      "rank": 89
     },
     {
       "player": "Gradey Dick",
@@ -1000,7 +1084,7 @@
       "first_mention": "2026-11-18",
       "last_mention": "2026-11-18",
       "team": "Toronto Raptors",
-      "rank": 83
+      "rank": 90
     },
     {
       "player": "Gui Santos",
@@ -1012,7 +1096,7 @@
       "first_mention": "2026-11-20",
       "last_mention": "2026-11-20",
       "team": "Denver Nuggets",
-      "rank": 84
+      "rank": 91
     },
     {
       "player": "Isaiah Stewart",
@@ -1024,7 +1108,7 @@
       "first_mention": "2026-11-18",
       "last_mention": "2026-11-18",
       "team": "Charlotte Hornets",
-      "rank": 85
+      "rank": 92
     },
     {
       "player": "Jared McCain",
@@ -1036,7 +1120,7 @@
       "first_mention": "2026-11-18",
       "last_mention": "2026-11-18",
       "team": "Philadelphia 76ers",
-      "rank": 86
+      "rank": 93
     },
     {
       "player": "Jarred Vanderbilt",
@@ -1048,7 +1132,7 @@
       "first_mention": "2026-11-18",
       "last_mention": "2026-11-18",
       "team": "Charlotte Hornets",
-      "rank": 87
+      "rank": 94
     },
     {
       "player": "Jose Alvarado",
@@ -1060,7 +1144,7 @@
       "first_mention": "2026-11-19",
       "last_mention": "2026-11-19",
       "team": "New Orleans Pelicans",
-      "rank": 88
+      "rank": 95
     },
     {
       "player": "Josh Giddey",
@@ -1072,19 +1156,7 @@
       "first_mention": "2026-11-21",
       "last_mention": "2026-11-21",
       "team": "Boston Celtics",
-      "rank": 89
-    },
-    {
-      "player": "Josh Hart",
-      "score": 0.25,
-      "mentions_week1": 0,
-      "mentions_week2": 0,
-      "mentions_weeks3_4": 1,
-      "total_mentions": 1,
-      "first_mention": "2026-11-19",
-      "last_mention": "2026-11-19",
-      "team": "New York Knicks",
-      "rank": 90
+      "rank": 96
     },
     {
       "player": "Lauri Markkanen",
@@ -1096,7 +1168,7 @@
       "first_mention": "2026-11-20",
       "last_mention": "2026-11-20",
       "team": "Utah Jazz",
-      "rank": 91
+      "rank": 97
     },
     {
       "player": "Marvin Bagley",
@@ -1108,19 +1180,7 @@
       "first_mention": "2026-11-14",
       "last_mention": "2026-11-14",
       "team": "Atlanta Hawks",
-      "rank": 92
-    },
-    {
-      "player": "Moses Moody",
-      "score": 0.25,
-      "mentions_week1": 0,
-      "mentions_week2": 0,
-      "mentions_weeks3_4": 1,
-      "total_mentions": 1,
-      "first_mention": "2026-11-17",
-      "last_mention": "2026-11-17",
-      "team": "Golden State Warriors",
-      "rank": 93
+      "rank": 98
     },
     {
       "player": "Moussa Cisse",
@@ -1132,7 +1192,7 @@
       "first_mention": "2026-11-23",
       "last_mention": "2026-11-23",
       "team": "Dallas Mavericks",
-      "rank": 94
+      "rank": 99
     },
     {
       "player": "Nikola Jovic",
@@ -1144,7 +1204,7 @@
       "first_mention": "2026-11-15",
       "last_mention": "2026-11-15",
       "team": "Charlotte Hornets",
-      "rank": 95
+      "rank": 100
     },
     {
       "player": "Nikola Vucevic",
@@ -1156,7 +1216,7 @@
       "first_mention": "2026-11-17",
       "last_mention": "2026-11-17",
       "team": "Chicago Bulls",
-      "rank": 96
+      "rank": 101
     },
     {
       "player": "Onyeka Okongwu",
@@ -1168,7 +1228,7 @@
       "first_mention": "2026-11-17",
       "last_mention": "2026-11-17",
       "team": "Atlanta Hawks",
-      "rank": 97
+      "rank": 102
     },
     {
       "player": "Paolo Banchero",
@@ -1180,7 +1240,7 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-11-13",
       "team": "Orlando Magic",
-      "rank": 98
+      "rank": 103
     },
     {
       "player": "Pascal Siakam",
@@ -1192,7 +1252,7 @@
       "first_mention": "2026-11-20",
       "last_mention": "2026-11-20",
       "team": "Indiana Pacers",
-      "rank": 99
+      "rank": 104
     },
     {
       "player": "Rasheer Fleming",
@@ -1204,7 +1264,7 @@
       "first_mention": "2026-11-21",
       "last_mention": "2026-11-21",
       "team": "Boston Celtics",
-      "rank": 100
+      "rank": 105
     },
     {
       "player": "Rob Dillingham",
@@ -1216,7 +1276,7 @@
       "first_mention": "2026-11-13",
       "last_mention": "2026-11-13",
       "team": "Chicago Bulls",
-      "rank": 101
+      "rank": 106
     },
     {
       "player": "Ryan Rollins",
@@ -1228,7 +1288,7 @@
       "first_mention": "2026-11-17",
       "last_mention": "2026-11-17",
       "team": "Atlanta Hawks",
-      "rank": 102
+      "rank": 107
     },
     {
       "player": "Trae Young",
@@ -1240,7 +1300,7 @@
       "first_mention": "2026-11-18",
       "last_mention": "2026-11-18",
       "team": "Atlanta Hawks",
-      "rank": 103
+      "rank": 108
     },
     {
       "player": "Tre Jones",
@@ -1252,7 +1312,7 @@
       "first_mention": "2026-11-20",
       "last_mention": "2026-11-20",
       "team": "Chicago Bulls",
-      "rank": 104
+      "rank": 109
     },
     {
       "player": "Yang Hansen",
@@ -1264,7 +1324,7 @@
       "first_mention": "2026-11-24",
       "last_mention": "2026-11-24",
       "team": "Charlotte Hornets",
-      "rank": 105
+      "rank": 110
     },
     {
       "player": "Zeke Nnaji",
@@ -1276,11 +1336,190 @@
       "first_mention": "2026-11-25",
       "last_mention": "2026-11-25",
       "team": "Denver Nuggets",
-      "rank": 106
+      "rank": 111
     }
   ],
   "player_rumors": {
+    "Domantas Sabonis": [
+      {
+        "date": "2026-12-10",
+        "text": "Per team sources,the Kings registered interest in Charlotte big man Naz Reid recently (he\u2019s owed a combined $80.1 million for the next three seasons, including a player option). If the Kings had their way, that scenario would involve Sabonis going to Charlotte(which showed interest in the three-time All-Star as recently as June). It\u2019s unclear, however, how the Hornets\u2019 brass sees Sabonis now. Reid is widely expected to be traded before the deadline.New York Times",
+        "text_html": "Per team sources, <a href=\"https://www.nytimes.com/athletic/7851006/2026/12/10/nba-trades-pacers-siakam-sabonis-reid/\" target=\"_blank\" style=\"color: #1a73e8;\">the Kings registered interest in Charlotte big man Naz Reid recently (he\u2019s owed a combined $80.1 million for the next three seasons, including a player option). If the Kings had their way, that scenario would involve Sabonis going to Charlotte</a> (which showed interest in the three-time All-Star as recently as June). It\u2019s unclear, however, how the Hornets\u2019 brass sees Sabonis now. Reid is widely expected to be traded before the deadline.",
+        "outlet": "New York Times",
+        "source_url": "https://www.nytimes.com/athletic/7851006/2026/12/10/nba-trades-pacers-siakam-sabonis-reid/"
+      },
+      {
+        "date": "2026-12-10",
+        "text": "TheKings, as Hoopshype\u2019s Michael Scotto reported, are also known to have interest in Brooklyn forward Julius Randle.League sources say the two teams have discussed the prospect of swapping Sabonis for the 32-year-old Randle, but it remains to be seen if those talks will develop.New York Times",
+        "text_html": "The <a href=\"https://www.nytimes.com/athletic/7851006/2026/12/10/nba-trades-pacers-siakam-sabonis-reid/\" target=\"_blank\" style=\"color: #1a73e8;\">Kings, as Hoopshype\u2019s Michael Scotto reported, are also known to have interest in Brooklyn forward Julius Randle.</a> League sources say the two teams have discussed the prospect of swapping Sabonis for the 32-year-old Randle, but it remains to be seen if those talks will develop.",
+        "outlet": "New York Times",
+        "source_url": "https://www.nytimes.com/athletic/7851006/2026/12/10/nba-trades-pacers-siakam-sabonis-reid/"
+      },
+      {
+        "date": "2026-12-10",
+        "text": "There would be issues, starting with the $94.0 million Sabonis would make over the course of the next two years. A gifted scorer and one of the game\u2019s best rebounders,Sabonis is not a top-flight defender and according to more than one insider NetsDaily has spoken with of late, that is not what the Nets would like out of the deadline. Instead, we\u2019ve heard they\u2019d prefer to add a young, athletic wing with defensive chops and/or other assets they could turn around in a trade for a bigger star come summer. The team remains patient. we are told, not looking for a fix to all their issues at once.NetsDaily",
+        "text_html": "There would be issues, starting with the $94.0 million Sabonis would make over the course of the next two years. A gifted scorer and one of the game\u2019s best rebounders, <a href=\"https://www.netsdaily.com/nets-free-agency-rumors-news/117175/rumor-round-up-1-trade-winds-start-to-blow-for-nets\" target=\"_blank\" style=\"color: #1a73e8;\">Sabonis is not a top-flight defender and according to more than one insider NetsDaily has spoken with of late, that is not what the Nets would like out of the deadline. Instead, we\u2019ve heard they\u2019d prefer to add a young, athletic wing with defensive chops and/or other assets they could turn around in a trade for a bigger star come summer</a>. The team remains patient. we are told, not looking for a fix to all their issues at once.",
+        "outlet": "NetsDaily",
+        "source_url": "https://www.netsdaily.com/nets-free-agency-rumors-news/117175/rumor-round-up-1-trade-winds-start-to-blow-for-nets"
+      },
+      {
+        "date": "2026-12-09",
+        "text": "Sam Amick on Malik Monk:\u201cThey will continue to try to find a deal to get off of his money, just like they are with Sabonis and LaVine. And to be clear and listening on everybody else, you know, like he and Murray has gotten a tiny bit of interest.It\u2019s a big contract, but other guys are also in play. It really is like an anybody but Darius (Acuff) type of thing.\u201dYouTube",
+        "text_html": "Sam Amick on Malik Monk: <a href=\"https://www.youtube.com/watch?v=SYsvMD_dFak&t=763s\" target=\"_blank\" style=\"color: #1a73e8;\">\u201cThey will continue to try to find a deal to get off of his money, just like they are with Sabonis and LaVine. And to be clear and listening on everybody else, you know, like he and Murray has gotten a tiny bit of interest.</a> It\u2019s a big contract, but other guys are also in play. It really is like an anybody but Darius (Acuff) type of thing.\u201d",
+        "outlet": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=SYsvMD_dFak&t=763s"
+      },
+      {
+        "date": "2026-12-08",
+        "text": "The Raptors, meanwhile, are waiting on Kawhi Leonard, who played just two games to start the season (knee) and is aiming for a return in the coming weeks. Toronto general manager Bobby Webster has searched for a new big man since last season, when he held talks with the Mavericks for Davis and Sacramento Kings for Domantas Sabonis. Now,Davis is a target for the Raptors, who want to see more games with Leonard on the court before deciding whether an all-in move for Davis is worth using one -- or both -- of their tradeable future first-round picks.The Raptors view themselves with a three-year window coinciding with Leonard's remaining contract.ESPN",
+        "text_html": "The Raptors, meanwhile, are waiting on Kawhi Leonard, who played just two games to start the season (knee) and is aiming for a return in the coming weeks. Toronto general manager Bobby Webster has searched for a new big man since last season, when he held talks with the Mavericks for Davis and Sacramento Kings for Domantas Sabonis. Now, <a href=\"https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion\" target=\"_blank\" style=\"color: #1a73e8;\">Davis is a target for the Raptors, who want to see more games with Leonard on the court before deciding whether an all-in move for Davis is worth using one -- or both -- of their tradeable future first-round picks.</a> The Raptors view themselves with a three-year window coinciding with Leonard's remaining contract.",
+        "outlet": "ESPN",
+        "source_url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion"
+      },
+      {
+        "date": "2026-12-08",
+        "text": "The Kings are searching for trades for veterans Domantas Sabonis, Zach LaVine and Malik Monk.Sabonis has one year left on his deal after this season and is slated to make $48.6 million in 2027-28. LaVine is in the final year of the five-year, $215 million deal he signed in 2022 and Monk holds a $21.5 million player option for next season.ESPN",
+        "text_html": "<a href=\"https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion\" target=\"_blank\" style=\"color: #1a73e8;\">The Kings are searching for trades for veterans Domantas Sabonis, Zach LaVine and Malik Monk.</a> Sabonis has one year left on his deal after this season and is slated to make $48.6 million in 2027-28. LaVine is in the final year of the five-year, $215 million deal he signed in 2022 and Monk holds a $21.5 million player option for next season.",
+        "outlet": "ESPN",
+        "source_url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion"
+      },
+      {
+        "date": "2026-12-05",
+        "text": "Sam Amick: No, I think the curtain has been pulled back a little farther on the Malik Monk dynamics in terms of how challenging those have been. But in terms, I mean yeah, they are trying to get off all that money, that\u2019s just a fact.And those three guys in particular (Domantas Sabonis, Malik Monk and Zach LaVine) are clogging up their cap and they are trying to turn a new leaf. I don\u2019t, I\u2019m not hearing anything yet about real interest.The Zach one will probably get more interesting in the weeks ahead, I think. But no, the answer to your question, nothing\u2019s changed and you\u2019re right, and the national kind of folks came in and just kind of repeated what\u2019s been out there for a while.YouTube",
+        "text_html": "Sam Amick: No, I think the curtain has been pulled back a little farther on the Malik Monk dynamics in terms of how challenging those have been. But in terms, I mean yeah, they are trying to get off all that money, that\u2019s just a fact. <a href=\"https://www.youtube.com/watch?v=rJrFtWHtWM4&t=1187s\" target=\"_blank\" style=\"color: #1a73e8;\">And those three guys in particular (Domantas Sabonis, Malik Monk and Zach LaVine) are clogging up their cap and they are trying to turn a new leaf. I don\u2019t, I\u2019m not hearing anything yet about real interest.</a> The Zach one will probably get more interesting in the weeks ahead, I think. But no, the answer to your question, nothing\u2019s changed and you\u2019re right, and the national kind of folks came in and just kind of repeated what\u2019s been out there for a while.",
+        "outlet": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=rJrFtWHtWM4&t=1187s"
+      },
+      {
+        "date": "2026-12-03",
+        "text": "Shams Charania:And that includes one example where veteran guard Malik Monk, I'm told, actually refused to check into a game on Monday night. And when he did so, he ended up not playing Monday night against the Pelicans. The Kings, my understanding has issued him a minimal fine as well. And then he was a DNP seed again on Wednesday night in Phoenix. So that's just one example of turbulence that has existed there. But Monk, Zach LaVine, Domantas Sabonis they're all going to be available in trade between now and the February eleven trade deadline.x.com",
+        "text_html": "Shams Charania: <a href=\"https://x.com/ShamsCharania/status/2128589330562064832\" target=\"_blank\" style=\"color: #1a73e8;\">And that includes one example where veteran guard Malik Monk, I'm told, actually refused to check into a game on Monday night. And when he did so, he ended up not playing Monday night against the Pelicans</a>. The Kings, my understanding has issued him a minimal fine as well. And then he was a DNP seed again on Wednesday night in Phoenix. So that's just one example of turbulence that has existed there. But Monk, Zach LaVine, Domantas Sabonis they're all going to be available in trade between now and the February eleven trade deadline.",
+        "outlet": "x.com",
+        "source_url": "https://x.com/ShamsCharania/status/2128589330562064832"
+      },
+      {
+        "date": "2026-12-03",
+        "text": "The firing of Christie doesn't alter the long-term trajectory or plan for the franchise. They are in a full rebuild mode around Acuff.LaVine, Sabonis and veteran guard Malik Monk are expected to be available in trade talks leading up to the deadline,league sources said, as Perry moves the roster into the next stage of a rebuild.ESPN",
+        "text_html": "The firing of Christie doesn't alter the long-term trajectory or plan for the franchise. They are in a full rebuild mode around Acuff. <a href=\"https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season\" target=\"_blank\" style=\"color: #1a73e8;\">LaVine, Sabonis and veteran guard Malik Monk are expected to be available in trade talks leading up to the deadline,</a> league sources said, as Perry moves the roster into the next stage of a rebuild.",
+        "outlet": "ESPN",
+        "source_url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season"
+      },
+      {
+        "date": "2026-12-02",
+        "text": "Michael Scotto: The Raptors are always looking to get better at PG and C. Dating back to last season this team was linked to LaMelo Ball, Anthony Davis, Domantas Sabonis.They know they\u2019re not a finals contender. They\u2019ve gotta get another star kind of guy in here.x.com",
+        "text_html": "Michael Scotto: The Raptors are always looking to get better at PG and C. Dating back to last season this team was linked to LaMelo Ball, Anthony Davis, Domantas Sabonis. <a href=\"https://x.com/MikeAScotto/status/2128144075790438741?a=dzMSFPOM5_MsVpbytq4&s=20\" target=\"_blank\" style=\"color: #1a73e8;\">They know they\u2019re not a finals contender. They\u2019ve gotta get another star kind of guy in here</a>.",
+        "outlet": "x.com",
+        "source_url": "https://x.com/MikeAScotto/status/2128144075790438741?a=dzMSFPOM5_MsVpbytq4&s=20"
+      },
+      {
+        "date": "2026-12-02",
+        "text": "NBA Trade Machine:Domantas Sabonis appeared in 5.7% of trades built on HoopsMatic over the past 24 hours.Of his trades, his most common destinations were Denver (11.9%), Boston (8.3%), and Charlotte (8.3%). The players traded for him most often were Aaron Gordon (7.1%), Naz Reid (7.1%), and Cade Cunningham (6.0%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Domantas Sabonis appeared in 5.7% of trades built on HoopsMatic over the past 24 hours.</a> Of his trades, his most common destinations were Denver (11.9%), Boston (8.3%), and Charlotte (8.3%). The players traded for him most often were Aaron Gordon (7.1%), Naz Reid (7.1%), and Cade Cunningham (6.0%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      }
+    ],
+    "Naz Reid": [
+      {
+        "date": "2026-12-10",
+        "text": "Per team sources,the Kings registered interest in Charlotte big man Naz Reid recently (he\u2019s owed a combined $80.1 million for the next three seasons, including a player option). If the Kings had their way, that scenario would involve Sabonis going to Charlotte(which showed interest in the three-time All-Star as recently as June). It\u2019s unclear, however, how the Hornets\u2019 brass sees Sabonis now. Reid is widely expected to be traded before the deadline.New York Times",
+        "text_html": "Per team sources, <a href=\"https://www.nytimes.com/athletic/7851006/2026/12/10/nba-trades-pacers-siakam-sabonis-reid/\" target=\"_blank\" style=\"color: #1a73e8;\">the Kings registered interest in Charlotte big man Naz Reid recently (he\u2019s owed a combined $80.1 million for the next three seasons, including a player option). If the Kings had their way, that scenario would involve Sabonis going to Charlotte</a> (which showed interest in the three-time All-Star as recently as June). It\u2019s unclear, however, how the Hornets\u2019 brass sees Sabonis now. Reid is widely expected to be traded before the deadline.",
+        "outlet": "New York Times",
+        "source_url": "https://www.nytimes.com/athletic/7851006/2026/12/10/nba-trades-pacers-siakam-sabonis-reid/"
+      },
+      {
+        "date": "2026-12-10",
+        "text": "There is a growing anticipation that Charlotte will ultimately prove open to trading big man Naz Reid between now and Feb. 11, league sources say, although it is not an automatic when doing so would undoubtedly be interpreted in some corners as a public admission that its LaMelo Ball trade was a miss.marcstein.substack.com",
+        "text_html": "<a href=\"https://marcstein.substack.com/p/more-of-the-latest-late-night-nba-7cd?utm_source=post-email-title&publication_id=392205&post_id=228654311&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email\" target=\"_blank\" style=\"color: #1a73e8;\">There is a growing anticipation that Charlotte will ultimately prove open to trading big man Naz Reid between now and Feb. 11, league sources say</a>, although it is not an automatic when doing so would undoubtedly be interpreted in some corners as a public admission that its LaMelo Ball trade was a miss.",
+        "outlet": "marcstein.substack.com",
+        "source_url": "https://marcstein.substack.com/p/more-of-the-latest-late-night-nba-7cd?utm_source=post-email-title&publication_id=392205&post_id=228654311&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email"
+      },
+      {
+        "date": "2026-12-10",
+        "text": "League Alerts passed the report along on Instagram, adding, \"Naz Reid wants out of Charlotte just months after the Hornets landed him in the LaMelo Ball deal, and he has his eyes on joining the Heat or the Lakers,\" with the post catching Reid's attention.The 2024 NBA Sixth Man of the Year offered a succinct response in the comments section, appearing to question the basis of the report:\"??\"Yahoo! Sports",
+        "text_html": "League Alerts passed the report along on Instagram, adding, \"Naz Reid wants out of Charlotte just months after the Hornets landed him in the LaMelo Ball deal, and he has his eyes on joining the Heat or the Lakers,\" with the post catching Reid's attention. <a href=\"https://sports.yahoo.com/nba/articles/hornets-forward-naz-reid-questions-065409507.html\" target=\"_blank\" style=\"color: #1a73e8;\">The 2024 NBA Sixth Man of the Year offered a succinct response in the comments section, appearing to question the basis of the report:</a>\"??\"",
+        "outlet": "Yahoo! Sports",
+        "source_url": "https://sports.yahoo.com/nba/articles/hornets-forward-naz-reid-questions-065409507.html"
+      },
+      {
+        "date": "2026-12-08",
+        "text": "Zach Lowe on Naz Reid: \"I think Naz Reid is getting traded. I don't know where. I don't love the way he's played in Charlotte this year on either end of the floor. I don't think that's been a good match... he's gonna be in at minimum some pretty serious discussions.\"reddit",
+        "text_html": "<a href=\"https://www.reddit.com/r/nba/comments/1yfgy0a/zach_lowe_on_naz_reid_i_think_naz_reid_is_getting/\" target=\"_blank\" style=\"color: #1a73e8;\">Zach Lowe on Naz Reid: \"I think Naz Reid is getting traded</a>. I don't know where. I don't love the way he's played in Charlotte this year on either end of the floor. I don't think that's been a good match... he's gonna be in at minimum some pretty serious discussions.\"",
+        "outlet": "reddit",
+        "source_url": "https://www.reddit.com/r/nba/comments/1yfgy0a/zach_lowe_on_naz_reid_i_think_naz_reid_is_getting/"
+      },
+      {
+        "date": "2026-12-06",
+        "text": "NBA Trade Machine:7.4% of trades built on HoopsMatic over the past 24 hours involved Vit Krejci.Of his trades, the most common landing spots were Chicago (8.9%), Charlotte (8.9%), and Utah (7.1%), while the most common return players were Naz Reid (5.4%), Matas Buzelis (5.4%), and Spencer Jones (4.5%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">7.4% of trades built on HoopsMatic over the past 24 hours involved Vit Krejci.</a> Of his trades, the most common landing spots were Chicago (8.9%), Charlotte (8.9%), and Utah (7.1%), while the most common return players were Naz Reid (5.4%), Matas Buzelis (5.4%), and Spencer Jones (4.5%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-12-04",
+        "text": "NBA Trade Machine:Scoot Henderson was part of 12.3% of the trades built on HoopsMatic over the past 24 hours.Of those trades, his top destinations were Charlotte (11.1%), Chicago (8.0%), and Dallas (7.4%). The most common players sent back for him were Malik Monk (6.2%), Brandon Miller (5.6%), and Naz Reid (5.6%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Scoot Henderson was part of 12.3% of the trades built on HoopsMatic over the past 24 hours.</a> Of those trades, his top destinations were Charlotte (11.1%), Chicago (8.0%), and Dallas (7.4%). The most common players sent back for him were Malik Monk (6.2%), Brandon Miller (5.6%), and Naz Reid (5.6%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-12-02",
+        "text": "NBA Trade Machine:Domantas Sabonis appeared in 5.7% of trades built on HoopsMatic over the past 24 hours.Of his trades, his most common destinations were Denver (11.9%), Boston (8.3%), and Charlotte (8.3%). The players traded for him most often were Aaron Gordon (7.1%), Naz Reid (7.1%), and Cade Cunningham (6.0%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Domantas Sabonis appeared in 5.7% of trades built on HoopsMatic over the past 24 hours.</a> Of his trades, his most common destinations were Denver (11.9%), Boston (8.3%), and Charlotte (8.3%). The players traded for him most often were Aaron Gordon (7.1%), Naz Reid (7.1%), and Cade Cunningham (6.0%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-12-01",
+        "text": "NBA Trade Machine:Scoot Henderson was involved in 3.8% of all trades built on HoopsMatic over the past 24 hours.Of those, his top destinations were LA Clippers (40.0%), New Orleans (10.0%), and Sacramento (6.7%). Players traded for him most often: Dennis Schroeder (43.3%), Naz Reid (43.3%), and Darius Garland (41.7%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Scoot Henderson was involved in 3.8% of all trades built on HoopsMatic over the past 24 hours.</a> Of those, his top destinations were LA Clippers (40.0%), New Orleans (10.0%), and Sacramento (6.7%). Players traded for him most often: Dennis Schroeder (43.3%), Naz Reid (43.3%), and Darius Garland (41.7%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-11-24",
+        "text": "NBA Trade Machine:Naz Reid was involved in 4.5% of all trades built on HoopsMatic over the past 24 hours.Of those, his top destinations were Portland (41.3%), LA Lakers (12.7%), and Brooklyn (6.3%). Players traded for him most often: Darius Garland (44.4%), Yang Hansen (38.1%), and Jrue Holiday (33.3%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Naz Reid was involved in 4.5% of all trades built on HoopsMatic over the past 24 hours.</a> Of those, his top destinations were Portland (41.3%), LA Lakers (12.7%), and Brooklyn (6.3%). Players traded for him most often: Darius Garland (44.4%), Yang Hansen (38.1%), and Jrue Holiday (33.3%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-11-17",
+        "text": "NBA Trade Machine:Over the past 24 hours, Moses Moody featured in 12.7% of trades built on HoopsMatic.Within his trades, he landed most often in Charlotte (30.6%), Milwaukee (23.5%), and Atlanta (15.3%). Most often, he was traded for Onyeka Okongwu (15.3%), Naz Reid (9.3%), and Ryan Rollins (8.2%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Over the past 24 hours, Moses Moody featured in 12.7% of trades built on HoopsMatic.</a> Within his trades, he landed most often in Charlotte (30.6%), Milwaukee (23.5%), and Atlanta (15.3%). Most often, he was traded for Onyeka Okongwu (15.3%), Naz Reid (9.3%), and Ryan Rollins (8.2%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-11-12",
+        "text": "James Plowright:I\u2019ve reached out to @JonKrawczynski and he\u2019s confirmed this is an inaccurate aggregation. This was not sourced reporting on Naz\u2019s future, this quote was taken out of context when discussing about the Hornets building around Kon/Miller.NBA Central: \u201cThe possibilities of Naz Reid getting traded again are very high.\u201d -@JonKrawczynski (h/t @hoopshype)x.com",
+        "text_html": "James Plowright: <a href=\"https://x.com/british_buzz/status/2120944870215008650?s=46\" target=\"_blank\" style=\"color: #1a73e8;\">I\u2019ve reached out to @JonKrawczynski and he\u2019s confirmed this is an inaccurate aggregation. This was not sourced reporting on Naz\u2019s future, this quote was taken out of context when discussing about the Hornets building around Kon/Miller.</a> NBA Central: \u201cThe possibilities of Naz Reid getting traded again are very high.\u201d -@JonKrawczynski (h/t @hoopshype)",
+        "outlet": "x.com",
+        "source_url": "https://x.com/british_buzz/status/2120944870215008650?s=46"
+      },
+      {
+        "date": "2026-11-12",
+        "text": "Jon Krawczynski: \u2018The Hornets now are clearly in a period of transition, and they decided that LaMelo Ball was not going to be a part of the team that they believe can eventually get to real contender status. They made a decision with that core group that they were not good enough as constructed and so they had to take a step back, amass some assets and go forward. And what that also means is that, A, the fans are going to be upset because they finally had a fun season last year and now it is going sideways again, but B,the possibilities of Naz Reid getting traded again are very high.this is a roster that I think is going to change over quite a bit over the next couple of years as the Hornets look for the right combination of of people to really vault into what they hope is contention.\u2019YouTube",
+        "text_html": "Jon Krawczynski: \u2018The Hornets now are clearly in a period of transition, and they decided that LaMelo Ball was not going to be a part of the team that they believe can eventually get to real contender status. They made a decision with that core group that they were not good enough as constructed and so they had to take a step back, amass some assets and go forward. And what that also means is that, A, the fans are going to be upset because they finally had a fun season last year and now it is going sideways again, but B, <a href=\"https://www.youtube.com/watch?v=8z28ZR3aCis&t=1216s\" target=\"_blank\" style=\"color: #1a73e8;\">the possibilities of Naz Reid getting traded again are very high.</a> this is a roster that I think is going to change over quite a bit over the next couple of years as the Hornets look for the right combination of of people to really vault into what they hope is contention.\u2019",
+        "outlet": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=8z28ZR3aCis&t=1216s"
+      }
+    ],
     "Julius Randle": [
+      {
+        "date": "2026-12-10",
+        "text": "TheKings, as Hoopshype\u2019s Michael Scotto reported, are also known to have interest in Brooklyn forward Julius Randle.League sources say the two teams have discussed the prospect of swapping Sabonis for the 32-year-old Randle, but it remains to be seen if those talks will develop.New York Times",
+        "text_html": "The <a href=\"https://www.nytimes.com/athletic/7851006/2026/12/10/nba-trades-pacers-siakam-sabonis-reid/\" target=\"_blank\" style=\"color: #1a73e8;\">Kings, as Hoopshype\u2019s Michael Scotto reported, are also known to have interest in Brooklyn forward Julius Randle.</a> League sources say the two teams have discussed the prospect of swapping Sabonis for the 32-year-old Randle, but it remains to be seen if those talks will develop.",
+        "outlet": "New York Times",
+        "source_url": "https://www.nytimes.com/athletic/7851006/2026/12/10/nba-trades-pacers-siakam-sabonis-reid/"
+      },
+      {
+        "date": "2026-12-10",
+        "text": "Before the 2024\u201325 season, the Knicks made a pair of monumental moves. First, in July 2024, New York traded five first-round draft picks to the Brooklyn Nets for Bridges, reuniting him with former Villanova teammates Brunson, Hart (who joined in 2023), and Donte DiVincenzo. Then in October, Rose shipped DiVincenzo and three-time All-Star Julius Randle to Minnesota, in a deal that brought Towns, a 7-ft. All-NBA talent, to New York. \u201cI told him, \u2018They\u2019re trading for me to come here to amplify you and make it easier for you, to hopefully be that missing piece,\u2019\u201d Towns says. \u201cSo I just wanted him to know that I\u2019m here to support him in anything, whether it\u2019s on or off the court.\u201dTIME",
+        "text_html": "Before the 2024\u201325 season, the Knicks made a pair of monumental moves. First, in July 2024, New York traded five first-round draft picks to the Brooklyn Nets for Bridges, reuniting him with former Villanova teammates Brunson, Hart (who joined in 2023), and Donte DiVincenzo. Then in October, Rose shipped DiVincenzo and three-time All-Star Julius Randle to Minnesota, in a deal that brought Towns, a 7-ft. All-NBA talent, to New York. \u201c<a href=\"https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/?utm_source=twitter&utm_medium=social&utm_campaign=editorial&utm_content=091226\" target=\"_blank\" style=\"color: #1a73e8;\">I told him, \u2018They\u2019re trading for me to come here to amplify you and make it easier for you, to hopefully be that missing piece,\u2019\u201d Towns says. \u201cSo I just wanted him to know that I\u2019m here to support him in anything, whether it\u2019s on or off the court</a>.\u201d",
+        "outlet": "TIME",
+        "source_url": "https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/?utm_source=twitter&utm_medium=social&utm_campaign=editorial&utm_content=091226"
+      },
       {
         "date": "2026-12-09",
         "text": "Michael Scotto: Sources: TheSacramento Kings have interest in Brooklyn Nets forward Julius Randle, as noted on our \u201cDeals and Dunks\u201d show on @SiriusXMNBA earlier today.x.com",
@@ -1297,6 +1536,41 @@
       }
     ],
     "Anthony Davis": [
+      {
+        "date": "2026-12-10",
+        "text": "To that point, league sources say the early Wizards signals regarding an asking price have been \u201creally aggressive,\u201d as one involved executive put it. What\u2019s more, the size of Davis\u2019 salary ($58.4 million this season, with a player option for $62.7 million next season) means it\u2019s challenging to make the trade pieces work. And while Davis\u2019 recent play has been impressive, the durability issues that have plagued him for so much of his career remain a concern for interested teams. As it relates to the Trail Blazers, league sources say the frugal track record of new owner Tom Dundon is seen as a significant obstacle, from Anthony Davis\u2019 perspective, to the possibility of a long-term future in Portland.If Davis lands somewhere via trade where a workable extension isn\u2019t feasible, league sources say, he\u2019s likely to opt out and enter the open market.New York Times",
+        "text_html": "To that point, league sources say the early Wizards signals regarding an asking price have been \u201creally aggressive,\u201d as one involved executive put it. What\u2019s more, the size of Davis\u2019 salary ($58.4 million this season, with a player option for $62.7 million next season) means it\u2019s challenging to make the trade pieces work. And while Davis\u2019 recent play has been impressive, the durability issues that have plagued him for so much of his career remain a concern for interested teams. As it relates to the Trail Blazers, league sources say the frugal track record of new owner Tom Dundon is seen as a significant obstacle, from Anthony Davis\u2019 perspective, to the possibility of a long-term future in Portland. <a href=\"https://www.nytimes.com/athletic/7851006/2026/12/10/nba-trades-pacers-siakam-sabonis-reid/\" target=\"_blank\" style=\"color: #1a73e8;\">If Davis lands somewhere via trade where a workable extension isn\u2019t feasible, league sources say, he\u2019s likely to opt out and enter the open market</a>.",
+        "outlet": "New York Times",
+        "source_url": "https://www.nytimes.com/athletic/7851006/2026/12/10/nba-trades-pacers-siakam-sabonis-reid/"
+      },
+      {
+        "date": "2026-12-10",
+        "text": "Shams Charania: \u201cI am told that the Wizards and Anthony Davis are not expected to have any conversations about a contract extension moving forward. That is why league sources believe that the Wizards and Anthony Davis will be working toward a trade route between now and the February 11th NBA trade deadline. When you have a player of Anthony Davis's caliber, it is always going to be extend or trade when it comes to this point in the season, a player basically on an expiring contract with a $62.8 million player option in the off-season.\u201dYouTube",
+        "text_html": "Shams Charania: \u201c<a href=\"https://www.youtube.com/watch?v=F8QHzguTKnQ&t=204s\" target=\"_blank\" style=\"color: #1a73e8;\">I am told that the Wizards and Anthony Davis are not expected to have any conversations about a contract extension moving forward. That is why league sources believe that the Wizards and Anthony Davis will be working toward a trade route between now and the February 11th NBA trade deadline</a>. When you have a player of Anthony Davis's caliber, it is always going to be extend or trade when it comes to this point in the season, a player basically on an expiring contract with a $62.8 million player option in the off-season.\u201d",
+        "outlet": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=F8QHzguTKnQ&t=204s"
+      },
+      {
+        "date": "2026-12-10",
+        "text": "The Washington Sun polled multiple executives around the NBA to gauge Davis\u2019 market and what a return could look like. Their answers varied. \u201cI have a hard time believing they can trade him without taking a bad contract back. It\u2019s so hard to get to his number,\u201d an executive for a Western Conference team said, referring to Davis\u2019 $58 million salarythis year that teams would need to match in a trade. A second executive from the West agreed, saying that Davis still carries some question marks despite his strong start to the season.Washington Sun",
+        "text_html": "The Washington Sun polled multiple executives around the NBA to gauge Davis\u2019 market and what a return could look like. Their answers varied. \u201c<a href=\"https://www.washingtonsun.com/sports/wizards/anthony-davis-trade-wizards-scenarios\" target=\"_blank\" style=\"color: #1a73e8;\">I have a hard time believing they can trade him without taking a bad contract back. It\u2019s so hard to get to his number,\u201d an executive for a Western Conference team said, referring to Davis\u2019 $58 million salary</a> this year that teams would need to match in a trade. A second executive from the West agreed, saying that Davis still carries some question marks despite his strong start to the season.",
+        "outlet": "Washington Sun",
+        "source_url": "https://www.washingtonsun.com/sports/wizards/anthony-davis-trade-wizards-scenarios"
+      },
+      {
+        "date": "2026-12-10",
+        "text": "A third executive out West countered the first two, saying he believes Davis has done enough to bring back a quality package. \u201cIt\u2019s hard for me to believe they can\u2019t get something real for him,\u201d the third executive said. \u201cHe has legitimate value.\u201dWashington Sun",
+        "text_html": "A third executive out West countered the first two, saying he believes Davis has done enough to bring back a quality package. \u201c<a href=\"https://www.washingtonsun.com/sports/wizards/anthony-davis-trade-wizards-scenarios\" target=\"_blank\" style=\"color: #1a73e8;\">It\u2019s hard for me to believe they can\u2019t get something real for him,\u201d the third executive said. \u201cHe has legitimate value</a>.\u201d",
+        "outlet": "Washington Sun",
+        "source_url": "https://www.washingtonsun.com/sports/wizards/anthony-davis-trade-wizards-scenarios"
+      },
+      {
+        "date": "2026-12-10",
+        "text": "NBA Trade Machine:Anthony Davis was part of 6.9% of the trades built on HoopsMatic over the past 24 hours.Of those trades, his top destinations were Golden State (17.6%), Toronto (8.8%), and Portland (6.9%). The most common players sent back for him were Moses Moody (9.8%), Jimmy Butler (9.8%), and Kristaps Porzingis (8.8%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Anthony Davis was part of 6.9% of the trades built on HoopsMatic over the past 24 hours.</a> Of those trades, his top destinations were Golden State (17.6%), Toronto (8.8%), and Portland (6.9%). The most common players sent back for him were Moses Moody (9.8%), Jimmy Butler (9.8%), and Kristaps Porzingis (8.8%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
       {
         "date": "2026-12-09",
         "text": "Sam Quinn:\u201cI think his trade value is lower than Wizards fans seem to think that it is. I think you could get one okay first-round pick and probably take back bad money or okay money, like ideally an expiring contract.\u201dYouTube",
@@ -1431,6 +1705,263 @@
         "source_url": "https://www.youtube.com/watch?v=WwoJjLQUY2g&t=214s"
       }
     ],
+    "Trey Murphy": [
+      {
+        "date": "2026-12-10",
+        "text": "The Pelicans, I'm told, are not inviting trade calls for the in-demand Trey Murphy. They are indeed getting calls and taking the calls for Murphy, league sources say, but New Orleans continues to maintain a very high trade threshold on the swingman with proven two-way capabilities that to this point no bidder has met.marcstein.substack.com",
+        "text_html": "<a href=\"https://marcstein.substack.com/p/more-of-the-latest-late-night-nba-7cd?utm_source=post-email-title&publication_id=392205&post_id=228654311&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email\" target=\"_blank\" style=\"color: #1a73e8;\">The Pelicans, I'm told, are not inviting trade calls for the in-demand Trey Murphy</a>. They are indeed getting calls and taking the calls for Murphy, league sources say, but New Orleans continues to maintain a very high trade threshold on the swingman with proven two-way capabilities that to this point no bidder has met.",
+        "outlet": "marcstein.substack.com",
+        "source_url": "https://marcstein.substack.com/p/more-of-the-latest-late-night-nba-7cd?utm_source=post-email-title&publication_id=392205&post_id=228654311&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email"
+      },
+      {
+        "date": "2026-12-08",
+        "text": "The Pelicans are entertaining trade offers for Trey Murphy III, Herbert Jones, Jordan Poole and Bennedict Mathurin, sources said.Executive vice president of basketball operations Joe Dumars, who took over in 2025, has had several holdovers on the roster from the previous regime and has gradually started shifting the roster, starting with flipping disgruntled guard Dejounte Murray to Phoenix for Jalen Green last week.ESPN",
+        "text_html": "<a href=\"https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion\" target=\"_blank\" style=\"color: #1a73e8;\">The Pelicans are entertaining trade offers for Trey Murphy III, Herbert Jones, Jordan Poole and Bennedict Mathurin, sources said.</a> Executive vice president of basketball operations Joe Dumars, who took over in 2025, has had several holdovers on the roster from the previous regime and has gradually started shifting the roster, starting with flipping disgruntled guard Dejounte Murray to Phoenix for Jalen Green last week.",
+        "outlet": "ESPN",
+        "source_url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion"
+      },
+      {
+        "date": "2026-12-07",
+        "text": "NBA Trade Machine:Trey Murphy was involved in 3.8% of all trades built on HoopsMatic over the past 24 hours.Of those, his top destinations were Dallas (61.4%), Atlanta (8.8%), and Orlando (5.3%). Players traded for him most often: Myles Turner (54.4%), Max Christie (42.1%), and Daniel Gafford (26.3%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Trey Murphy was involved in 3.8% of all trades built on HoopsMatic over the past 24 hours.</a> Of those, his top destinations were Dallas (61.4%), Atlanta (8.8%), and Orlando (5.3%). Players traded for him most often: Myles Turner (54.4%), Max Christie (42.1%), and Daniel Gafford (26.3%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-11-27",
+        "text": "NBA Trade Machine:On HoopsMatic over the past 24 hours, Trey Murphy showed up in 9.4% of all trades built.Among those, he was most often sent to Detroit (18.9%), Houston (7.8%), and Orlando (7.8%), and the return pieces that came up most often were Duncan Robinson (15.6%), Ron Holland (10.0%), and Paul Reed (7.8%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">On HoopsMatic over the past 24 hours, Trey Murphy showed up in 9.4% of all trades built.</a> Among those, he was most often sent to Detroit (18.9%), Houston (7.8%), and Orlando (7.8%), and the return pieces that came up most often were Duncan Robinson (15.6%), Ron Holland (10.0%), and Paul Reed (7.8%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-11-20",
+        "text": "Michael Scotto: Reporting on Trey Murphy III and Herb Jones trade values, including the New Orleans Pelicans passing on an offer of at least two first-round picks for Murphy over the summer on our latest \u201cDeals and Dunks\u201d show on @SiriusXMNBA.\u2018The Pelicans could have gotten at least two first-round picks for him over the summer and they declined.\u2019x.com",
+        "text_html": "Michael Scotto: Reporting on Trey Murphy III and Herb Jones trade values, including the New Orleans Pelicans passing on an offer of at least two first-round picks for Murphy over the summer on our latest \u201cDeals and Dunks\u201d show on @SiriusXMNBA. <a href=\"https://x.com/MikeAScotto/status/2123465907276222827\" target=\"_blank\" style=\"color: #1a73e8;\">\u2018The Pelicans could have gotten at least two first-round picks for him over the summer and they declined.\u2019</a>",
+        "outlet": "x.com",
+        "source_url": "https://x.com/MikeAScotto/status/2123465907276222827"
+      },
+      {
+        "date": "2026-11-19",
+        "text": "Fullcourtpass:The Pelicans declined on an offer of at least two first-round picks for Trey Murphy III over the summer,per @MikeAScottox.com",
+        "text_html": "Fullcourtpass: <a href=\"https://x.com/Fullcourtpass/status/2123466637634412766?a=br5iFW7J9deCkiUgI1o&s=20\" target=\"_blank\" style=\"color: #1a73e8;\">The Pelicans declined on an offer of at least two first-round picks for Trey Murphy III over the summer,</a> per @MikeAScotto",
+        "outlet": "x.com",
+        "source_url": "https://x.com/Fullcourtpass/status/2123466637634412766?a=br5iFW7J9deCkiUgI1o&s=20"
+      },
+      {
+        "date": "2026-11-19",
+        "text": "All of the Murray noise has put the Pelicans at the forefront of the leaguewide trade landscape \u2026 which inevitably prompts various rival teams to resume their quests to pry Trey Murphy III away from New Orleans.When I checked on it this week, I was apprised that Murphy is certainly aware of the widespread interest in his services but \u2014 very much unlike Murray \u2014 has not formally pushed for relocation despite the Pelicans' long-term struggles. And I continue to hear that New Orleans remains reluctant to contemplate parting with the in-demand swingman.marcstein.substack.com",
+        "text_html": "All of the Murray noise has put the Pelicans at the forefront of the leaguewide trade landscape \u2026 which inevitably prompts various rival teams to resume their quests to pry Trey Murphy III away from New Orleans. <a href=\"https://marcstein.substack.com/\" target=\"_blank\" style=\"color: #1a73e8;\">When I checked on it this week, I was apprised that Murphy is certainly aware of the widespread interest in his services but \u2014 very much unlike Murray \u2014 has not formally pushed for relocation despite the Pelicans' long-term struggles</a>. And I continue to hear that New Orleans remains reluctant to contemplate parting with the in-demand swingman.",
+        "outlet": "marcstein.substack.com",
+        "source_url": "https://marcstein.substack.com/"
+      }
+    ],
+    "Anthony Edwards": [
+      {
+        "date": "2026-12-10",
+        "text": "The Atlanta Hawks are currently stockpiling assets in case they have a chance to land Anthony Edwards as their dream target. Edwards remains one of the best shooting guards in the NBA and is currently dealing with an injury. The Minnesota Timberwolves have no plans to trade him after three years of postseason relevance. However, almost every top ten superstar to get traded had the same situation of trust before things fell apart. Mike Scotto revealed how the Hawks view Edwards and a plan to get there: \"Anthony Edwards was always their dream target. That's why they had a lot of draft picks saved and a lot of guys on expiring contracts going into the summer.They wanted to have some flexibility if things went chaotic in Minnesota. That has not been the case, so that scenario is more of a pipe dream at this point.\"Yahoo! Sports",
+        "text_html": "The Atlanta Hawks are currently stockpiling assets in case they have a chance to land Anthony Edwards as their dream target. Edwards remains one of the best shooting guards in the NBA and is currently dealing with an injury. The Minnesota Timberwolves have no plans to trade him after three years of postseason relevance. However, almost every top ten superstar to get traded had the same situation of trust before things fell apart. Mike Scotto revealed how the Hawks view Edwards and a plan to get there: \"<a href=\"https://sports.yahoo.com/nba/articles/hawks-stockpiling-assets-dream-anthony-042943268.html\" target=\"_blank\" style=\"color: #1a73e8;\">Anthony Edwards was always their dream target. That's why they had a lot of draft picks saved and a lot of guys on expiring contracts going into the summer.</a> They wanted to have some flexibility if things went chaotic in Minnesota. That has not been the case, so that scenario is more of a pipe dream at this point.\"",
+        "outlet": "Yahoo! Sports",
+        "source_url": "https://sports.yahoo.com/nba/articles/hawks-stockpiling-assets-dream-anthony-042943268.html"
+      }
+    ],
+    "Jimmy Butler": [
+      {
+        "date": "2026-12-10",
+        "text": "NBA Trade Machine:Anthony Davis was part of 6.9% of the trades built on HoopsMatic over the past 24 hours.Of those trades, his top destinations were Golden State (17.6%), Toronto (8.8%), and Portland (6.9%). The most common players sent back for him were Moses Moody (9.8%), Jimmy Butler (9.8%), and Kristaps Porzingis (8.8%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Anthony Davis was part of 6.9% of the trades built on HoopsMatic over the past 24 hours.</a> Of those trades, his top destinations were Golden State (17.6%), Toronto (8.8%), and Portland (6.9%). The most common players sent back for him were Moses Moody (9.8%), Jimmy Butler (9.8%), and Kristaps Porzingis (8.8%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-12-09",
+        "text": "NBA Trade Machine:On HoopsMatic over the past 24 hours, Anthony Davis showed up in 11.1% of all trades built. Among those, he was most often sent to Toronto (22.6%), Golden State (18.5%), and Atlanta (12.5%), and the return pieces that came up most often were Jimmy Butler (18.5%), Immanuel Quickley (15.5%), and RJ Barrett (10.7%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">On HoopsMatic over the past 24 hours, Anthony Davis showed up in 11.1% of all trades built</a>. Among those, he was most often sent to Toronto (22.6%), Golden State (18.5%), and Atlanta (12.5%), and the return pieces that came up most often were Jimmy Butler (18.5%), Immanuel Quickley (15.5%), and RJ Barrett (10.7%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-11-25",
+        "text": "NBA Trade Machine:Anthony Davis was involved in 6.6% of all trades built on HoopsMatic over the past 24 hours.Of those, his top destinations were Denver (12.6%), Golden State (9.9%), and Toronto (9%). Players traded for him most often: Jimmy Butler (9.9%), Jakob Poeltl (7.2%), and Myles Turner (7.2%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Anthony Davis was involved in 6.6% of all trades built on HoopsMatic over the past 24 hours.</a> Of those, his top destinations were Denver (12.6%), Golden State (9.9%), and Toronto (9%). Players traded for him most often: Jimmy Butler (9.9%), Jakob Poeltl (7.2%), and Myles Turner (7.2%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-11-20",
+        "text": "NBA Trade Machine:Lauri Markkanen was involved in 14.3% of all trades built on HoopsMatic over the past 24 hours.Of those, his top destinations were Golden State (52.5%), Denver (12%), and Sacramento (9.7%). Players traded for him most often: Jimmy Butler (53%), Brandin Podziemski (16.6%), and Gui Santos (16.1%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Lauri Markkanen was involved in 14.3% of all trades built on HoopsMatic over the past 24 hours.</a> Of those, his top destinations were Golden State (52.5%), Denver (12%), and Sacramento (9.7%). Players traded for him most often: Jimmy Butler (53%), Brandin Podziemski (16.6%), and Gui Santos (16.1%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      }
+    ],
+    "Kristaps Porzingis": [
+      {
+        "date": "2026-12-10",
+        "text": "NBA Trade Machine:Anthony Davis was part of 6.9% of the trades built on HoopsMatic over the past 24 hours.Of those trades, his top destinations were Golden State (17.6%), Toronto (8.8%), and Portland (6.9%). The most common players sent back for him were Moses Moody (9.8%), Jimmy Butler (9.8%), and Kristaps Porzingis (8.8%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Anthony Davis was part of 6.9% of the trades built on HoopsMatic over the past 24 hours.</a> Of those trades, his top destinations were Golden State (17.6%), Toronto (8.8%), and Portland (6.9%). The most common players sent back for him were Moses Moody (9.8%), Jimmy Butler (9.8%), and Kristaps Porzingis (8.8%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-11-28",
+        "text": "Marc Stein: \u2018Golden State is known to want to turn Kristaps Porzingis' contract into a big man who can help them. But the Warriors are trying to thread a really tough needle where they want a player back who makes less than $20 million but can make an impact and they have to find a trade partner that just wants financial relief because Kristaps Porzingis, wherever he goes, he's not going to be playing and contributing. He really is just a team-friendly contract that the team is inheriting becausemost likely wherever Kristaps Porzingis goes, there will be buyout discussions to follow.\u2019YouTube",
+        "text_html": "Marc Stein: \u2018Golden State is known to want to turn Kristaps Porzingis' contract into a big man who can help them. But the Warriors are trying to thread a really tough needle where they want a player back who makes less than $20 million but can make an impact and they have to find a trade partner that just wants financial relief because Kristaps Porzingis, wherever he goes, he's not going to be playing and contributing. He really is just a team-friendly contract that the team is inheriting because <a href=\"https://www.youtube.com/watch?v=WK3SixbdHlU&t=1458s\" target=\"_blank\" style=\"color: #1a73e8;\">most likely wherever Kristaps Porzingis goes, there will be buyout discussions to follow.\u2019</a>",
+        "outlet": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=WK3SixbdHlU&t=1458s"
+      },
+      {
+        "date": "2026-11-13",
+        "text": "Anthony Slater: If you're talking about a Steph, Jimmy, Yaxel version of the Warriors, maybe a trade,I would say very likely a trade using the Kristaps Porzingis chip,come spotlight time when the NBA turns its focus, it may not be a boring version of the Warriors.YouTube",
+        "text_html": "Anthony Slater: If you're talking about a Steph, Jimmy, Yaxel version of the Warriors, maybe a trade, <a href=\"https://www.youtube.com/watch?v=tLg4NaZsqYs&t=3500s\" target=\"_blank\" style=\"color: #1a73e8;\">I would say very likely a trade using the Kristaps Porzingis chip,</a> come spotlight time when the NBA turns its focus, it may not be a boring version of the Warriors.",
+        "outlet": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=tLg4NaZsqYs&t=3500s"
+      }
+    ],
+    "Moses Moody": [
+      {
+        "date": "2026-12-10",
+        "text": "NBA Trade Machine:Anthony Davis was part of 6.9% of the trades built on HoopsMatic over the past 24 hours.Of those trades, his top destinations were Golden State (17.6%), Toronto (8.8%), and Portland (6.9%). The most common players sent back for him were Moses Moody (9.8%), Jimmy Butler (9.8%), and Kristaps Porzingis (8.8%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Anthony Davis was part of 6.9% of the trades built on HoopsMatic over the past 24 hours.</a> Of those trades, his top destinations were Golden State (17.6%), Toronto (8.8%), and Portland (6.9%). The most common players sent back for him were Moses Moody (9.8%), Jimmy Butler (9.8%), and Kristaps Porzingis (8.8%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      },
+      {
+        "date": "2026-11-17",
+        "text": "NBA Trade Machine:Over the past 24 hours, Moses Moody featured in 12.7% of trades built on HoopsMatic.Within his trades, he landed most often in Charlotte (30.6%), Milwaukee (23.5%), and Atlanta (15.3%). Most often, he was traded for Onyeka Okongwu (15.3%), Naz Reid (9.3%), and Ryan Rollins (8.2%).HoopsMatic",
+        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Over the past 24 hours, Moses Moody featured in 12.7% of trades built on HoopsMatic.</a> Within his trades, he landed most often in Charlotte (30.6%), Milwaukee (23.5%), and Atlanta (15.3%). Most often, he was traded for Onyeka Okongwu (15.3%), Naz Reid (9.3%), and Ryan Rollins (8.2%).",
+        "outlet": "HoopsMatic",
+        "source_url": "https://hoopsmatic.com/"
+      }
+    ],
+    "Norman Powell": [
+      {
+        "date": "2026-12-10",
+        "text": "The Bulls carry a different designation in the eyes of rival teams.They certainly have players who will be in demand this Trade Season \u2014 Norman Powell and Jalen Smith top the list \u2014 but Chicago (unlike the Clippers) still controls its first-round draft pick in June.marcstein.substack.com",
+        "text_html": "The Bulls carry a different designation in the eyes of rival teams. <a href=\"https://marcstein.substack.com/p/more-of-the-latest-late-night-nba-7cd?utm_source=post-email-title&publication_id=392205&post_id=228654311&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email\" target=\"_blank\" style=\"color: #1a73e8;\">They certainly have players who will be in demand this Trade Season \u2014 Norman Powell and Jalen Smith top the list \u2014 but Chicago (unlike the Clippers) still controls its first-round draft pick in June</a>.",
+        "outlet": "marcstein.substack.com",
+        "source_url": "https://marcstein.substack.com/p/more-of-the-latest-late-night-nba-7cd?utm_source=post-email-title&publication_id=392205&post_id=228654311&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email"
+      }
+    ],
+    "Jalen Smith": [
+      {
+        "date": "2026-12-10",
+        "text": "The Bulls carry a different designation in the eyes of rival teams.They certainly have players who will be in demand this Trade Season \u2014 Norman Powell and Jalen Smith top the list \u2014 but Chicago (unlike the Clippers) still controls its first-round draft pick in June.marcstein.substack.com",
+        "text_html": "The Bulls carry a different designation in the eyes of rival teams. <a href=\"https://marcstein.substack.com/p/more-of-the-latest-late-night-nba-7cd?utm_source=post-email-title&publication_id=392205&post_id=228654311&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email\" target=\"_blank\" style=\"color: #1a73e8;\">They certainly have players who will be in demand this Trade Season \u2014 Norman Powell and Jalen Smith top the list \u2014 but Chicago (unlike the Clippers) still controls its first-round draft pick in June</a>.",
+        "outlet": "marcstein.substack.com",
+        "source_url": "https://marcstein.substack.com/p/more-of-the-latest-late-night-nba-7cd?utm_source=post-email-title&publication_id=392205&post_id=228654311&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email"
+      },
+      {
+        "date": "2026-11-24",
+        "text": "Smith is a player the Sixers targeted at last year's trade deadline,a source told PhillyVoice. Now, he has an expiring contract worth about $9.4 million and is playing for a rudderless Bulls team firmly focused on the future. Smith will only be turning 27 years old in March and Chicago has Full Bird rights, so perhaps the Bulls could keep him around. But in the earliest stages of a rebuild, an expiring player that can help any contending team should be fully available.Philly Voice",
+        "text_html": "<a href=\"https://www.phillyvoice.com/sixers-news-76ers-analysis-nba-trade-deadline-rumors-jalen-smith-ariel-hukporti-justin-edwards-labaron-philon-jr/\" target=\"_blank\" style=\"color: #1a73e8;\">Smith is a player the Sixers targeted at last year's trade deadline,</a> a source told PhillyVoice. Now, he has an expiring contract worth about $9.4 million and is playing for a rudderless Bulls team firmly focused on the future. Smith will only be turning 27 years old in March and Chicago has Full Bird rights, so perhaps the Bulls could keep him around. But in the earliest stages of a rebuild, an expiring player that can help any contending team should be fully available.",
+        "outlet": "Philly Voice",
+        "source_url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-nba-trade-deadline-rumors-jalen-smith-ariel-hukporti-justin-edwards-labaron-philon-jr/"
+      },
+      {
+        "date": "2026-11-13",
+        "text": "Chicago Bulls centerJalen Smith remains a player Golden State is seriously considering,according to NBA insider Jake Fischer. During Thursday\u2019s edition of \u201cDeals and Dunks\u201d on SiriusXM NBA Radio, Fischer reiterated that the Warriors have contacted Chicago about the 26-year-old big man. He also offered a stronger indication of Golden State\u2019s interest. \u201cThat\u2019s someone that I think is high on Golden State\u2019s list,\u201d Fischer said.Heavy.com",
+        "text_html": "Chicago Bulls center <a href=\"https://heavy.com/sports/nba/golden-state-warriors/warriors-jalen-smith-trade-rumors-fischer-update/\" target=\"_blank\" style=\"color: #1a73e8;\">Jalen Smith remains a player Golden State is seriously considering,</a> according to NBA insider Jake Fischer. During Thursday\u2019s edition of \u201cDeals and Dunks\u201d on SiriusXM NBA Radio, Fischer reiterated that the Warriors have contacted Chicago about the 26-year-old big man. He also offered a stronger indication of Golden State\u2019s interest. \u201cThat\u2019s someone that I think is high on Golden State\u2019s list,\u201d Fischer said.",
+        "outlet": "Heavy.com",
+        "source_url": "https://heavy.com/sports/nba/golden-state-warriors/warriors-jalen-smith-trade-rumors-fischer-update/"
+      },
+      {
+        "date": "2026-11-13",
+        "text": "Fischer identified Smith\u2019s age, contract and offensive versatility as reasons Golden State views him favorably.\u201cGolden State has called about someone like Jalen Smith in Chicago,\u201d Fischer said.Heavy.com",
+        "text_html": "Fischer identified Smith\u2019s age, contract and offensive versatility as reasons Golden State views him favorably. <a href=\"https://heavy.com/sports/nba/golden-state-warriors/warriors-jalen-smith-trade-rumors-fischer-update/\" target=\"_blank\" style=\"color: #1a73e8;\">\u201cGolden State has called about someone like Jalen Smith in Chicago,\u201d Fischer said</a>.",
+        "outlet": "Heavy.com",
+        "source_url": "https://heavy.com/sports/nba/golden-state-warriors/warriors-jalen-smith-trade-rumors-fischer-update/"
+      }
+    ],
+    "Brook Lopez": [
+      {
+        "date": "2026-12-10",
+        "text": "League sources say that those same Clippers are seeking a first-round pick in exchange for veteran center Brook Lopez. Yet it remains to be seen, as well as Lopez is playing, if LA can indeed succeed in generating that level of interest in a 38-year-old on an expiring deal.marcstein.substack.com",
+        "text_html": "<a href=\"https://marcstein.substack.com/p/more-of-the-latest-late-night-nba-7cd?utm_source=post-email-title&publication_id=392205&post_id=228654311&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email\" target=\"_blank\" style=\"color: #1a73e8;\">League sources say that those same Clippers are seeking a first-round pick in exchange for veteran center Brook Lopez</a>. Yet it remains to be seen, as well as Lopez is playing, if LA can indeed succeed in generating that level of interest in a 38-year-old on an expiring deal.",
+        "outlet": "marcstein.substack.com",
+        "source_url": "https://marcstein.substack.com/p/more-of-the-latest-late-night-nba-7cd?utm_source=post-email-title&publication_id=392205&post_id=228654311&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email"
+      },
+      {
+        "date": "2026-12-08",
+        "text": "The Clippers have a slew of high-value role players -- Rui Hachimura, Brook Lopez, Derrick Jones Jr., Kris Dunn and Max Strus -- who carry strong interest across the league, setting up a decision for the franchise to move several of them for legitimate draft capital or hold on to them.ESPN",
+        "text_html": "<a href=\"https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion\" target=\"_blank\" style=\"color: #1a73e8;\">The Clippers have a slew of high-value role players -- Rui Hachimura, Brook Lopez, Derrick Jones Jr., Kris Dunn and Max Strus -- who carry strong interest across the league</a>, setting up a decision for the franchise to move several of them for legitimate draft capital or hold on to them.",
+        "outlet": "ESPN",
+        "source_url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion"
+      },
+      {
+        "date": "2026-12-07",
+        "text": "And that's another reason why the Raptors are said to be eyeing potential upgrades at center. The trade to reacquire Leonard put them in win-now mode and league sources say thatToronto has also registered interest in the LA Clippers' Brook Lopez.marcstein.substack.com",
+        "text_html": "And that's another reason why the Raptors are said to be eyeing potential upgrades at center. The trade to reacquire Leonard put them in win-now mode and league sources say that <a href=\"https://marcstein.substack.com/p/sunday-best-the-latest-late-night?utm_source=post-email-title&publication_id=392205&post_id=228134786&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email\" target=\"_blank\" style=\"color: #1a73e8;\">Toronto has also registered interest in the LA Clippers' Brook Lopez</a>.",
+        "outlet": "marcstein.substack.com",
+        "source_url": "https://marcstein.substack.com/p/sunday-best-the-latest-late-night?utm_source=post-email-title&publication_id=392205&post_id=228134786&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email"
+      },
+      {
+        "date": "2026-11-23",
+        "text": "Got my first in-person glimpse of the Clippers on Saturday and word is already circulating thatthey are indeed starting nothing but veterans \u2014 Rui Hachimura, Derrick Jones Jr., Brook Lopez and Max Strus alongside two-time NBA All-Star guard Darius Garland \u2014 in anticipation of trade interest in some of those players between now and the Feb. 11 trade deadline.marcstein.substack.com",
+        "text_html": "Got my first in-person glimpse of the Clippers on Saturday and word is already circulating that <a href=\"https://marcstein.substack.com/p/my-latest-late-night-nba-intel?utm_source=post-email-title&publication_id=392205&post_id=226105099&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email\" target=\"_blank\" style=\"color: #1a73e8;\">they are indeed starting nothing but veterans \u2014 Rui Hachimura, Derrick Jones Jr., Brook Lopez and Max Strus alongside two-time NBA All-Star guard Darius Garland \u2014 in anticipation of trade interest in some of those players between now and the Feb. 11 trade deadline.</a>",
+        "outlet": "marcstein.substack.com",
+        "source_url": "https://marcstein.substack.com/p/my-latest-late-night-nba-intel?utm_source=post-email-title&publication_id=392205&post_id=226105099&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email"
+      }
+    ],
+    "Karl-Anthony Towns": [
+      {
+        "date": "2026-12-10",
+        "text": "Before the 2024\u201325 season, the Knicks made a pair of monumental moves. First, in July 2024, New York traded five first-round draft picks to the Brooklyn Nets for Bridges, reuniting him with former Villanova teammates Brunson, Hart (who joined in 2023), and Donte DiVincenzo. Then in October, Rose shipped DiVincenzo and three-time All-Star Julius Randle to Minnesota, in a deal that brought Towns, a 7-ft. All-NBA talent, to New York. \u201cI told him, \u2018They\u2019re trading for me to come here to amplify you and make it easier for you, to hopefully be that missing piece,\u2019\u201d Towns says. \u201cSo I just wanted him to know that I\u2019m here to support him in anything, whether it\u2019s on or off the court.\u201dTIME",
+        "text_html": "Before the 2024\u201325 season, the Knicks made a pair of monumental moves. First, in July 2024, New York traded five first-round draft picks to the Brooklyn Nets for Bridges, reuniting him with former Villanova teammates Brunson, Hart (who joined in 2023), and Donte DiVincenzo. Then in October, Rose shipped DiVincenzo and three-time All-Star Julius Randle to Minnesota, in a deal that brought Towns, a 7-ft. All-NBA talent, to New York. \u201c<a href=\"https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/?utm_source=twitter&utm_medium=social&utm_campaign=editorial&utm_content=091226\" target=\"_blank\" style=\"color: #1a73e8;\">I told him, \u2018They\u2019re trading for me to come here to amplify you and make it easier for you, to hopefully be that missing piece,\u2019\u201d Towns says. \u201cSo I just wanted him to know that I\u2019m here to support him in anything, whether it\u2019s on or off the court</a>.\u201d",
+        "outlet": "TIME",
+        "source_url": "https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/?utm_source=twitter&utm_medium=social&utm_campaign=editorial&utm_content=091226"
+      }
+    ],
+    "Josh Hart": [
+      {
+        "date": "2026-12-10",
+        "text": "Before the 2024\u201325 season, the Knicks made a pair of monumental moves. First, in July 2024, New York traded five first-round draft picks to the Brooklyn Nets for Bridges, reuniting him with former Villanova teammates Brunson, Hart (who joined in 2023), and Donte DiVincenzo. Then in October, Rose shipped DiVincenzo and three-time All-Star Julius Randle to Minnesota, in a deal that brought Towns, a 7-ft. All-NBA talent, to New York. \u201cI told him, \u2018They\u2019re trading for me to come here to amplify you and make it easier for you, to hopefully be that missing piece,\u2019\u201d Towns says. \u201cSo I just wanted him to know that I\u2019m here to support him in anything, whether it\u2019s on or off the court.\u201dTIME",
+        "text_html": "Before the 2024\u201325 season, the Knicks made a pair of monumental moves. First, in July 2024, New York traded five first-round draft picks to the Brooklyn Nets for Bridges, reuniting him with former Villanova teammates Brunson, Hart (who joined in 2023), and Donte DiVincenzo. Then in October, Rose shipped DiVincenzo and three-time All-Star Julius Randle to Minnesota, in a deal that brought Towns, a 7-ft. All-NBA talent, to New York. \u201c<a href=\"https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/?utm_source=twitter&utm_medium=social&utm_campaign=editorial&utm_content=091226\" target=\"_blank\" style=\"color: #1a73e8;\">I told him, \u2018They\u2019re trading for me to come here to amplify you and make it easier for you, to hopefully be that missing piece,\u2019\u201d Towns says. \u201cSo I just wanted him to know that I\u2019m here to support him in anything, whether it\u2019s on or off the court</a>.\u201d",
+        "outlet": "TIME",
+        "source_url": "https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/?utm_source=twitter&utm_medium=social&utm_campaign=editorial&utm_content=091226"
+      },
+      {
+        "date": "2026-11-19",
+        "text": "Let\u2019s speak plainly:This is a horribly managed franchise, and as someone who saw what it was like up close for five years, I have zero confidence in Gayle Benson and the executives who help run her empire\u2014 president Dennis Lauscha, senior vice president of communications and broadcasting Greg Bensel and chief operating officer Ben Hales \u2014 to turn things around. Multiple Pelicans players besides Murray would likely welcome a trade right now. They have seen Davis, Jrue Holiday, Josh Hart and Jose Alvarado all get traded and win championships with their new teams in the past seven years. There is an overwhelming body of evidence that New Orleans\u2019 ownership is not putting players in a position to succeed.New York Times",
+        "text_html": "Let\u2019s speak plainly: <a href=\"https://www.nytimes.com/athletic/7790989/2026/11/19/dejounte-murray-trade-request-pelicans-analysis/\" target=\"_blank\" style=\"color: #1a73e8;\">This is a horribly managed franchise, and as someone who saw what it was like up close for five years, I have zero confidence in Gayle Benson and the executives who help run her empire</a> \u2014 president Dennis Lauscha, senior vice president of communications and broadcasting Greg Bensel and chief operating officer Ben Hales \u2014 to turn things around. Multiple Pelicans players besides Murray would likely welcome a trade right now. They have seen Davis, Jrue Holiday, Josh Hart and Jose Alvarado all get traded and win championships with their new teams in the past seven years. There is an overwhelming body of evidence that New Orleans\u2019 ownership is not putting players in a position to succeed.",
+        "outlet": "New York Times",
+        "source_url": "https://www.nytimes.com/athletic/7790989/2026/11/19/dejounte-murray-trade-request-pelicans-analysis/"
+      }
+    ],
+    "Jalen Brunson": [
+      {
+        "date": "2026-12-10",
+        "text": "Before the 2024\u201325 season, the Knicks made a pair of monumental moves. First, in July 2024, New York traded five first-round draft picks to the Brooklyn Nets for Bridges, reuniting him with former Villanova teammates Brunson, Hart (who joined in 2023), and Donte DiVincenzo. Then in October, Rose shipped DiVincenzo and three-time All-Star Julius Randle to Minnesota, in a deal that brought Towns, a 7-ft. All-NBA talent, to New York. \u201cI told him, \u2018They\u2019re trading for me to come here to amplify you and make it easier for you, to hopefully be that missing piece,\u2019\u201d Towns says. \u201cSo I just wanted him to know that I\u2019m here to support him in anything, whether it\u2019s on or off the court.\u201dTIME",
+        "text_html": "Before the 2024\u201325 season, the Knicks made a pair of monumental moves. First, in July 2024, New York traded five first-round draft picks to the Brooklyn Nets for Bridges, reuniting him with former Villanova teammates Brunson, Hart (who joined in 2023), and Donte DiVincenzo. Then in October, Rose shipped DiVincenzo and three-time All-Star Julius Randle to Minnesota, in a deal that brought Towns, a 7-ft. All-NBA talent, to New York. \u201c<a href=\"https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/?utm_source=twitter&utm_medium=social&utm_campaign=editorial&utm_content=091226\" target=\"_blank\" style=\"color: #1a73e8;\">I told him, \u2018They\u2019re trading for me to come here to amplify you and make it easier for you, to hopefully be that missing piece,\u2019\u201d Towns says. \u201cSo I just wanted him to know that I\u2019m here to support him in anything, whether it\u2019s on or off the court</a>.\u201d",
+        "outlet": "TIME",
+        "source_url": "https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/?utm_source=twitter&utm_medium=social&utm_campaign=editorial&utm_content=091226"
+      }
+    ],
+    "Mikal Bridges": [
+      {
+        "date": "2026-12-10",
+        "text": "Before the 2024\u201325 season, the Knicks made a pair of monumental moves. First, in July 2024, New York traded five first-round draft picks to the Brooklyn Nets for Bridges, reuniting him with former Villanova teammates Brunson, Hart (who joined in 2023), and Donte DiVincenzo. Then in October, Rose shipped DiVincenzo and three-time All-Star Julius Randle to Minnesota, in a deal that brought Towns, a 7-ft. All-NBA talent, to New York. \u201cI told him, \u2018They\u2019re trading for me to come here to amplify you and make it easier for you, to hopefully be that missing piece,\u2019\u201d Towns says. \u201cSo I just wanted him to know that I\u2019m here to support him in anything, whether it\u2019s on or off the court.\u201dTIME",
+        "text_html": "Before the 2024\u201325 season, the Knicks made a pair of monumental moves. First, in July 2024, New York traded five first-round draft picks to the Brooklyn Nets for Bridges, reuniting him with former Villanova teammates Brunson, Hart (who joined in 2023), and Donte DiVincenzo. Then in October, Rose shipped DiVincenzo and three-time All-Star Julius Randle to Minnesota, in a deal that brought Towns, a 7-ft. All-NBA talent, to New York. \u201c<a href=\"https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/?utm_source=twitter&utm_medium=social&utm_campaign=editorial&utm_content=091226\" target=\"_blank\" style=\"color: #1a73e8;\">I told him, \u2018They\u2019re trading for me to come here to amplify you and make it easier for you, to hopefully be that missing piece,\u2019\u201d Towns says. \u201cSo I just wanted him to know that I\u2019m here to support him in anything, whether it\u2019s on or off the court</a>.\u201d",
+        "outlet": "TIME",
+        "source_url": "https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/?utm_source=twitter&utm_medium=social&utm_campaign=editorial&utm_content=091226"
+      }
+    ],
+    "Donte DiVincenzo": [
+      {
+        "date": "2026-12-10",
+        "text": "Before the 2024\u201325 season, the Knicks made a pair of monumental moves. First, in July 2024, New York traded five first-round draft picks to the Brooklyn Nets for Bridges, reuniting him with former Villanova teammates Brunson, Hart (who joined in 2023), and Donte DiVincenzo. Then in October, Rose shipped DiVincenzo and three-time All-Star Julius Randle to Minnesota, in a deal that brought Towns, a 7-ft. All-NBA talent, to New York. \u201cI told him, \u2018They\u2019re trading for me to come here to amplify you and make it easier for you, to hopefully be that missing piece,\u2019\u201d Towns says. \u201cSo I just wanted him to know that I\u2019m here to support him in anything, whether it\u2019s on or off the court.\u201dTIME",
+        "text_html": "Before the 2024\u201325 season, the Knicks made a pair of monumental moves. First, in July 2024, New York traded five first-round draft picks to the Brooklyn Nets for Bridges, reuniting him with former Villanova teammates Brunson, Hart (who joined in 2023), and Donte DiVincenzo. Then in October, Rose shipped DiVincenzo and three-time All-Star Julius Randle to Minnesota, in a deal that brought Towns, a 7-ft. All-NBA talent, to New York. \u201c<a href=\"https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/?utm_source=twitter&utm_medium=social&utm_campaign=editorial&utm_content=091226\" target=\"_blank\" style=\"color: #1a73e8;\">I told him, \u2018They\u2019re trading for me to come here to amplify you and make it easier for you, to hopefully be that missing piece,\u2019\u201d Towns says. \u201cSo I just wanted him to know that I\u2019m here to support him in anything, whether it\u2019s on or off the court</a>.\u201d",
+        "outlet": "TIME",
+        "source_url": "https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/?utm_source=twitter&utm_medium=social&utm_campaign=editorial&utm_content=091226"
+      },
+      {
+        "date": "2026-12-09",
+        "text": "Michael Scotto: \"The Timberwolves, I don't, you know, people have wondered if they would move like Donte DiVincenzo. I haven't heard that from them. I don't think they want to bring him back into the fold and have him off the bench.\"YouTube",
+        "text_html": "Michael Scotto: \"<a href=\"https://www.youtube.com/watch?v=U_E6PHPshtY&t=244s\" target=\"_blank\" style=\"color: #1a73e8;\">The Timberwolves, I don't, you know, people have wondered if they would move like Donte DiVincenzo. I haven't heard that from them. I don't think they want to bring him back into the fold and have him off the bench</a>.\"",
+        "outlet": "YouTube",
+        "source_url": "https://www.youtube.com/watch?v=U_E6PHPshtY&t=244s"
+      }
+    ],
     "Zach LaVine": [
       {
         "date": "2026-12-09",
@@ -1487,64 +2018,6 @@
         "text_html": "Sirius XM NBA Radio: <a href=\"https://x.com/SiriusXMNBA/status/2122755397715218723?a=CVQmeW729Exv9kF8GYc&s=20\" target=\"_blank\" style=\"color: #1a73e8;\">\u201cI would keep an eye on that name\u201d</a> Amid their five-game winning streak, @IraHeatBeat suggests how Zach LaVine could be a nice addition to Miami\u2019s roster with @TheFrankIsola &amp; @Scalabrine",
         "outlet": "x.com",
         "source_url": "https://x.com/SiriusXMNBA/status/2122755397715218723?a=CVQmeW729Exv9kF8GYc&s=20"
-      }
-    ],
-    "Domantas Sabonis": [
-      {
-        "date": "2026-12-09",
-        "text": "Sam Amick on Malik Monk:\u201cThey will continue to try to find a deal to get off of his money, just like they are with Sabonis and LaVine. And to be clear and listening on everybody else, you know, like he and Murray has gotten a tiny bit of interest.It\u2019s a big contract, but other guys are also in play. It really is like an anybody but Darius (Acuff) type of thing.\u201dYouTube",
-        "text_html": "Sam Amick on Malik Monk: <a href=\"https://www.youtube.com/watch?v=SYsvMD_dFak&t=763s\" target=\"_blank\" style=\"color: #1a73e8;\">\u201cThey will continue to try to find a deal to get off of his money, just like they are with Sabonis and LaVine. And to be clear and listening on everybody else, you know, like he and Murray has gotten a tiny bit of interest.</a> It\u2019s a big contract, but other guys are also in play. It really is like an anybody but Darius (Acuff) type of thing.\u201d",
-        "outlet": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=SYsvMD_dFak&t=763s"
-      },
-      {
-        "date": "2026-12-08",
-        "text": "The Raptors, meanwhile, are waiting on Kawhi Leonard, who played just two games to start the season (knee) and is aiming for a return in the coming weeks. Toronto general manager Bobby Webster has searched for a new big man since last season, when he held talks with the Mavericks for Davis and Sacramento Kings for Domantas Sabonis. Now,Davis is a target for the Raptors, who want to see more games with Leonard on the court before deciding whether an all-in move for Davis is worth using one -- or both -- of their tradeable future first-round picks.The Raptors view themselves with a three-year window coinciding with Leonard's remaining contract.ESPN",
-        "text_html": "The Raptors, meanwhile, are waiting on Kawhi Leonard, who played just two games to start the season (knee) and is aiming for a return in the coming weeks. Toronto general manager Bobby Webster has searched for a new big man since last season, when he held talks with the Mavericks for Davis and Sacramento Kings for Domantas Sabonis. Now, <a href=\"https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion\" target=\"_blank\" style=\"color: #1a73e8;\">Davis is a target for the Raptors, who want to see more games with Leonard on the court before deciding whether an all-in move for Davis is worth using one -- or both -- of their tradeable future first-round picks.</a> The Raptors view themselves with a three-year window coinciding with Leonard's remaining contract.",
-        "outlet": "ESPN",
-        "source_url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion"
-      },
-      {
-        "date": "2026-12-08",
-        "text": "The Kings are searching for trades for veterans Domantas Sabonis, Zach LaVine and Malik Monk.Sabonis has one year left on his deal after this season and is slated to make $48.6 million in 2027-28. LaVine is in the final year of the five-year, $215 million deal he signed in 2022 and Monk holds a $21.5 million player option for next season.ESPN",
-        "text_html": "<a href=\"https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion\" target=\"_blank\" style=\"color: #1a73e8;\">The Kings are searching for trades for veterans Domantas Sabonis, Zach LaVine and Malik Monk.</a> Sabonis has one year left on his deal after this season and is slated to make $48.6 million in 2027-28. LaVine is in the final year of the five-year, $215 million deal he signed in 2022 and Monk holds a $21.5 million player option for next season.",
-        "outlet": "ESPN",
-        "source_url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion"
-      },
-      {
-        "date": "2026-12-05",
-        "text": "Sam Amick: No, I think the curtain has been pulled back a little farther on the Malik Monk dynamics in terms of how challenging those have been. But in terms, I mean yeah, they are trying to get off all that money, that\u2019s just a fact.And those three guys in particular (Domantas Sabonis, Malik Monk and Zach LaVine) are clogging up their cap and they are trying to turn a new leaf. I don\u2019t, I\u2019m not hearing anything yet about real interest.The Zach one will probably get more interesting in the weeks ahead, I think. But no, the answer to your question, nothing\u2019s changed and you\u2019re right, and the national kind of folks came in and just kind of repeated what\u2019s been out there for a while.YouTube",
-        "text_html": "Sam Amick: No, I think the curtain has been pulled back a little farther on the Malik Monk dynamics in terms of how challenging those have been. But in terms, I mean yeah, they are trying to get off all that money, that\u2019s just a fact. <a href=\"https://www.youtube.com/watch?v=rJrFtWHtWM4&t=1187s\" target=\"_blank\" style=\"color: #1a73e8;\">And those three guys in particular (Domantas Sabonis, Malik Monk and Zach LaVine) are clogging up their cap and they are trying to turn a new leaf. I don\u2019t, I\u2019m not hearing anything yet about real interest.</a> The Zach one will probably get more interesting in the weeks ahead, I think. But no, the answer to your question, nothing\u2019s changed and you\u2019re right, and the national kind of folks came in and just kind of repeated what\u2019s been out there for a while.",
-        "outlet": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=rJrFtWHtWM4&t=1187s"
-      },
-      {
-        "date": "2026-12-03",
-        "text": "Shams Charania:And that includes one example where veteran guard Malik Monk, I'm told, actually refused to check into a game on Monday night. And when he did so, he ended up not playing Monday night against the Pelicans. The Kings, my understanding has issued him a minimal fine as well. And then he was a DNP seed again on Wednesday night in Phoenix. So that's just one example of turbulence that has existed there. But Monk, Zach LaVine, Domantas Sabonis they're all going to be available in trade between now and the February eleven trade deadline.x.com",
-        "text_html": "Shams Charania: <a href=\"https://x.com/ShamsCharania/status/2128589330562064832\" target=\"_blank\" style=\"color: #1a73e8;\">And that includes one example where veteran guard Malik Monk, I'm told, actually refused to check into a game on Monday night. And when he did so, he ended up not playing Monday night against the Pelicans</a>. The Kings, my understanding has issued him a minimal fine as well. And then he was a DNP seed again on Wednesday night in Phoenix. So that's just one example of turbulence that has existed there. But Monk, Zach LaVine, Domantas Sabonis they're all going to be available in trade between now and the February eleven trade deadline.",
-        "outlet": "x.com",
-        "source_url": "https://x.com/ShamsCharania/status/2128589330562064832"
-      },
-      {
-        "date": "2026-12-03",
-        "text": "The firing of Christie doesn't alter the long-term trajectory or plan for the franchise. They are in a full rebuild mode around Acuff.LaVine, Sabonis and veteran guard Malik Monk are expected to be available in trade talks leading up to the deadline,league sources said, as Perry moves the roster into the next stage of a rebuild.ESPN",
-        "text_html": "The firing of Christie doesn't alter the long-term trajectory or plan for the franchise. They are in a full rebuild mode around Acuff. <a href=\"https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season\" target=\"_blank\" style=\"color: #1a73e8;\">LaVine, Sabonis and veteran guard Malik Monk are expected to be available in trade talks leading up to the deadline,</a> league sources said, as Perry moves the roster into the next stage of a rebuild.",
-        "outlet": "ESPN",
-        "source_url": "https://www.espn.com/nba/story/_/id/50676360/sources-kings-fire-doug-christie-2-19-start-season"
-      },
-      {
-        "date": "2026-12-02",
-        "text": "Michael Scotto: The Raptors are always looking to get better at PG and C. Dating back to last season this team was linked to LaMelo Ball, Anthony Davis, Domantas Sabonis.They know they\u2019re not a finals contender. They\u2019ve gotta get another star kind of guy in here.x.com",
-        "text_html": "Michael Scotto: The Raptors are always looking to get better at PG and C. Dating back to last season this team was linked to LaMelo Ball, Anthony Davis, Domantas Sabonis. <a href=\"https://x.com/MikeAScotto/status/2128144075790438741?a=dzMSFPOM5_MsVpbytq4&s=20\" target=\"_blank\" style=\"color: #1a73e8;\">They know they\u2019re not a finals contender. They\u2019ve gotta get another star kind of guy in here</a>.",
-        "outlet": "x.com",
-        "source_url": "https://x.com/MikeAScotto/status/2128144075790438741?a=dzMSFPOM5_MsVpbytq4&s=20"
-      },
-      {
-        "date": "2026-12-02",
-        "text": "NBA Trade Machine:Domantas Sabonis appeared in 5.7% of trades built on HoopsMatic over the past 24 hours.Of his trades, his most common destinations were Denver (11.9%), Boston (8.3%), and Charlotte (8.3%). The players traded for him most often were Aaron Gordon (7.1%), Naz Reid (7.1%), and Cade Cunningham (6.0%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Domantas Sabonis appeared in 5.7% of trades built on HoopsMatic over the past 24 hours.</a> Of his trades, his most common destinations were Denver (11.9%), Boston (8.3%), and Charlotte (8.3%). The players traded for him most often were Aaron Gordon (7.1%), Naz Reid (7.1%), and Cade Cunningham (6.0%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
       }
     ],
     "Malik Monk": [
@@ -1630,29 +2103,6 @@
         "source_url": "https://x.com/ShamsCharania/status/2128354173615808760?a=Uc0kDQG6klo47qpGI24&s=20"
       }
     ],
-    "Jimmy Butler": [
-      {
-        "date": "2026-12-09",
-        "text": "NBA Trade Machine:On HoopsMatic over the past 24 hours, Anthony Davis showed up in 11.1% of all trades built. Among those, he was most often sent to Toronto (22.6%), Golden State (18.5%), and Atlanta (12.5%), and the return pieces that came up most often were Jimmy Butler (18.5%), Immanuel Quickley (15.5%), and RJ Barrett (10.7%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">On HoopsMatic over the past 24 hours, Anthony Davis showed up in 11.1% of all trades built</a>. Among those, he was most often sent to Toronto (22.6%), Golden State (18.5%), and Atlanta (12.5%), and the return pieces that came up most often were Jimmy Butler (18.5%), Immanuel Quickley (15.5%), and RJ Barrett (10.7%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
-      },
-      {
-        "date": "2026-11-25",
-        "text": "NBA Trade Machine:Anthony Davis was involved in 6.6% of all trades built on HoopsMatic over the past 24 hours.Of those, his top destinations were Denver (12.6%), Golden State (9.9%), and Toronto (9%). Players traded for him most often: Jimmy Butler (9.9%), Jakob Poeltl (7.2%), and Myles Turner (7.2%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Anthony Davis was involved in 6.6% of all trades built on HoopsMatic over the past 24 hours.</a> Of those, his top destinations were Denver (12.6%), Golden State (9.9%), and Toronto (9%). Players traded for him most often: Jimmy Butler (9.9%), Jakob Poeltl (7.2%), and Myles Turner (7.2%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
-      },
-      {
-        "date": "2026-11-20",
-        "text": "NBA Trade Machine:Lauri Markkanen was involved in 14.3% of all trades built on HoopsMatic over the past 24 hours.Of those, his top destinations were Golden State (52.5%), Denver (12%), and Sacramento (9.7%). Players traded for him most often: Jimmy Butler (53%), Brandin Podziemski (16.6%), and Gui Santos (16.1%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Lauri Markkanen was involved in 14.3% of all trades built on HoopsMatic over the past 24 hours.</a> Of those, his top destinations were Golden State (52.5%), Denver (12%), and Sacramento (9.7%). Players traded for him most often: Jimmy Butler (53%), Brandin Podziemski (16.6%), and Gui Santos (16.1%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
-      }
-    ],
     "RJ Barrett": [
       {
         "date": "2026-12-09",
@@ -1690,15 +2140,6 @@
         "text_html": "Michael Scotto: <a href=\"https://x.com/MikeAScotto/status/2128144075790438741?a=dzMSFPOM5_MsVpbytq4&s=20\" target=\"_blank\" style=\"color: #1a73e8;\">I don\u2019t think either of those players has neutral value. If you talk to executives around the league they would view Jakob Poeltl as a negative asset, for sure. With Immanuel Quickley you\u2019re definitely leaning towards a negative value.</a> \u2026 I think if you\u2019re going to move Jakob Poeltl, alone, you\u2019d be giving up at least two first-round picks or the equivalent of that.",
         "outlet": "x.com",
         "source_url": "https://x.com/MikeAScotto/status/2128144075790438741?a=dzMSFPOM5_MsVpbytq4&s=20"
-      }
-    ],
-    "Donte DiVincenzo": [
-      {
-        "date": "2026-12-09",
-        "text": "Michael Scotto: \"The Timberwolves, I don't, you know, people have wondered if they would move like Donte DiVincenzo. I haven't heard that from them. I don't think they want to bring him back into the fold and have him off the bench.\"YouTube",
-        "text_html": "Michael Scotto: \"<a href=\"https://www.youtube.com/watch?v=U_E6PHPshtY&t=244s\" target=\"_blank\" style=\"color: #1a73e8;\">The Timberwolves, I don't, you know, people have wondered if they would move like Donte DiVincenzo. I haven't heard that from them. I don't think they want to bring him back into the fold and have him off the bench</a>.\"",
-        "outlet": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=U_E6PHPshtY&t=244s"
       }
     ],
     "Stephen Curry": [
@@ -1795,50 +2236,6 @@
         "source_url": "https://www.nytimes.com/athletic/7827359/2026/12/01/doug-christie-kings-hot-seat-nba-intel/"
       }
     ],
-    "Trey Murphy": [
-      {
-        "date": "2026-12-08",
-        "text": "The Pelicans are entertaining trade offers for Trey Murphy III, Herbert Jones, Jordan Poole and Bennedict Mathurin, sources said.Executive vice president of basketball operations Joe Dumars, who took over in 2025, has had several holdovers on the roster from the previous regime and has gradually started shifting the roster, starting with flipping disgruntled guard Dejounte Murray to Phoenix for Jalen Green last week.ESPN",
-        "text_html": "<a href=\"https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion\" target=\"_blank\" style=\"color: #1a73e8;\">The Pelicans are entertaining trade offers for Trey Murphy III, Herbert Jones, Jordan Poole and Bennedict Mathurin, sources said.</a> Executive vice president of basketball operations Joe Dumars, who took over in 2025, has had several holdovers on the roster from the previous regime and has gradually started shifting the roster, starting with flipping disgruntled guard Dejounte Murray to Phoenix for Jalen Green last week.",
-        "outlet": "ESPN",
-        "source_url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "NBA Trade Machine:Trey Murphy was involved in 3.8% of all trades built on HoopsMatic over the past 24 hours.Of those, his top destinations were Dallas (61.4%), Atlanta (8.8%), and Orlando (5.3%). Players traded for him most often: Myles Turner (54.4%), Max Christie (42.1%), and Daniel Gafford (26.3%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Trey Murphy was involved in 3.8% of all trades built on HoopsMatic over the past 24 hours.</a> Of those, his top destinations were Dallas (61.4%), Atlanta (8.8%), and Orlando (5.3%). Players traded for him most often: Myles Turner (54.4%), Max Christie (42.1%), and Daniel Gafford (26.3%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
-      },
-      {
-        "date": "2026-11-27",
-        "text": "NBA Trade Machine:On HoopsMatic over the past 24 hours, Trey Murphy showed up in 9.4% of all trades built.Among those, he was most often sent to Detroit (18.9%), Houston (7.8%), and Orlando (7.8%), and the return pieces that came up most often were Duncan Robinson (15.6%), Ron Holland (10.0%), and Paul Reed (7.8%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">On HoopsMatic over the past 24 hours, Trey Murphy showed up in 9.4% of all trades built.</a> Among those, he was most often sent to Detroit (18.9%), Houston (7.8%), and Orlando (7.8%), and the return pieces that came up most often were Duncan Robinson (15.6%), Ron Holland (10.0%), and Paul Reed (7.8%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
-      },
-      {
-        "date": "2026-11-20",
-        "text": "Michael Scotto: Reporting on Trey Murphy III and Herb Jones trade values, including the New Orleans Pelicans passing on an offer of at least two first-round picks for Murphy over the summer on our latest \u201cDeals and Dunks\u201d show on @SiriusXMNBA.\u2018The Pelicans could have gotten at least two first-round picks for him over the summer and they declined.\u2019x.com",
-        "text_html": "Michael Scotto: Reporting on Trey Murphy III and Herb Jones trade values, including the New Orleans Pelicans passing on an offer of at least two first-round picks for Murphy over the summer on our latest \u201cDeals and Dunks\u201d show on @SiriusXMNBA. <a href=\"https://x.com/MikeAScotto/status/2123465907276222827\" target=\"_blank\" style=\"color: #1a73e8;\">\u2018The Pelicans could have gotten at least two first-round picks for him over the summer and they declined.\u2019</a>",
-        "outlet": "x.com",
-        "source_url": "https://x.com/MikeAScotto/status/2123465907276222827"
-      },
-      {
-        "date": "2026-11-19",
-        "text": "Fullcourtpass:The Pelicans declined on an offer of at least two first-round picks for Trey Murphy III over the summer,per @MikeAScottox.com",
-        "text_html": "Fullcourtpass: <a href=\"https://x.com/Fullcourtpass/status/2123466637634412766?a=br5iFW7J9deCkiUgI1o&s=20\" target=\"_blank\" style=\"color: #1a73e8;\">The Pelicans declined on an offer of at least two first-round picks for Trey Murphy III over the summer,</a> per @MikeAScotto",
-        "outlet": "x.com",
-        "source_url": "https://x.com/Fullcourtpass/status/2123466637634412766?a=br5iFW7J9deCkiUgI1o&s=20"
-      },
-      {
-        "date": "2026-11-19",
-        "text": "All of the Murray noise has put the Pelicans at the forefront of the leaguewide trade landscape \u2026 which inevitably prompts various rival teams to resume their quests to pry Trey Murphy III away from New Orleans.When I checked on it this week, I was apprised that Murphy is certainly aware of the widespread interest in his services but \u2014 very much unlike Murray \u2014 has not formally pushed for relocation despite the Pelicans' long-term struggles. And I continue to hear that New Orleans remains reluctant to contemplate parting with the in-demand swingman.marcstein.substack.com",
-        "text_html": "All of the Murray noise has put the Pelicans at the forefront of the leaguewide trade landscape \u2026 which inevitably prompts various rival teams to resume their quests to pry Trey Murphy III away from New Orleans. <a href=\"https://marcstein.substack.com/\" target=\"_blank\" style=\"color: #1a73e8;\">When I checked on it this week, I was apprised that Murphy is certainly aware of the widespread interest in his services but \u2014 very much unlike Murray \u2014 has not formally pushed for relocation despite the Pelicans' long-term struggles</a>. And I continue to hear that New Orleans remains reluctant to contemplate parting with the in-demand swingman.",
-        "outlet": "marcstein.substack.com",
-        "source_url": "https://marcstein.substack.com/"
-      }
-    ],
     "Bennedict Mathurin": [
       {
         "date": "2026-12-08",
@@ -1853,29 +2250,6 @@
         "text_html": "With Bryce McGowens' role in New Orleans also expanding of late and Jordan Poole still on the Pelicans' roster, I'm hearing that Mathurin suddenly presents a real flight risk for New Orleans come June. League sources say <a href=\"https://marcstein.substack.com/p/sunday-best-the-latest-late-night?utm_source=post-email-title&publication_id=392205&post_id=228134786&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email\" target=\"_blank\" style=\"color: #1a73e8;\">Mathurin is thus expected to emerge as a prime trade candidate between Dec. 15 (once he becomes trade-eligible) and the Feb. 11 trade deadline</a>.",
         "outlet": "marcstein.substack.com",
         "source_url": "https://marcstein.substack.com/p/sunday-best-the-latest-late-night?utm_source=post-email-title&publication_id=392205&post_id=228134786&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email"
-      }
-    ],
-    "Brook Lopez": [
-      {
-        "date": "2026-12-08",
-        "text": "The Clippers have a slew of high-value role players -- Rui Hachimura, Brook Lopez, Derrick Jones Jr., Kris Dunn and Max Strus -- who carry strong interest across the league, setting up a decision for the franchise to move several of them for legitimate draft capital or hold on to them.ESPN",
-        "text_html": "<a href=\"https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion\" target=\"_blank\" style=\"color: #1a73e8;\">The Clippers have a slew of high-value role players -- Rui Hachimura, Brook Lopez, Derrick Jones Jr., Kris Dunn and Max Strus -- who carry strong interest across the league</a>, setting up a decision for the franchise to move several of them for legitimate draft capital or hold on to them.",
-        "outlet": "ESPN",
-        "source_url": "https://www.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion"
-      },
-      {
-        "date": "2026-12-07",
-        "text": "And that's another reason why the Raptors are said to be eyeing potential upgrades at center. The trade to reacquire Leonard put them in win-now mode and league sources say thatToronto has also registered interest in the LA Clippers' Brook Lopez.marcstein.substack.com",
-        "text_html": "And that's another reason why the Raptors are said to be eyeing potential upgrades at center. The trade to reacquire Leonard put them in win-now mode and league sources say that <a href=\"https://marcstein.substack.com/p/sunday-best-the-latest-late-night?utm_source=post-email-title&publication_id=392205&post_id=228134786&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email\" target=\"_blank\" style=\"color: #1a73e8;\">Toronto has also registered interest in the LA Clippers' Brook Lopez</a>.",
-        "outlet": "marcstein.substack.com",
-        "source_url": "https://marcstein.substack.com/p/sunday-best-the-latest-late-night?utm_source=post-email-title&publication_id=392205&post_id=228134786&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email"
-      },
-      {
-        "date": "2026-11-23",
-        "text": "Got my first in-person glimpse of the Clippers on Saturday and word is already circulating thatthey are indeed starting nothing but veterans \u2014 Rui Hachimura, Derrick Jones Jr., Brook Lopez and Max Strus alongside two-time NBA All-Star guard Darius Garland \u2014 in anticipation of trade interest in some of those players between now and the Feb. 11 trade deadline.marcstein.substack.com",
-        "text_html": "Got my first in-person glimpse of the Clippers on Saturday and word is already circulating that <a href=\"https://marcstein.substack.com/p/my-latest-late-night-nba-intel?utm_source=post-email-title&publication_id=392205&post_id=226105099&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email\" target=\"_blank\" style=\"color: #1a73e8;\">they are indeed starting nothing but veterans \u2014 Rui Hachimura, Derrick Jones Jr., Brook Lopez and Max Strus alongside two-time NBA All-Star guard Darius Garland \u2014 in anticipation of trade interest in some of those players between now and the Feb. 11 trade deadline.</a>",
-        "outlet": "marcstein.substack.com",
-        "source_url": "https://marcstein.substack.com/p/my-latest-late-night-nba-intel?utm_source=post-email-title&publication_id=392205&post_id=226105099&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email"
       }
     ],
     "Kris Dunn": [
@@ -1924,71 +2298,6 @@
         "text_html": "Got my first in-person glimpse of the Clippers on Saturday and word is already circulating that <a href=\"https://marcstein.substack.com/p/my-latest-late-night-nba-intel?utm_source=post-email-title&publication_id=392205&post_id=226105099&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email\" target=\"_blank\" style=\"color: #1a73e8;\">they are indeed starting nothing but veterans \u2014 Rui Hachimura, Derrick Jones Jr., Brook Lopez and Max Strus alongside two-time NBA All-Star guard Darius Garland \u2014 in anticipation of trade interest in some of those players between now and the Feb. 11 trade deadline.</a>",
         "outlet": "marcstein.substack.com",
         "source_url": "https://marcstein.substack.com/p/my-latest-late-night-nba-intel?utm_source=post-email-title&publication_id=392205&post_id=226105099&utm_campaign=email-post-title&isFreemail=false&r=10980&triedRedirect=true&utm_medium=email"
-      }
-    ],
-    "Naz Reid": [
-      {
-        "date": "2026-12-08",
-        "text": "Zach Lowe on Naz Reid: \"I think Naz Reid is getting traded. I don't know where. I don't love the way he's played in Charlotte this year on either end of the floor. I don't think that's been a good match... he's gonna be in at minimum some pretty serious discussions.\"reddit",
-        "text_html": "<a href=\"https://www.reddit.com/r/nba/comments/1yfgy0a/zach_lowe_on_naz_reid_i_think_naz_reid_is_getting/\" target=\"_blank\" style=\"color: #1a73e8;\">Zach Lowe on Naz Reid: \"I think Naz Reid is getting traded</a>. I don't know where. I don't love the way he's played in Charlotte this year on either end of the floor. I don't think that's been a good match... he's gonna be in at minimum some pretty serious discussions.\"",
-        "outlet": "reddit",
-        "source_url": "https://www.reddit.com/r/nba/comments/1yfgy0a/zach_lowe_on_naz_reid_i_think_naz_reid_is_getting/"
-      },
-      {
-        "date": "2026-12-06",
-        "text": "NBA Trade Machine:7.4% of trades built on HoopsMatic over the past 24 hours involved Vit Krejci.Of his trades, the most common landing spots were Chicago (8.9%), Charlotte (8.9%), and Utah (7.1%), while the most common return players were Naz Reid (5.4%), Matas Buzelis (5.4%), and Spencer Jones (4.5%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">7.4% of trades built on HoopsMatic over the past 24 hours involved Vit Krejci.</a> Of his trades, the most common landing spots were Chicago (8.9%), Charlotte (8.9%), and Utah (7.1%), while the most common return players were Naz Reid (5.4%), Matas Buzelis (5.4%), and Spencer Jones (4.5%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
-      },
-      {
-        "date": "2026-12-04",
-        "text": "NBA Trade Machine:Scoot Henderson was part of 12.3% of the trades built on HoopsMatic over the past 24 hours.Of those trades, his top destinations were Charlotte (11.1%), Chicago (8.0%), and Dallas (7.4%). The most common players sent back for him were Malik Monk (6.2%), Brandon Miller (5.6%), and Naz Reid (5.6%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Scoot Henderson was part of 12.3% of the trades built on HoopsMatic over the past 24 hours.</a> Of those trades, his top destinations were Charlotte (11.1%), Chicago (8.0%), and Dallas (7.4%). The most common players sent back for him were Malik Monk (6.2%), Brandon Miller (5.6%), and Naz Reid (5.6%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
-      },
-      {
-        "date": "2026-12-02",
-        "text": "NBA Trade Machine:Domantas Sabonis appeared in 5.7% of trades built on HoopsMatic over the past 24 hours.Of his trades, his most common destinations were Denver (11.9%), Boston (8.3%), and Charlotte (8.3%). The players traded for him most often were Aaron Gordon (7.1%), Naz Reid (7.1%), and Cade Cunningham (6.0%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Domantas Sabonis appeared in 5.7% of trades built on HoopsMatic over the past 24 hours.</a> Of his trades, his most common destinations were Denver (11.9%), Boston (8.3%), and Charlotte (8.3%). The players traded for him most often were Aaron Gordon (7.1%), Naz Reid (7.1%), and Cade Cunningham (6.0%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
-      },
-      {
-        "date": "2026-12-01",
-        "text": "NBA Trade Machine:Scoot Henderson was involved in 3.8% of all trades built on HoopsMatic over the past 24 hours.Of those, his top destinations were LA Clippers (40.0%), New Orleans (10.0%), and Sacramento (6.7%). Players traded for him most often: Dennis Schroeder (43.3%), Naz Reid (43.3%), and Darius Garland (41.7%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Scoot Henderson was involved in 3.8% of all trades built on HoopsMatic over the past 24 hours.</a> Of those, his top destinations were LA Clippers (40.0%), New Orleans (10.0%), and Sacramento (6.7%). Players traded for him most often: Dennis Schroeder (43.3%), Naz Reid (43.3%), and Darius Garland (41.7%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
-      },
-      {
-        "date": "2026-11-24",
-        "text": "NBA Trade Machine:Naz Reid was involved in 4.5% of all trades built on HoopsMatic over the past 24 hours.Of those, his top destinations were Portland (41.3%), LA Lakers (12.7%), and Brooklyn (6.3%). Players traded for him most often: Darius Garland (44.4%), Yang Hansen (38.1%), and Jrue Holiday (33.3%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Naz Reid was involved in 4.5% of all trades built on HoopsMatic over the past 24 hours.</a> Of those, his top destinations were Portland (41.3%), LA Lakers (12.7%), and Brooklyn (6.3%). Players traded for him most often: Darius Garland (44.4%), Yang Hansen (38.1%), and Jrue Holiday (33.3%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
-      },
-      {
-        "date": "2026-11-17",
-        "text": "NBA Trade Machine:Over the past 24 hours, Moses Moody featured in 12.7% of trades built on HoopsMatic.Within his trades, he landed most often in Charlotte (30.6%), Milwaukee (23.5%), and Atlanta (15.3%). Most often, he was traded for Onyeka Okongwu (15.3%), Naz Reid (9.3%), and Ryan Rollins (8.2%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Over the past 24 hours, Moses Moody featured in 12.7% of trades built on HoopsMatic.</a> Within his trades, he landed most often in Charlotte (30.6%), Milwaukee (23.5%), and Atlanta (15.3%). Most often, he was traded for Onyeka Okongwu (15.3%), Naz Reid (9.3%), and Ryan Rollins (8.2%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
-      },
-      {
-        "date": "2026-11-12",
-        "text": "James Plowright:I\u2019ve reached out to @JonKrawczynski and he\u2019s confirmed this is an inaccurate aggregation. This was not sourced reporting on Naz\u2019s future, this quote was taken out of context when discussing about the Hornets building around Kon/Miller.NBA Central: \u201cThe possibilities of Naz Reid getting traded again are very high.\u201d -@JonKrawczynski (h/t @hoopshype)x.com",
-        "text_html": "James Plowright: <a href=\"https://x.com/british_buzz/status/2120944870215008650?s=46\" target=\"_blank\" style=\"color: #1a73e8;\">I\u2019ve reached out to @JonKrawczynski and he\u2019s confirmed this is an inaccurate aggregation. This was not sourced reporting on Naz\u2019s future, this quote was taken out of context when discussing about the Hornets building around Kon/Miller.</a> NBA Central: \u201cThe possibilities of Naz Reid getting traded again are very high.\u201d -@JonKrawczynski (h/t @hoopshype)",
-        "outlet": "x.com",
-        "source_url": "https://x.com/british_buzz/status/2120944870215008650?s=46"
-      },
-      {
-        "date": "2026-11-12",
-        "text": "Jon Krawczynski: \u2018The Hornets now are clearly in a period of transition, and they decided that LaMelo Ball was not going to be a part of the team that they believe can eventually get to real contender status. They made a decision with that core group that they were not good enough as constructed and so they had to take a step back, amass some assets and go forward. And what that also means is that, A, the fans are going to be upset because they finally had a fun season last year and now it is going sideways again, but B,the possibilities of Naz Reid getting traded again are very high.this is a roster that I think is going to change over quite a bit over the next couple of years as the Hornets look for the right combination of of people to really vault into what they hope is contention.\u2019YouTube",
-        "text_html": "Jon Krawczynski: \u2018The Hornets now are clearly in a period of transition, and they decided that LaMelo Ball was not going to be a part of the team that they believe can eventually get to real contender status. They made a decision with that core group that they were not good enough as constructed and so they had to take a step back, amass some assets and go forward. And what that also means is that, A, the fans are going to be upset because they finally had a fun season last year and now it is going sideways again, but B, <a href=\"https://www.youtube.com/watch?v=8z28ZR3aCis&t=1216s\" target=\"_blank\" style=\"color: #1a73e8;\">the possibilities of Naz Reid getting traded again are very high.</a> this is a roster that I think is going to change over quite a bit over the next couple of years as the Hornets look for the right combination of of people to really vault into what they hope is contention.\u2019",
-        "outlet": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=8z28ZR3aCis&t=1216s"
       }
     ],
     "Myles Turner": [
@@ -2891,22 +3200,6 @@
         "source_url": "https://hoopsmatic.com/"
       }
     ],
-    "Kristaps Porzingis": [
-      {
-        "date": "2026-11-28",
-        "text": "Marc Stein: \u2018Golden State is known to want to turn Kristaps Porzingis' contract into a big man who can help them. But the Warriors are trying to thread a really tough needle where they want a player back who makes less than $20 million but can make an impact and they have to find a trade partner that just wants financial relief because Kristaps Porzingis, wherever he goes, he's not going to be playing and contributing. He really is just a team-friendly contract that the team is inheriting becausemost likely wherever Kristaps Porzingis goes, there will be buyout discussions to follow.\u2019YouTube",
-        "text_html": "Marc Stein: \u2018Golden State is known to want to turn Kristaps Porzingis' contract into a big man who can help them. But the Warriors are trying to thread a really tough needle where they want a player back who makes less than $20 million but can make an impact and they have to find a trade partner that just wants financial relief because Kristaps Porzingis, wherever he goes, he's not going to be playing and contributing. He really is just a team-friendly contract that the team is inheriting because <a href=\"https://www.youtube.com/watch?v=WK3SixbdHlU&t=1458s\" target=\"_blank\" style=\"color: #1a73e8;\">most likely wherever Kristaps Porzingis goes, there will be buyout discussions to follow.\u2019</a>",
-        "outlet": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=WK3SixbdHlU&t=1458s"
-      },
-      {
-        "date": "2026-11-13",
-        "text": "Anthony Slater: If you're talking about a Steph, Jimmy, Yaxel version of the Warriors, maybe a trade,I would say very likely a trade using the Kristaps Porzingis chip,come spotlight time when the NBA turns its focus, it may not be a boring version of the Warriors.YouTube",
-        "text_html": "Anthony Slater: If you're talking about a Steph, Jimmy, Yaxel version of the Warriors, maybe a trade, <a href=\"https://www.youtube.com/watch?v=tLg4NaZsqYs&t=3500s\" target=\"_blank\" style=\"color: #1a73e8;\">I would say very likely a trade using the Kristaps Porzingis chip,</a> come spotlight time when the NBA turns its focus, it may not be a boring version of the Warriors.",
-        "outlet": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=tLg4NaZsqYs&t=3500s"
-      }
-    ],
     "Walker Kessler": [
       {
         "date": "2026-11-27",
@@ -3039,29 +3332,6 @@
         "text_html": "<a href=\"https://www.nytimes.com/athletic/7778064/2026/11/13/nba-trade-buzz-kyrie-irving-anthony-davis/\" target=\"_blank\" style=\"color: #1a73e8;\">If you call the Brooklyn Nets (3-8) about any of their players, they will listen. Per a team source, it\u2019s just that simple. Such is life when you\u2019re a rebuilding team, not to mention an organization that has two veterans \u2014 Michael Porter Jr. and Julius Randle \u2014 who could help any number of contenders</a>. Those two players are widely discussed as top targets in league circles, with Porter (21.5 points and 7.5 rebounds per) above all the rest of the Nets. The 28-year-old small forward who won a title with Denver in 2023 is in the last year of his deal ($40.8 million). Randle, the 31-year-old forward who helped Minnesota reach the West finals in 2025, has a player option worth $35 million for next season.",
         "outlet": "New York Times",
         "source_url": "https://www.nytimes.com/athletic/7778064/2026/11/13/nba-trade-buzz-kyrie-irving-anthony-davis/"
-      }
-    ],
-    "Jalen Smith": [
-      {
-        "date": "2026-11-24",
-        "text": "Smith is a player the Sixers targeted at last year's trade deadline,a source told PhillyVoice. Now, he has an expiring contract worth about $9.4 million and is playing for a rudderless Bulls team firmly focused on the future. Smith will only be turning 27 years old in March and Chicago has Full Bird rights, so perhaps the Bulls could keep him around. But in the earliest stages of a rebuild, an expiring player that can help any contending team should be fully available.Philly Voice",
-        "text_html": "<a href=\"https://www.phillyvoice.com/sixers-news-76ers-analysis-nba-trade-deadline-rumors-jalen-smith-ariel-hukporti-justin-edwards-labaron-philon-jr/\" target=\"_blank\" style=\"color: #1a73e8;\">Smith is a player the Sixers targeted at last year's trade deadline,</a> a source told PhillyVoice. Now, he has an expiring contract worth about $9.4 million and is playing for a rudderless Bulls team firmly focused on the future. Smith will only be turning 27 years old in March and Chicago has Full Bird rights, so perhaps the Bulls could keep him around. But in the earliest stages of a rebuild, an expiring player that can help any contending team should be fully available.",
-        "outlet": "Philly Voice",
-        "source_url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-nba-trade-deadline-rumors-jalen-smith-ariel-hukporti-justin-edwards-labaron-philon-jr/"
-      },
-      {
-        "date": "2026-11-13",
-        "text": "Chicago Bulls centerJalen Smith remains a player Golden State is seriously considering,according to NBA insider Jake Fischer. During Thursday\u2019s edition of \u201cDeals and Dunks\u201d on SiriusXM NBA Radio, Fischer reiterated that the Warriors have contacted Chicago about the 26-year-old big man. He also offered a stronger indication of Golden State\u2019s interest. \u201cThat\u2019s someone that I think is high on Golden State\u2019s list,\u201d Fischer said.Heavy.com",
-        "text_html": "Chicago Bulls center <a href=\"https://heavy.com/sports/nba/golden-state-warriors/warriors-jalen-smith-trade-rumors-fischer-update/\" target=\"_blank\" style=\"color: #1a73e8;\">Jalen Smith remains a player Golden State is seriously considering,</a> according to NBA insider Jake Fischer. During Thursday\u2019s edition of \u201cDeals and Dunks\u201d on SiriusXM NBA Radio, Fischer reiterated that the Warriors have contacted Chicago about the 26-year-old big man. He also offered a stronger indication of Golden State\u2019s interest. \u201cThat\u2019s someone that I think is high on Golden State\u2019s list,\u201d Fischer said.",
-        "outlet": "Heavy.com",
-        "source_url": "https://heavy.com/sports/nba/golden-state-warriors/warriors-jalen-smith-trade-rumors-fischer-update/"
-      },
-      {
-        "date": "2026-11-13",
-        "text": "Fischer identified Smith\u2019s age, contract and offensive versatility as reasons Golden State views him favorably.\u201cGolden State has called about someone like Jalen Smith in Chicago,\u201d Fischer said.Heavy.com",
-        "text_html": "Fischer identified Smith\u2019s age, contract and offensive versatility as reasons Golden State views him favorably. <a href=\"https://heavy.com/sports/nba/golden-state-warriors/warriors-jalen-smith-trade-rumors-fischer-update/\" target=\"_blank\" style=\"color: #1a73e8;\">\u201cGolden State has called about someone like Jalen Smith in Chicago,\u201d Fischer said</a>.",
-        "outlet": "Heavy.com",
-        "source_url": "https://heavy.com/sports/nba/golden-state-warriors/warriors-jalen-smith-trade-rumors-fischer-update/"
       }
     ],
     "Jrue Holiday": [
@@ -3262,15 +3532,6 @@
         "source_url": "https://hoopsmatic.com/"
       }
     ],
-    "Josh Hart": [
-      {
-        "date": "2026-11-19",
-        "text": "Let\u2019s speak plainly:This is a horribly managed franchise, and as someone who saw what it was like up close for five years, I have zero confidence in Gayle Benson and the executives who help run her empire\u2014 president Dennis Lauscha, senior vice president of communications and broadcasting Greg Bensel and chief operating officer Ben Hales \u2014 to turn things around. Multiple Pelicans players besides Murray would likely welcome a trade right now. They have seen Davis, Jrue Holiday, Josh Hart and Jose Alvarado all get traded and win championships with their new teams in the past seven years. There is an overwhelming body of evidence that New Orleans\u2019 ownership is not putting players in a position to succeed.New York Times",
-        "text_html": "Let\u2019s speak plainly: <a href=\"https://www.nytimes.com/athletic/7790989/2026/11/19/dejounte-murray-trade-request-pelicans-analysis/\" target=\"_blank\" style=\"color: #1a73e8;\">This is a horribly managed franchise, and as someone who saw what it was like up close for five years, I have zero confidence in Gayle Benson and the executives who help run her empire</a> \u2014 president Dennis Lauscha, senior vice president of communications and broadcasting Greg Bensel and chief operating officer Ben Hales \u2014 to turn things around. Multiple Pelicans players besides Murray would likely welcome a trade right now. They have seen Davis, Jrue Holiday, Josh Hart and Jose Alvarado all get traded and win championships with their new teams in the past seven years. There is an overwhelming body of evidence that New Orleans\u2019 ownership is not putting players in a position to succeed.",
-        "outlet": "New York Times",
-        "source_url": "https://www.nytimes.com/athletic/7790989/2026/11/19/dejounte-murray-trade-request-pelicans-analysis/"
-      }
-    ],
     "Jose Alvarado": [
       {
         "date": "2026-11-19",
@@ -3409,15 +3670,6 @@
         "source_url": "https://hoopsmatic.com/"
       }
     ],
-    "Moses Moody": [
-      {
-        "date": "2026-11-17",
-        "text": "NBA Trade Machine:Over the past 24 hours, Moses Moody featured in 12.7% of trades built on HoopsMatic.Within his trades, he landed most often in Charlotte (30.6%), Milwaukee (23.5%), and Atlanta (15.3%). Most often, he was traded for Onyeka Okongwu (15.3%), Naz Reid (9.3%), and Ryan Rollins (8.2%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Over the past 24 hours, Moses Moody featured in 12.7% of trades built on HoopsMatic.</a> Within his trades, he landed most often in Charlotte (30.6%), Milwaukee (23.5%), and Atlanta (15.3%). Most often, he was traded for Onyeka Okongwu (15.3%), Naz Reid (9.3%), and Ryan Rollins (8.2%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
-      }
-    ],
     "Ryan Rollins": [
       {
         "date": "2026-11-17",
@@ -3524,11 +3776,32 @@
     ]
   },
   "daily_counts": {
+    "Domantas Sabonis": {
+      "2026-12-10": 3,
+      "2026-12-09": 1,
+      "2026-12-08": 2,
+      "2026-12-05": 1,
+      "2026-12-03": 2,
+      "2026-12-02": 2
+    },
+    "Naz Reid": {
+      "2026-12-10": 3,
+      "2026-12-08": 1,
+      "2026-12-06": 1,
+      "2026-12-04": 1,
+      "2026-12-02": 1,
+      "2026-12-01": 1,
+      "2026-11-24": 1,
+      "2026-11-17": 1,
+      "2026-11-12": 2
+    },
     "Julius Randle": {
+      "2026-12-10": 2,
       "2026-12-09": 1,
       "2026-11-13": 1
     },
     "Anthony Davis": {
+      "2026-12-10": 5,
       "2026-12-09": 2,
       "2026-12-08": 4,
       "2026-12-07": 1,
@@ -3541,6 +3814,63 @@
       "2026-11-18": 3,
       "2026-11-12": 1
     },
+    "Trey Murphy": {
+      "2026-12-10": 1,
+      "2026-12-08": 1,
+      "2026-12-07": 1,
+      "2026-11-27": 1,
+      "2026-11-20": 1,
+      "2026-11-19": 2
+    },
+    "Anthony Edwards": {
+      "2026-12-10": 1
+    },
+    "Jimmy Butler": {
+      "2026-12-10": 1,
+      "2026-12-09": 1,
+      "2026-11-25": 1,
+      "2026-11-20": 1
+    },
+    "Kristaps Porzingis": {
+      "2026-12-10": 1,
+      "2026-11-28": 1,
+      "2026-11-13": 1
+    },
+    "Moses Moody": {
+      "2026-12-10": 1,
+      "2026-11-17": 1
+    },
+    "Norman Powell": {
+      "2026-12-10": 1
+    },
+    "Jalen Smith": {
+      "2026-12-10": 1,
+      "2026-11-24": 1,
+      "2026-11-13": 2
+    },
+    "Brook Lopez": {
+      "2026-12-10": 1,
+      "2026-12-08": 1,
+      "2026-12-07": 1,
+      "2026-11-23": 1
+    },
+    "Karl-Anthony Towns": {
+      "2026-12-10": 1
+    },
+    "Josh Hart": {
+      "2026-12-10": 1,
+      "2026-11-19": 1
+    },
+    "Jalen Brunson": {
+      "2026-12-10": 1
+    },
+    "Mikal Bridges": {
+      "2026-12-10": 1
+    },
+    "Donte DiVincenzo": {
+      "2026-12-10": 1,
+      "2026-12-09": 1
+    },
     "Zach LaVine": {
       "2026-12-09": 1,
       "2026-12-08": 1,
@@ -3548,13 +3878,6 @@
       "2026-12-03": 2,
       "2026-11-30": 2,
       "2026-11-17": 1
-    },
-    "Domantas Sabonis": {
-      "2026-12-09": 1,
-      "2026-12-08": 2,
-      "2026-12-05": 1,
-      "2026-12-03": 2,
-      "2026-12-02": 2
     },
     "Malik Monk": {
       "2026-12-09": 1,
@@ -3571,11 +3894,6 @@
       "2026-12-05": 1,
       "2026-12-03": 1
     },
-    "Jimmy Butler": {
-      "2026-12-09": 1,
-      "2026-11-25": 1,
-      "2026-11-20": 1
-    },
     "RJ Barrett": {
       "2026-12-09": 1,
       "2026-12-02": 1
@@ -3583,9 +3901,6 @@
     "Immanuel Quickley": {
       "2026-12-09": 1,
       "2026-12-02": 2
-    },
-    "Donte DiVincenzo": {
-      "2026-12-09": 1
     },
     "Stephen Curry": {
       "2026-12-08": 2
@@ -3606,21 +3921,9 @@
       "2026-12-08": 1,
       "2026-12-01": 1
     },
-    "Trey Murphy": {
-      "2026-12-08": 1,
-      "2026-12-07": 1,
-      "2026-11-27": 1,
-      "2026-11-20": 1,
-      "2026-11-19": 2
-    },
     "Bennedict Mathurin": {
       "2026-12-08": 1,
       "2026-12-07": 1
-    },
-    "Brook Lopez": {
-      "2026-12-08": 1,
-      "2026-12-07": 1,
-      "2026-11-23": 1
     },
     "Kris Dunn": {
       "2026-12-08": 1
@@ -3633,16 +3936,6 @@
     "Rui Hachimura": {
       "2026-12-08": 1,
       "2026-11-23": 1
-    },
-    "Naz Reid": {
-      "2026-12-08": 1,
-      "2026-12-06": 1,
-      "2026-12-04": 1,
-      "2026-12-02": 1,
-      "2026-12-01": 1,
-      "2026-11-24": 1,
-      "2026-11-17": 1,
-      "2026-11-12": 2
     },
     "Myles Turner": {
       "2026-12-07": 2,
@@ -3774,10 +4067,6 @@
     "Thomas Sorber": {
       "2026-11-29": 1
     },
-    "Kristaps Porzingis": {
-      "2026-11-28": 1,
-      "2026-11-13": 1
-    },
     "Walker Kessler": {
       "2026-11-27": 1
     },
@@ -3814,10 +4103,6 @@
     "Michael Porter": {
       "2026-11-24": 1,
       "2026-11-13": 1
-    },
-    "Jalen Smith": {
-      "2026-11-24": 1,
-      "2026-11-13": 2
     },
     "Jrue Holiday": {
       "2026-11-24": 1,
@@ -3872,9 +4157,6 @@
     "Brandin Podziemski": {
       "2026-11-20": 1
     },
-    "Josh Hart": {
-      "2026-11-19": 1
-    },
     "Jose Alvarado": {
       "2026-11-19": 1
     },
@@ -3914,9 +4196,6 @@
       "2026-11-17": 1
     },
     "Onyeka Okongwu": {
-      "2026-11-17": 1
-    },
-    "Moses Moody": {
       "2026-11-17": 1
     },
     "Ryan Rollins": {
