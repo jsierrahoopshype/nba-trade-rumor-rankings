@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-24T19:05:39.957852",
+  "generated_at": "2026-12-25T01:07:38.873234",
   "scrape_window_days": 28,
-  "window_start": "2026-11-26",
-  "window_end": "2026-12-24",
-  "total_rumors": 294,
-  "total_players": 97,
+  "window_start": "2026-11-27",
+  "window_end": "2026-12-25",
+  "total_rumors": 287,
+  "total_players": 95,
   "rankings": [
     {
-      "player": "Anthony Davis",
-      "score": 9.0,
-      "mentions_week1": 0,
-      "mentions_week2": 12,
-      "mentions_weeks3_4": 12,
-      "total_mentions": 24,
-      "first_mention": "2026-11-26",
-      "last_mention": "2026-12-15",
-      "team": "Dallas Mavericks",
-      "rank": 1
-    },
-    {
       "player": "Trey Murphy",
-      "score": 8.75,
+      "score": 8.25,
       "mentions_week1": 0,
-      "mentions_week2": 16,
-      "mentions_weeks3_4": 3,
+      "mentions_week2": 14,
+      "mentions_weeks3_4": 5,
       "total_mentions": 19,
       "first_mention": "2026-11-27",
       "last_mention": "2026-12-15",
       "team": "New Orleans Pelicans",
+      "rank": 1
+    },
+    {
+      "player": "Anthony Davis",
+      "score": 7.5,
+      "mentions_week1": 0,
+      "mentions_week2": 7,
+      "mentions_weeks3_4": 16,
+      "total_mentions": 23,
+      "first_mention": "2026-12-01",
+      "last_mention": "2026-12-15",
+      "team": "Dallas Mavericks",
       "rank": 2
     },
     {
       "player": "Jordan Poole",
-      "score": 7.0,
+      "score": 6.75,
       "mentions_week1": 0,
-      "mentions_week2": 13,
-      "mentions_weeks3_4": 2,
+      "mentions_week2": 12,
+      "mentions_weeks3_4": 3,
       "total_mentions": 15,
       "first_mention": "2026-12-01",
       "last_mention": "2026-12-15",
@@ -44,10 +44,10 @@
     },
     {
       "player": "Michael Porter",
-      "score": 5.5,
+      "score": 5.25,
       "mentions_week1": 0,
-      "mentions_week2": 11,
-      "mentions_weeks3_4": 0,
+      "mentions_week2": 10,
+      "mentions_weeks3_4": 1,
       "total_mentions": 11,
       "first_mention": "2026-12-10",
       "last_mention": "2026-12-11",
@@ -56,10 +56,10 @@
     },
     {
       "player": "Terance Mann",
-      "score": 5.5,
+      "score": 5.25,
       "mentions_week1": 0,
-      "mentions_week2": 11,
-      "mentions_weeks3_4": 0,
+      "mentions_week2": 10,
+      "mentions_weeks3_4": 1,
       "total_mentions": 11,
       "first_mention": "2026-12-10",
       "last_mention": "2026-12-15",
@@ -92,10 +92,10 @@
     },
     {
       "player": "Domantas Sabonis",
-      "score": 4.0,
+      "score": 3.25,
       "mentions_week1": 0,
-      "mentions_week2": 4,
-      "mentions_weeks3_4": 8,
+      "mentions_week2": 1,
+      "mentions_weeks3_4": 11,
       "total_mentions": 12,
       "first_mention": "2026-12-02",
       "last_mention": "2026-12-11",
@@ -104,10 +104,10 @@
     },
     {
       "player": "Naz Reid",
-      "score": 3.75,
+      "score": 3.0,
       "mentions_week1": 0,
-      "mentions_week2": 5,
-      "mentions_weeks3_4": 5,
+      "mentions_week2": 2,
+      "mentions_weeks3_4": 8,
       "total_mentions": 10,
       "first_mention": "2026-12-01",
       "last_mention": "2026-12-14",
@@ -187,30 +187,6 @@
       "rank": 15
     },
     {
-      "player": "Jimmy Butler",
-      "score": 1.75,
-      "mentions_week1": 0,
-      "mentions_week2": 3,
-      "mentions_weeks3_4": 1,
-      "total_mentions": 4,
-      "first_mention": "2026-12-09",
-      "last_mention": "2026-12-13",
-      "team": "Golden State Warriors",
-      "rank": 16
-    },
-    {
-      "player": "Kristaps Porzingis",
-      "score": 1.75,
-      "mentions_week1": 0,
-      "mentions_week2": 3,
-      "mentions_weeks3_4": 1,
-      "total_mentions": 4,
-      "first_mention": "2026-11-28",
-      "last_mention": "2026-12-13",
-      "team": "Boston Celtics",
-      "rank": 17
-    },
-    {
       "player": "Bennedict Mathurin",
       "score": 1.5,
       "mentions_week1": 0,
@@ -220,6 +196,30 @@
       "first_mention": "2026-12-07",
       "last_mention": "2026-12-11",
       "team": "Indiana Pacers",
+      "rank": 16
+    },
+    {
+      "player": "Jimmy Butler",
+      "score": 1.5,
+      "mentions_week1": 0,
+      "mentions_week2": 2,
+      "mentions_weeks3_4": 2,
+      "total_mentions": 4,
+      "first_mention": "2026-12-09",
+      "last_mention": "2026-12-13",
+      "team": "Golden State Warriors",
+      "rank": 17
+    },
+    {
+      "player": "Kristaps Porzingis",
+      "score": 1.5,
+      "mentions_week1": 0,
+      "mentions_week2": 2,
+      "mentions_weeks3_4": 2,
+      "total_mentions": 4,
+      "first_mention": "2026-11-28",
+      "last_mention": "2026-12-13",
+      "team": "Boston Celtics",
       "rank": 18
     },
     {
@@ -247,18 +247,6 @@
       "rank": 20
     },
     {
-      "player": "Karl-Anthony Towns",
-      "score": 1.5,
-      "mentions_week1": 0,
-      "mentions_week2": 3,
-      "mentions_weeks3_4": 0,
-      "total_mentions": 3,
-      "first_mention": "2026-12-10",
-      "last_mention": "2026-12-14",
-      "team": "New York Knicks",
-      "rank": 21
-    },
-    {
       "player": "Donovan Mitchell",
       "score": 1.25,
       "mentions_week1": 0,
@@ -268,31 +256,7 @@
       "first_mention": "2026-12-03",
       "last_mention": "2026-12-11",
       "team": "Cleveland Cavaliers",
-      "rank": 22
-    },
-    {
-      "player": "Julius Randle",
-      "score": 1.25,
-      "mentions_week1": 0,
-      "mentions_week2": 2,
-      "mentions_weeks3_4": 1,
-      "total_mentions": 3,
-      "first_mention": "2026-12-09",
-      "last_mention": "2026-12-10",
-      "team": "Minnesota Timberwolves",
-      "rank": 23
-    },
-    {
-      "player": "Brook Lopez",
-      "score": 1.0,
-      "mentions_week1": 0,
-      "mentions_week2": 1,
-      "mentions_weeks3_4": 2,
-      "total_mentions": 3,
-      "first_mention": "2026-12-07",
-      "last_mention": "2026-12-10",
-      "team": "Los Angeles Clippers",
-      "rank": 24
+      "rank": 21
     },
     {
       "player": "Jakob Poeltl",
@@ -304,7 +268,19 @@
       "first_mention": "2026-12-02",
       "last_mention": "2026-12-11",
       "team": "Toronto Raptors",
-      "rank": 25
+      "rank": 22
+    },
+    {
+      "player": "Karl-Anthony Towns",
+      "score": 1.0,
+      "mentions_week1": 0,
+      "mentions_week2": 1,
+      "mentions_weeks3_4": 2,
+      "total_mentions": 3,
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-14",
+      "team": "New York Knicks",
+      "rank": 23
     },
     {
       "player": "Myles Turner",
@@ -316,19 +292,7 @@
       "first_mention": "2026-12-07",
       "last_mention": "2026-12-13",
       "team": "Milwaukee Bucks",
-      "rank": 26
-    },
-    {
-      "player": "Jalen Smith",
-      "score": 1.0,
-      "mentions_week1": 0,
-      "mentions_week2": 2,
-      "mentions_weeks3_4": 0,
-      "total_mentions": 2,
-      "first_mention": "2026-12-10",
-      "last_mention": "2026-12-10",
-      "team": "Chicago Bulls",
-      "rank": 27
+      "rank": 24
     },
     {
       "player": "Joel Embiid",
@@ -340,19 +304,7 @@
       "first_mention": "2026-12-15",
       "last_mention": "2026-12-15",
       "team": "Philadelphia 76ers",
-      "rank": 28
-    },
-    {
-      "player": "Moses Moody",
-      "score": 1.0,
-      "mentions_week1": 0,
-      "mentions_week2": 2,
-      "mentions_weeks3_4": 0,
-      "total_mentions": 2,
-      "first_mention": "2026-12-10",
-      "last_mention": "2026-12-13",
-      "team": "Golden State Warriors",
-      "rank": 29
+      "rank": 25
     },
     {
       "player": "Pascal Siakam",
@@ -364,7 +316,19 @@
       "first_mention": "2026-12-11",
       "last_mention": "2026-12-15",
       "team": "Indiana Pacers",
-      "rank": 30
+      "rank": 26
+    },
+    {
+      "player": "Brook Lopez",
+      "score": 0.75,
+      "mentions_week1": 0,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 3,
+      "total_mentions": 3,
+      "first_mention": "2026-12-07",
+      "last_mention": "2026-12-10",
+      "team": "Los Angeles Clippers",
+      "rank": 27
     },
     {
       "player": "Immanuel Quickley",
@@ -376,7 +340,19 @@
       "first_mention": "2026-12-02",
       "last_mention": "2026-12-09",
       "team": "Toronto Raptors",
-      "rank": 31
+      "rank": 28
+    },
+    {
+      "player": "Julius Randle",
+      "score": 0.75,
+      "mentions_week1": 0,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 3,
+      "total_mentions": 3,
+      "first_mention": "2026-12-09",
+      "last_mention": "2026-12-10",
+      "team": "Minnesota Timberwolves",
+      "rank": 29
     },
     {
       "player": "Kevin Durant",
@@ -388,7 +364,7 @@
       "first_mention": "2026-12-03",
       "last_mention": "2026-12-09",
       "team": "Houston Rockets",
-      "rank": 32
+      "rank": 30
     },
     {
       "player": "Aaron Gordon",
@@ -400,7 +376,7 @@
       "first_mention": "2026-12-02",
       "last_mention": "2026-12-15",
       "team": "Denver Nuggets",
-      "rank": 33
+      "rank": 31
     },
     {
       "player": "Darius Garland",
@@ -412,67 +388,19 @@
       "first_mention": "2026-12-01",
       "last_mention": "2026-12-11",
       "team": "Cleveland Cavaliers",
-      "rank": 34
+      "rank": 32
     },
     {
-      "player": "Donte DiVincenzo",
+      "player": "Moses Moody",
       "score": 0.75,
       "mentions_week1": 0,
       "mentions_week2": 1,
       "mentions_weeks3_4": 1,
       "total_mentions": 2,
-      "first_mention": "2026-12-09",
-      "last_mention": "2026-12-10",
-      "team": "Minnesota Timberwolves",
-      "rank": 35
-    },
-    {
-      "player": "Draymond Green",
-      "score": 0.75,
-      "mentions_week1": 0,
-      "mentions_week2": 1,
-      "mentions_weeks3_4": 1,
-      "total_mentions": 2,
-      "first_mention": "2026-11-26",
+      "first_mention": "2026-12-10",
       "last_mention": "2026-12-13",
       "team": "Golden State Warriors",
-      "rank": 36
-    },
-    {
-      "player": "Santiago Aldama",
-      "score": 0.75,
-      "mentions_week1": 0,
-      "mentions_week2": 1,
-      "mentions_weeks3_4": 1,
-      "total_mentions": 2,
-      "first_mention": "2026-11-26",
-      "last_mention": "2026-12-14",
-      "team": "Orlando Magic",
-      "rank": 37
-    },
-    {
-      "player": "Tyler Herro",
-      "score": 0.75,
-      "mentions_week1": 0,
-      "mentions_week2": 1,
-      "mentions_weeks3_4": 1,
-      "total_mentions": 2,
-      "first_mention": "2026-11-26",
-      "last_mention": "2026-12-13",
-      "team": "Miami Heat",
-      "rank": 38
-    },
-    {
-      "player": "Daniel Gafford",
-      "score": 0.5,
-      "mentions_week1": 0,
-      "mentions_week2": 0,
-      "mentions_weeks3_4": 2,
-      "total_mentions": 2,
-      "first_mention": "2026-11-26",
-      "last_mention": "2026-12-07",
-      "team": "Dallas Mavericks",
-      "rank": 39
+      "rank": 33
     },
     {
       "player": "Dillon Brooks",
@@ -484,7 +412,31 @@
       "first_mention": "2026-12-03",
       "last_mention": "2026-12-04",
       "team": "Phoenix Suns",
-      "rank": 40
+      "rank": 34
+    },
+    {
+      "player": "Donte DiVincenzo",
+      "score": 0.5,
+      "mentions_week1": 0,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 2,
+      "total_mentions": 2,
+      "first_mention": "2026-12-09",
+      "last_mention": "2026-12-10",
+      "team": "Minnesota Timberwolves",
+      "rank": 35
+    },
+    {
+      "player": "Jalen Smith",
+      "score": 0.5,
+      "mentions_week1": 0,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 2,
+      "total_mentions": 2,
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-10",
+      "team": "Chicago Bulls",
+      "rank": 36
     },
     {
       "player": "Jeremiah Fears",
@@ -496,7 +448,7 @@
       "first_mention": "2026-12-03",
       "last_mention": "2026-12-03",
       "team": "New Orleans Pelicans",
-      "rank": 41
+      "rank": 37
     },
     {
       "player": "Luka Doncic",
@@ -508,7 +460,7 @@
       "first_mention": "2026-11-27",
       "last_mention": "2026-12-02",
       "team": "Los Angeles Lakers",
-      "rank": 42
+      "rank": 38
     },
     {
       "player": "RJ Barrett",
@@ -520,7 +472,7 @@
       "first_mention": "2026-12-02",
       "last_mention": "2026-12-09",
       "team": "Golden State Warriors",
-      "rank": 43
+      "rank": 39
     },
     {
       "player": "Scoot Henderson",
@@ -532,7 +484,7 @@
       "first_mention": "2026-12-01",
       "last_mention": "2026-12-04",
       "team": "Charlotte Hornets",
-      "rank": 44
+      "rank": 40
     },
     {
       "player": "Stephen Curry",
@@ -544,7 +496,7 @@
       "first_mention": "2026-12-08",
       "last_mention": "2026-12-08",
       "team": "Golden State Warriors",
-      "rank": 45
+      "rank": 41
     },
     {
       "player": "Andrew Nembhard",
@@ -556,7 +508,7 @@
       "first_mention": "2026-12-15",
       "last_mention": "2026-12-15",
       "team": "Indiana Pacers",
-      "rank": 46
+      "rank": 42
     },
     {
       "player": "Anthony Black",
@@ -568,19 +520,7 @@
       "first_mention": "2026-12-14",
       "last_mention": "2026-12-14",
       "team": "Orlando Magic",
-      "rank": 47
-    },
-    {
-      "player": "Anthony Edwards",
-      "score": 0.5,
-      "mentions_week1": 0,
-      "mentions_week2": 1,
-      "mentions_weeks3_4": 0,
-      "total_mentions": 1,
-      "first_mention": "2026-12-10",
-      "last_mention": "2026-12-10",
-      "team": "Minnesota Timberwolves",
-      "rank": 48
+      "rank": 43
     },
     {
       "player": "Ayo Dosunmu",
@@ -592,7 +532,7 @@
       "first_mention": "2026-12-13",
       "last_mention": "2026-12-13",
       "team": "Chicago Bulls",
-      "rank": 49
+      "rank": 44
     },
     {
       "player": "Ben Sheppard",
@@ -604,7 +544,7 @@
       "first_mention": "2026-12-14",
       "last_mention": "2026-12-14",
       "team": "Indiana Pacers",
-      "rank": 50
+      "rank": 45
     },
     {
       "player": "Clint Capela",
@@ -616,7 +556,7 @@
       "first_mention": "2026-12-15",
       "last_mention": "2026-12-15",
       "team": "Houston Rockets",
-      "rank": 51
+      "rank": 46
     },
     {
       "player": "Coby White",
@@ -628,7 +568,7 @@
       "first_mention": "2026-12-13",
       "last_mention": "2026-12-13",
       "team": "Chicago Bulls",
-      "rank": 52
+      "rank": 47
     },
     {
       "player": "De'Aaron Fox",
@@ -640,19 +580,19 @@
       "first_mention": "2026-12-14",
       "last_mention": "2026-12-14",
       "team": "San Antonio Spurs",
-      "rank": 53
+      "rank": 48
     },
     {
-      "player": "Egor Demin",
+      "player": "Draymond Green",
       "score": 0.5,
       "mentions_week1": 0,
       "mentions_week2": 1,
       "mentions_weeks3_4": 0,
       "total_mentions": 1,
-      "first_mention": "2026-12-10",
-      "last_mention": "2026-12-10",
-      "team": "Chicago Bulls",
-      "rank": 54
+      "first_mention": "2026-12-13",
+      "last_mention": "2026-12-13",
+      "team": "Golden State Warriors",
+      "rank": 49
     },
     {
       "player": "Jaden Hardy",
@@ -664,31 +604,7 @@
       "first_mention": "2026-12-15",
       "last_mention": "2026-12-15",
       "team": "Houston Rockets",
-      "rank": 55
-    },
-    {
-      "player": "Jaime Jaquez",
-      "score": 0.5,
-      "mentions_week1": 0,
-      "mentions_week2": 1,
-      "mentions_weeks3_4": 0,
-      "total_mentions": 1,
-      "first_mention": "2026-12-10",
-      "last_mention": "2026-12-10",
-      "team": "Chicago Bulls",
-      "rank": 56
-    },
-    {
-      "player": "Jalen Brunson",
-      "score": 0.5,
-      "mentions_week1": 0,
-      "mentions_week2": 1,
-      "mentions_weeks3_4": 0,
-      "total_mentions": 1,
-      "first_mention": "2026-12-10",
-      "last_mention": "2026-12-10",
-      "team": "New York Knicks",
-      "rank": 57
+      "rank": 50
     },
     {
       "player": "Jarace Walker",
@@ -700,19 +616,7 @@
       "first_mention": "2026-12-14",
       "last_mention": "2026-12-14",
       "team": "Indiana Pacers",
-      "rank": 58
-    },
-    {
-      "player": "Josh Hart",
-      "score": 0.5,
-      "mentions_week1": 0,
-      "mentions_week2": 1,
-      "mentions_weeks3_4": 0,
-      "total_mentions": 1,
-      "first_mention": "2026-12-10",
-      "last_mention": "2026-12-10",
-      "team": "New York Knicks",
-      "rank": 59
+      "rank": 51
     },
     {
       "player": "Landry Shamet",
@@ -724,19 +628,7 @@
       "first_mention": "2026-12-14",
       "last_mention": "2026-12-14",
       "team": "New York Knicks",
-      "rank": 60
-    },
-    {
-      "player": "Mikal Bridges",
-      "score": 0.5,
-      "mentions_week1": 0,
-      "mentions_week2": 1,
-      "mentions_weeks3_4": 0,
-      "total_mentions": 1,
-      "first_mention": "2026-12-10",
-      "last_mention": "2026-12-10",
-      "team": "New York Knicks",
-      "rank": 61
+      "rank": 52
     },
     {
       "player": "Mike Conley",
@@ -748,43 +640,7 @@
       "first_mention": "2026-12-13",
       "last_mention": "2026-12-13",
       "team": "Boston Celtics",
-      "rank": 62
-    },
-    {
-      "player": "Miles McBride",
-      "score": 0.5,
-      "mentions_week1": 0,
-      "mentions_week2": 1,
-      "mentions_weeks3_4": 0,
-      "total_mentions": 1,
-      "first_mention": "2026-12-10",
-      "last_mention": "2026-12-10",
-      "team": "New York Knicks",
-      "rank": 63
-    },
-    {
-      "player": "Norman Powell",
-      "score": 0.5,
-      "mentions_week1": 0,
-      "mentions_week2": 1,
-      "mentions_weeks3_4": 0,
-      "total_mentions": 1,
-      "first_mention": "2026-12-10",
-      "last_mention": "2026-12-10",
-      "team": "Miami Heat",
-      "rank": 64
-    },
-    {
-      "player": "Ousmane Dieng",
-      "score": 0.5,
-      "mentions_week1": 0,
-      "mentions_week2": 1,
-      "mentions_weeks3_4": 0,
-      "total_mentions": 1,
-      "first_mention": "2026-12-10",
-      "last_mention": "2026-12-10",
-      "team": "Chicago Bulls",
-      "rank": 65
+      "rank": 53
     },
     {
       "player": "Peyton Watson",
@@ -796,7 +652,7 @@
       "first_mention": "2026-12-11",
       "last_mention": "2026-12-11",
       "team": "Cleveland Cavaliers",
-      "rank": 66
+      "rank": 54
     },
     {
       "player": "Reed Sheppard",
@@ -808,7 +664,7 @@
       "first_mention": "2026-12-15",
       "last_mention": "2026-12-15",
       "team": "Houston Rockets",
-      "rank": 67
+      "rank": 55
     },
     {
       "player": "Saddiq Bey",
@@ -820,7 +676,19 @@
       "first_mention": "2026-12-14",
       "last_mention": "2026-12-14",
       "team": "Brooklyn Nets",
-      "rank": 68
+      "rank": 56
+    },
+    {
+      "player": "Santiago Aldama",
+      "score": 0.5,
+      "mentions_week1": 0,
+      "mentions_week2": 1,
+      "mentions_weeks3_4": 0,
+      "total_mentions": 1,
+      "first_mention": "2026-12-14",
+      "last_mention": "2026-12-14",
+      "team": "Orlando Magic",
+      "rank": 57
     },
     {
       "player": "Steven Adams",
@@ -832,19 +700,31 @@
       "first_mention": "2026-12-15",
       "last_mention": "2026-12-15",
       "team": "Houston Rockets",
-      "rank": 69
+      "rank": 58
     },
     {
-      "player": "Tre Jones",
+      "player": "Tyler Herro",
       "score": 0.5,
       "mentions_week1": 0,
       "mentions_week2": 1,
       "mentions_weeks3_4": 0,
       "total_mentions": 1,
+      "first_mention": "2026-12-13",
+      "last_mention": "2026-12-13",
+      "team": "Miami Heat",
+      "rank": 59
+    },
+    {
+      "player": "Anthony Edwards",
+      "score": 0.25,
+      "mentions_week1": 0,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 1,
+      "total_mentions": 1,
       "first_mention": "2026-12-10",
       "last_mention": "2026-12-10",
-      "team": "Chicago Bulls",
-      "rank": 70
+      "team": "Minnesota Timberwolves",
+      "rank": 60
     },
     {
       "player": "Brandon Miller",
@@ -856,7 +736,7 @@
       "first_mention": "2026-12-04",
       "last_mention": "2026-12-04",
       "team": "Charlotte Hornets",
-      "rank": 71
+      "rank": 61
     },
     {
       "player": "Cade Cunningham",
@@ -868,7 +748,7 @@
       "first_mention": "2026-12-02",
       "last_mention": "2026-12-02",
       "team": "Detroit Pistons",
-      "rank": 72
+      "rank": 62
     },
     {
       "player": "Caleb Martin",
@@ -880,7 +760,7 @@
       "first_mention": "2026-11-29",
       "last_mention": "2026-11-29",
       "team": "Dallas Mavericks",
-      "rank": 73
+      "rank": 63
     },
     {
       "player": "Cason Wallace",
@@ -892,7 +772,19 @@
       "first_mention": "2026-11-29",
       "last_mention": "2026-11-29",
       "team": "Dallas Mavericks",
-      "rank": 74
+      "rank": 64
+    },
+    {
+      "player": "Daniel Gafford",
+      "score": 0.25,
+      "mentions_week1": 0,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 1,
+      "total_mentions": 1,
+      "first_mention": "2026-12-07",
+      "last_mention": "2026-12-07",
+      "team": "Dallas Mavericks",
+      "rank": 65
     },
     {
       "player": "Dennis Schroeder",
@@ -904,7 +796,7 @@
       "first_mention": "2026-12-01",
       "last_mention": "2026-12-01",
       "team": "Charlotte Hornets",
-      "rank": 75
+      "rank": 66
     },
     {
       "player": "Duncan Robinson",
@@ -916,7 +808,43 @@
       "first_mention": "2026-11-27",
       "last_mention": "2026-11-27",
       "team": "Detroit Pistons",
-      "rank": 76
+      "rank": 67
+    },
+    {
+      "player": "Egor Demin",
+      "score": 0.25,
+      "mentions_week1": 0,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 1,
+      "total_mentions": 1,
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-10",
+      "team": "Chicago Bulls",
+      "rank": 68
+    },
+    {
+      "player": "Jaime Jaquez",
+      "score": 0.25,
+      "mentions_week1": 0,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 1,
+      "total_mentions": 1,
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-10",
+      "team": "Chicago Bulls",
+      "rank": 69
+    },
+    {
+      "player": "Jalen Brunson",
+      "score": 0.25,
+      "mentions_week1": 0,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 1,
+      "total_mentions": 1,
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-10",
+      "team": "New York Knicks",
+      "rank": 70
     },
     {
       "player": "Jalen Suggs",
@@ -928,7 +856,7 @@
       "first_mention": "2026-11-30",
       "last_mention": "2026-11-30",
       "team": "Orlando Magic",
-      "rank": 77
+      "rank": 71
     },
     {
       "player": "Jaylin Williams",
@@ -940,7 +868,7 @@
       "first_mention": "2026-11-29",
       "last_mention": "2026-11-29",
       "team": "Dallas Mavericks",
-      "rank": 78
+      "rank": 72
     },
     {
       "player": "Jayson Tatum",
@@ -952,7 +880,19 @@
       "first_mention": "2026-11-30",
       "last_mention": "2026-11-30",
       "team": "Boston Celtics",
-      "rank": 79
+      "rank": 73
+    },
+    {
+      "player": "Josh Hart",
+      "score": 0.25,
+      "mentions_week1": 0,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 1,
+      "total_mentions": 1,
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-10",
+      "team": "New York Knicks",
+      "rank": 74
     },
     {
       "player": "Kawhi Leonard",
@@ -964,7 +904,7 @@
       "first_mention": "2026-12-08",
       "last_mention": "2026-12-08",
       "team": "Los Angeles Clippers",
-      "rank": 80
+      "rank": 75
     },
     {
       "player": "Keegan Murray",
@@ -976,7 +916,7 @@
       "first_mention": "2026-12-09",
       "last_mention": "2026-12-09",
       "team": "Sacramento Kings",
-      "rank": 81
+      "rank": 76
     },
     {
       "player": "Kris Dunn",
@@ -988,7 +928,7 @@
       "first_mention": "2026-12-08",
       "last_mention": "2026-12-08",
       "team": "Los Angeles Clippers",
-      "rank": 82
+      "rank": 77
     },
     {
       "player": "LeBron James",
@@ -1000,7 +940,7 @@
       "first_mention": "2026-12-08",
       "last_mention": "2026-12-08",
       "team": "Los Angeles Lakers",
-      "rank": 83
+      "rank": 78
     },
     {
       "player": "Matas Buzelis",
@@ -1012,7 +952,7 @@
       "first_mention": "2026-12-06",
       "last_mention": "2026-12-06",
       "team": "Charlotte Hornets",
-      "rank": 84
+      "rank": 79
     },
     {
       "player": "Max Christie",
@@ -1024,7 +964,7 @@
       "first_mention": "2026-12-07",
       "last_mention": "2026-12-07",
       "team": "Dallas Mavericks",
-      "rank": 85
+      "rank": 80
     },
     {
       "player": "Max Strus",
@@ -1036,7 +976,19 @@
       "first_mention": "2026-12-08",
       "last_mention": "2026-12-08",
       "team": "Los Angeles Clippers",
-      "rank": 86
+      "rank": 81
+    },
+    {
+      "player": "Mikal Bridges",
+      "score": 0.25,
+      "mentions_week1": 0,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 1,
+      "total_mentions": 1,
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-10",
+      "team": "New York Knicks",
+      "rank": 82
     },
     {
       "player": "Miles Bridges",
@@ -1048,7 +1000,19 @@
       "first_mention": "2026-12-03",
       "last_mention": "2026-12-03",
       "team": "Charlotte Hornets",
-      "rank": 87
+      "rank": 83
+    },
+    {
+      "player": "Miles McBride",
+      "score": 0.25,
+      "mentions_week1": 0,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 1,
+      "total_mentions": 1,
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-10",
+      "team": "New York Knicks",
+      "rank": 84
     },
     {
       "player": "Nikola Jokic",
@@ -1060,19 +1024,31 @@
       "first_mention": "2026-12-02",
       "last_mention": "2026-12-02",
       "team": "Denver Nuggets",
-      "rank": 88
+      "rank": 85
     },
     {
-      "player": "PJ Washington",
+      "player": "Norman Powell",
       "score": 0.25,
       "mentions_week1": 0,
       "mentions_week2": 0,
       "mentions_weeks3_4": 1,
       "total_mentions": 1,
-      "first_mention": "2026-11-26",
-      "last_mention": "2026-11-26",
-      "team": "Dallas Mavericks",
-      "rank": 89
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-10",
+      "team": "Miami Heat",
+      "rank": 86
+    },
+    {
+      "player": "Ousmane Dieng",
+      "score": 0.25,
+      "mentions_week1": 0,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 1,
+      "total_mentions": 1,
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-10",
+      "team": "Chicago Bulls",
+      "rank": 87
     },
     {
       "player": "Paul Reed",
@@ -1084,7 +1060,7 @@
       "first_mention": "2026-11-27",
       "last_mention": "2026-11-27",
       "team": "Detroit Pistons",
-      "rank": 90
+      "rank": 88
     },
     {
       "player": "Ron Holland",
@@ -1096,7 +1072,7 @@
       "first_mention": "2026-11-27",
       "last_mention": "2026-11-27",
       "team": "Detroit Pistons",
-      "rank": 91
+      "rank": 89
     },
     {
       "player": "Rui Hachimura",
@@ -1108,7 +1084,7 @@
       "first_mention": "2026-12-08",
       "last_mention": "2026-12-08",
       "team": "Los Angeles Lakers",
-      "rank": 92
+      "rank": 90
     },
     {
       "player": "Spencer Jones",
@@ -1120,7 +1096,7 @@
       "first_mention": "2026-12-06",
       "last_mention": "2026-12-06",
       "team": "Charlotte Hornets",
-      "rank": 93
+      "rank": 91
     },
     {
       "player": "Thomas Sorber",
@@ -1132,7 +1108,19 @@
       "first_mention": "2026-11-29",
       "last_mention": "2026-11-29",
       "team": "Dallas Mavericks",
-      "rank": 94
+      "rank": 92
+    },
+    {
+      "player": "Tre Jones",
+      "score": 0.25,
+      "mentions_week1": 0,
+      "mentions_week2": 0,
+      "mentions_weeks3_4": 1,
+      "total_mentions": 1,
+      "first_mention": "2026-12-10",
+      "last_mention": "2026-12-10",
+      "team": "Chicago Bulls",
+      "rank": 93
     },
     {
       "player": "Vit Krejci",
@@ -1144,7 +1132,7 @@
       "first_mention": "2026-12-06",
       "last_mention": "2026-12-06",
       "team": "Charlotte Hornets",
-      "rank": 95
+      "rank": 94
     },
     {
       "player": "Walker Kessler",
@@ -1156,19 +1144,7 @@
       "first_mention": "2026-11-27",
       "last_mention": "2026-11-27",
       "team": "Utah Jazz",
-      "rank": 96
-    },
-    {
-      "player": "Zaccharie Risacher",
-      "score": 0.25,
-      "mentions_week1": 0,
-      "mentions_week2": 0,
-      "mentions_weeks3_4": 1,
-      "total_mentions": 1,
-      "first_mention": "2026-11-26",
-      "last_mention": "2026-11-26",
-      "team": "Atlanta Hawks",
-      "rank": 97
+      "rank": 95
     }
   ],
   "player_rumors": {
@@ -1422,13 +1398,6 @@
         "text_html": "However, ESPN's Tim MacMahon suggested that Davis' camp still hasn't worked out the ideal post-Washington scenario, and given how early we are into the season and the chance that the Wizards eventually flip the script, Davis' strategy makes sense. Ultimately, that is why there seems to be \"no pressure\" to move AD, especially given his current $58 million deal. <a href=\"https://sports.yahoo.com/nba/articles/youre-eating-real-warriors-players-214650641.html\" target=\"_blank\" style=\"color: #1a73e8;\">\"That makes me believe that AD and his representation, Rich Paul and the folks at Klutch, don't have a landing spot where an extension would be in place for him,\" MacMahon said.</a> \"If they had a team doing a little back-channel thing of, 'Hey, we want AD, and we're gonna put a big offer on the table for him,' I'd bet you there would be some pressure applied.\" ?",
         "outlet": "Yahoo! Sports",
         "source_url": "https://sports.yahoo.com/nba/articles/youre-eating-real-warriors-players-214650641.html"
-      },
-      {
-        "date": "2026-11-26",
-        "text": "If Washington ultimately decides to part ways with the star big man, Scotto believes the team could potentially receive an even greater return than what it gave up to acquire him from the Dallas Mavericks last year. \"From Washington's perspective, I don't think they're going to want to try to give Anthony Davis $60 million a year on a full max, so I think that's where it's going to be interesting,\" Scotto said.\"Does another team kind of look to trade for him and say, 'Hey man, you know, we'll take care of it down the line,' because if you're trading for Anthony Davis, make no mistake, you're essentially committing to extending him at big bucks as well, depending on the package you gave up. \"I certainly think given the way that he's playing now ... They can get at least what they gave up to Dallas for him. If not, get maybe a little bit more.\"BasketNews",
-        "text_html": "If Washington ultimately decides to part ways with the star big man, Scotto believes the team could potentially receive an even greater return than what it gave up to acquire him from the Dallas Mavericks last year. \"From Washington's perspective, I don't think they're going to want to try to give Anthony Davis $60 million a year on a full max, so I think that's where it's going to be interesting,\" Scotto said. <a href=\"https://basketnews.com/news-260239-anthony-davis-trade-buzz-grows-as-nba-insider-raises-concerns.html\" target=\"_blank\" style=\"color: #1a73e8;\">\"Does another team kind of look to trade for him and say, 'Hey man, you know, we'll take care of it down the line,' because if you're trading for Anthony Davis, make no mistake, you're essentially committing to extending him at big bucks as well, depending on the package you gave up</a>. \"I certainly think given the way that he's playing now ... They can get at least what they gave up to Dallas for him. If not, get maybe a little bit more.\"",
-        "outlet": "BasketNews",
-        "source_url": "https://basketnews.com/news-260239-anthony-davis-trade-buzz-grows-as-nba-insider-raises-concerns.html"
       }
     ],
     "Joel Embiid": [
@@ -2268,13 +2237,6 @@
         "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">De'Aaron Fox appeared in 8.8% of trades built on HoopsMatic over the past 24 hours.</a> Of his trades, his most common destinations were Sacramento (13.2%), Dallas (10.9%), and Orlando (8.5%). The players traded for him most often were Santiago Aldama (9.3%), Zach LaVine (9.3%), and Anthony Black (8.5%).",
         "outlet": "HoopsMatic",
         "source_url": "https://hoopsmatic.com/"
-      },
-      {
-        "date": "2026-11-26",
-        "text": "NBA Trade Machine:Tyler Herro appeared in 6.9% of trades built on HoopsMatic over the past 24 hours.Of his trades, his most common destinations were Dallas (23.1%), Oklahoma City (7.4%), and Orlando (5.6%). The players traded for him most often were PJ Washington (7.4%), Santiago Aldama (6.5%), and Daniel Gafford (6.5%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Tyler Herro appeared in 6.9% of trades built on HoopsMatic over the past 24 hours.</a> Of his trades, his most common destinations were Dallas (23.1%), Oklahoma City (7.4%), and Orlando (5.6%). The players traded for him most often were PJ Washington (7.4%), Santiago Aldama (6.5%), and Daniel Gafford (6.5%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
       }
     ],
     "Anthony Black": [
@@ -2417,13 +2379,6 @@
         "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Jimmy Butler was involved in 8.5% of all trades built on HoopsMatic over the past 24 hours</a>. Of those, his top destinations were New Orleans (44.1%), Washington (28.4%), and New York (10.8%). Players traded for him most often: Myles Turner (64.7%), Tyler Herro (63.7%), and Zion Williamson (55.9%).",
         "outlet": "HoopsMatic",
         "source_url": "https://hoopsmatic.com/"
-      },
-      {
-        "date": "2026-11-26",
-        "text": "NBA Trade Machine:Tyler Herro appeared in 6.9% of trades built on HoopsMatic over the past 24 hours.Of his trades, his most common destinations were Dallas (23.1%), Oklahoma City (7.4%), and Orlando (5.6%). The players traded for him most often were PJ Washington (7.4%), Santiago Aldama (6.5%), and Daniel Gafford (6.5%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Tyler Herro appeared in 6.9% of trades built on HoopsMatic over the past 24 hours.</a> Of his trades, his most common destinations were Dallas (23.1%), Oklahoma City (7.4%), and Orlando (5.6%). The players traded for him most often were PJ Washington (7.4%), Santiago Aldama (6.5%), and Daniel Gafford (6.5%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
       }
     ],
     "Mike Conley": [
@@ -2442,13 +2397,6 @@
         "text_html": "Golden State could bundle Draymond Green, Kristaps Porzingis, and Moses Moody plus draft assets to match Davis's roughly $58 million salary without giving up Jimmy Butler, who is worth $55 million. Under the scenario discussed by Windhorst and Simmons, Washington would take Green to make the math work and re-trade him in a separate move, creating a path for Green to end up back with Golden State. Notably, this has been done before in the Mike Conley trade last year. \"<a href=\"https://sports.yahoo.com/nba/articles/warriors-anthony-davis-without-losing-220332058.html\" target=\"_blank\" style=\"color: #1a73e8;\">What Bill Simmons floated, I'm having a hard time rejecting the Mike Conley pathway.'\" ESPN's Windhorst said. \"Last year, if you remember, Mike Conley was traded to the Chicago Bulls as part of the Ayo Dosunmu trade, and then they flipped Conley to Charlotte as part of the Coby White trade. Charlotte cut him; he re-signed with Minnesota</a>.\"",
         "outlet": "Yahoo! Sports",
         "source_url": "https://sports.yahoo.com/nba/articles/warriors-anthony-davis-without-losing-220332058.html"
-      },
-      {
-        "date": "2026-11-26",
-        "text": "Sam Amick on Draymond Green: \u2018He picked up his player option for this season, and the Warriors chose not to extend his contract at all. And even he has been pretty open about what that means. Does it mean the Warriors don\u2019t appreciate everything he\u2019s done for them over the years? No. Does it mean that he\u2019s definitely out? No. But when you have these kinds of conversations, it\u2019s the guys with the expiring contracts that are easiest to put into a deal to make the numbers work. And, you know, depending on who the other team is, it\u2019s just, you know, he\u2019s a guy that A, can still defend at a high level, still play at a high level. And B, he could help somebody as a vet on the other side, you know, and be a short-termer. So, we'll see what happens. But, but yeah, absolutely. Like, you know,they're not telling the GM on the other phone to not bring Draymond into the conversation.\u2019YouTube",
-        "text_html": "Sam Amick on Draymond Green: \u2018He picked up his player option for this season, and the Warriors chose not to extend his contract at all. And even he has been pretty open about what that means. Does it mean the Warriors don\u2019t appreciate everything he\u2019s done for them over the years? No. Does it mean that he\u2019s definitely out? No. But when you have these kinds of conversations, it\u2019s the guys with the expiring contracts that are easiest to put into a deal to make the numbers work. And, you know, depending on who the other team is, it\u2019s just, you know, he\u2019s a guy that A, can still defend at a high level, still play at a high level. And B, he could help somebody as a vet on the other side, you know, and be a short-termer. So, we'll see what happens. But, but yeah, absolutely. Like, you know, <a href=\"https://www.youtube.com/watch?v=72Xsz8Qw4qA&t=1477s\" target=\"_blank\" style=\"color: #1a73e8;\">they're not telling the GM on the other phone to not bring Draymond into the conversation.\u2019</a>",
-        "outlet": "YouTube",
-        "source_url": "https://www.youtube.com/watch?v=72Xsz8Qw4qA&t=1477s"
       }
     ],
     "Kristaps Porzingis": [
@@ -3162,13 +3110,6 @@
         "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Trey Murphy was involved in 3.8% of all trades built on HoopsMatic over the past 24 hours.</a> Of those, his top destinations were Dallas (61.4%), Atlanta (8.8%), and Orlando (5.3%). Players traded for him most often: Myles Turner (54.4%), Max Christie (42.1%), and Daniel Gafford (26.3%).",
         "outlet": "HoopsMatic",
         "source_url": "https://hoopsmatic.com/"
-      },
-      {
-        "date": "2026-11-26",
-        "text": "NBA Trade Machine:Tyler Herro appeared in 6.9% of trades built on HoopsMatic over the past 24 hours.Of his trades, his most common destinations were Dallas (23.1%), Oklahoma City (7.4%), and Orlando (5.6%). The players traded for him most often were PJ Washington (7.4%), Santiago Aldama (6.5%), and Daniel Gafford (6.5%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Tyler Herro appeared in 6.9% of trades built on HoopsMatic over the past 24 hours.</a> Of his trades, his most common destinations were Dallas (23.1%), Oklahoma City (7.4%), and Orlando (5.6%). The players traded for him most often were PJ Washington (7.4%), Santiago Aldama (6.5%), and Daniel Gafford (6.5%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
       }
     ],
     "Max Christie": [
@@ -3405,24 +3346,6 @@
         "outlet": "HoopsMatic",
         "source_url": "https://hoopsmatic.com/"
       }
-    ],
-    "Zaccharie Risacher": [
-      {
-        "date": "2026-11-26",
-        "text": "\u201cHow did you react to the news of the trade last July, which can sometimes be difficult for an NBA player to take? Zaccharie Risacher: In two stages. On July 7th, the day after a game with the French national team against Finland (98-69, a qualifier for the 2027 World Cup), I flew to Las Vegas , Nevada, where a small group of Hawks players were to gather for the Summer League.They had told me it was important to come, that they were counting on me, and I had heard that internally, they still believed in me for the future, even if I wasn't playing at the end of the season. Two or three days later, I was back in France, my agent called me and said, \u2018 Pack your bags, you've been traded to Dallas .\u2019 So it was a big surprise.\u201dL'Equipe",
-        "text_html": "\u201cHow did you react to the news of the trade last July, which can sometimes be difficult for an NBA player to take? Zaccharie Risacher: In two stages. On July 7th, the day after a game with the French national team against Finland (98-69, a qualifier for the 2027 World Cup), I flew to Las Vegas , Nevada, where a small group of Hawks players were to gather for the Summer League. <a href=\"https://www.lequipe.fr/Basket/Article/Zaccharie-risacher-qui-se-relance-a-dallas-identifie-ses-points-de-progression-etre-un-peu-plus-egoiste-m-affirmer-un-peu-plus/1746058\" target=\"_blank\" style=\"color: #1a73e8;\">They had told me it was important to come, that they were counting on me, and I had heard that internally, they still believed in me for the future, even if I wasn't playing at the end of the season. Two or three days later, I was back in France, my agent called me and said, \u2018 Pack your bags, you've been traded to Dallas .\u2019 So it was a big surprise.\u201d</a>",
-        "outlet": "L'Equipe",
-        "source_url": "https://www.lequipe.fr/Basket/Article/Zaccharie-risacher-qui-se-relance-a-dallas-identifie-ses-points-de-progression-etre-un-peu-plus-egoiste-m-affirmer-un-peu-plus/1746058"
-      }
-    ],
-    "PJ Washington": [
-      {
-        "date": "2026-11-26",
-        "text": "NBA Trade Machine:Tyler Herro appeared in 6.9% of trades built on HoopsMatic over the past 24 hours.Of his trades, his most common destinations were Dallas (23.1%), Oklahoma City (7.4%), and Orlando (5.6%). The players traded for him most often were PJ Washington (7.4%), Santiago Aldama (6.5%), and Daniel Gafford (6.5%).HoopsMatic",
-        "text_html": "NBA Trade Machine: <a href=\"https://hoopsmatic.com/\" target=\"_blank\" style=\"color: #1a73e8;\">Tyler Herro appeared in 6.9% of trades built on HoopsMatic over the past 24 hours.</a> Of his trades, his most common destinations were Dallas (23.1%), Oklahoma City (7.4%), and Orlando (5.6%). The players traded for him most often were PJ Washington (7.4%), Santiago Aldama (6.5%), and Daniel Gafford (6.5%).",
-        "outlet": "HoopsMatic",
-        "source_url": "https://hoopsmatic.com/"
-      }
     ]
   },
   "daily_counts": {
@@ -3457,8 +3380,7 @@
       "2026-12-07": 1,
       "2026-12-04": 1,
       "2026-12-03": 1,
-      "2026-12-01": 2,
-      "2026-11-26": 1
+      "2026-12-01": 2
     },
     "Joel Embiid": {
       "2026-12-15": 2
@@ -3552,8 +3474,7 @@
       "2026-12-14": 1
     },
     "Santiago Aldama": {
-      "2026-12-14": 1,
-      "2026-11-26": 1
+      "2026-12-14": 1
     },
     "Anthony Black": {
       "2026-12-14": 1
@@ -3582,15 +3503,13 @@
       "2026-12-08": 1
     },
     "Tyler Herro": {
-      "2026-12-13": 1,
-      "2026-11-26": 1
+      "2026-12-13": 1
     },
     "Mike Conley": {
       "2026-12-13": 1
     },
     "Draymond Green": {
-      "2026-12-13": 1,
-      "2026-11-26": 1
+      "2026-12-13": 1
     },
     "Kristaps Porzingis": {
       "2026-12-13": 1,
@@ -3732,8 +3651,7 @@
       "2026-12-08": 1
     },
     "Daniel Gafford": {
-      "2026-12-07": 1,
-      "2026-11-26": 1
+      "2026-12-07": 1
     },
     "Max Christie": {
       "2026-12-07": 1
@@ -3806,12 +3724,6 @@
     },
     "Ron Holland": {
       "2026-11-27": 1
-    },
-    "Zaccharie Risacher": {
-      "2026-11-26": 1
-    },
-    "PJ Washington": {
-      "2026-11-26": 1
     }
   }
 }
